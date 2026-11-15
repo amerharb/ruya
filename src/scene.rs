@@ -27,6 +27,12 @@ use std::sync::LazyLock;
 pub struct Scene {
     pub id: String,
     pub name: Names,
+    /// Whether its names are recorded: a new scene may come before its
+    /// recordings, `"voiced": false` until `tools/voice.py` has said them
+    /// in every language with a voice, and says nothing when tapped till
+    /// then.
+    #[serde(default = "yes")]
+    pub voiced: bool,
     /// Every thing with a name, by id.
     pub things: BTreeMap<String, Thing>,
     /// Words painted in the pictures, by id: a sign's, in every language.
@@ -351,6 +357,10 @@ impl Styles {
     }
 }
 
+fn yes() -> bool {
+    true
+}
+
 fn largest(rings: &[Ring]) -> Option<&[(f64, f64)]> {
     rings
         .iter()
@@ -364,6 +374,7 @@ fn largest(rings: &[Ring]) -> Option<&[(f64, f64)]> {
 pub const SOURCES: &[(&str, &str)] = &[
     ("kitchen", include_str!("../scenes/kitchen.json")),
     ("living-room", include_str!("../scenes/living-room.json")),
+    ("bathroom", include_str!("../scenes/bathroom.json")),
     ("street", include_str!("../scenes/street.json")),
     ("fruit-stand", include_str!("../scenes/fruit-stand.json")),
     (
@@ -925,6 +936,23 @@ mod tests {
     #[test]
     fn every_name_is_recorded_in_a_language_with_a_voice() {
         for (file, scene) in scenes() {
+            if !scene.voiced {
+                // none yet, and none at all: once they are made, the flag
+                // goes, so it cannot stay to keep the recordings unsaid
+                for lang in Lang::ALL {
+                    let code = lang.code();
+                    let dir = root().join("public/scenes").join(&scene.id).join("voice");
+                    let log = root()
+                        .join("art")
+                        .join(&scene.id)
+                        .join(format!("voice.{code}.json"));
+                    assert!(
+                        !dir.exists() && !log.exists(),
+                        "{file}: recordings for a scene that says \"voiced\": false — drop the flag once every language is recorded"
+                    );
+                }
+                continue;
+            }
             for lang in Lang::ALL {
                 let code = lang.code();
                 let dir = root()

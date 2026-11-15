@@ -14,6 +14,16 @@
   alone. Every thing in every scene has them, in its scene file, checked
   by `cargo test`: each is its name with harakat added, nothing else, and
   no letter is left without its vowel.
+- **The bathroom** — a new scene, after the living room in the list,
+  with 23 things: its tub and shower, its basin, its toilet with the bidet
+  sprayer, the shattaf, beside it, and what is used at each. Drawn in SVG,
+  the basic style, by a script, `art/bathroom/basic.py`, which writes its
+  regions too, and painted, realistic and Ghibli, seen from its open door.
+  Named in all eight languages, the Arabic with its harakat; not said yet.
+- **A scene before its recordings** — `"voiced": false` in a scene's
+  file: a thing tapped in it says nothing, `tools/voice.py` passes it by
+  unless it is named, and `cargo test` keeps it free of recordings till
+  the flag goes.
 
 ## [0.5.0] 2026-11-15
 

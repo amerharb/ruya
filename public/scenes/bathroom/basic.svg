@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024">
+	<!-- Ruya's bathroom, drawn by art/bathroom/basic.py: change the script
+	     and run it again, rather than this file. -->
+
+	<!-- the wooden floor, its planks, and the shade where it meets the
+	     wall -->
+	<rect y="800" width="1536" height="224" fill="#c99c6e" />
+	<path d="M0 850H1536M0 905H1536M0 965H1536" stroke="#b88a5c" stroke-width="3" />
+	<path d="M300 800V850M960 850V905M1240 800V850M180 905V965M760 905V965M1100 965V1024M420 965V1024" stroke="#b88a5c" stroke-width="3" />
+	<rect y="800" width="1536" height="8" fill="#b88a5c" />
+
+	<!-- the back wall, tiled from the floor to the top, a band of deeper
+	     tiles across it -->
+	<rect x="0" y="0" width="1536" height="800" fill="#dbedf0" />
+	<rect x="0" y="480" width="1536" height="32" fill="#b7dde3" />
+	<path d="M0 736H1536M0 672H1536M0 608H1536M0 544H1536M0 480H1536M0 416H1536M0 352H1536M0 288H1536M0 224H1536M0 160H1536M0 96H1536M0 32H1536M0 496H1536M64 0V796M128 0V796M192 0V796M256 0V796M320 0V796M384 0V796M448 0V796M512 0V796M576 0V796M640 0V796M704 0V796M768 0V796M832 0V796M896 0V796M960 0V796M1024 0V796M1088 0V796M1152 0V796M1216 0V796M1280 0V796M1344 0V796M1408 0V796M1472 0V796" fill="none" stroke="#c4dee3" stroke-width="4" stroke-linecap="round" />
+
+	<!-- the shower: a hand shower in its holder on a bar, its hose looping
+	     to the tap -->
+	<path d="M176 344L173.8 367.5L171.6 390.7L169.8 413.3L168.4 435.2L167.6 456.2L167.6 475.9L168.5 494.4L170.5 511.2L173.8 526.4L178.5 539.5L184.8 550.5L192.9 559.2L202.9 565.2L214.9 568.5L229.3 568.8L246 566" fill="none" stroke="#9aa7b0" stroke-width="10" stroke-linecap="round" />
+	<rect x="148" y="196" width="12" height="300" rx="6" fill="#c4ced5" />
+	<circle cx="154" cy="200" r="10" fill="#9aa7b0" />
+	<circle cx="154" cy="492" r="10" fill="#9aa7b0" />
+	<circle cx="246" cy="532" r="26" fill="#c4ced5" />
+	<circle cx="246" cy="532" r="11" fill="#9aa7b0" />
+	<path d="M246 532L286 520" fill="none" stroke="#9aa7b0" stroke-width="10" stroke-linecap="round" />
+	<rect x="238" y="556" width="16" height="14" rx="3" fill="#9aa7b0" />
+	<path d="M178 338L214 226" fill="none" stroke="#c4ced5" stroke-width="22" stroke-linecap="round" />
+	<rect x="142" y="284" width="50" height="24" rx="6" fill="#9aa7b0" />
+	<circle cx="226" cy="190" r="46" fill="#c4ced5" />
+	<circle cx="226" cy="190" r="36" fill="#e9eef1" />
+	<circle cx="226" cy="190" r="3.2" fill="#9aa7b0" />
+	<circle cx="238.4" cy="193.8" r="3.2" fill="#9aa7b0" />
+	<circle cx="228.9" cy="202.7" r="3.2" fill="#9aa7b0" />
+	<circle cx="216.5" cy="198.8" r="3.2" fill="#9aa7b0" />
+	<circle cx="213.6" cy="186.2" r="3.2" fill="#9aa7b0" />
+	<circle cx="223.1" cy="177.3" r="3.2" fill="#9aa7b0" />
+	<circle cx="235.5" cy="181.2" r="3.2" fill="#9aa7b0" />
+	<circle cx="249.9" cy="197.4" r="3.2" fill="#9aa7b0" />
+	<circle cx="243" cy="208.3" r="3.2" fill="#9aa7b0" />
+	<circle cx="231.5" cy="214.4" r="3.2" fill="#9aa7b0" />
+	<circle cx="218.6" cy="213.9" r="3.2" fill="#9aa7b0" />
+	<circle cx="207.7" cy="207" r="3.2" fill="#9aa7b0" />
+	<circle cx="201.6" cy="195.5" r="3.2" fill="#9aa7b0" />
+	<circle cx="202.1" cy="182.6" r="3.2" fill="#9aa7b0" />
+	<circle cx="209" cy="171.7" r="3.2" fill="#9aa7b0" />
+	<circle cx="220.5" cy="165.6" r="3.2" fill="#9aa7b0" />
+	<circle cx="233.4" cy="166.1" r="3.2" fill="#9aa7b0" />
+	<circle cx="244.3" cy="173" r="3.2" fill="#9aa7b0" />
+	<circle cx="250.4" cy="184.5" r="3.2" fill="#9aa7b0" />
+
+	<!-- the shower curtain on its rail, drawn back to the tub's far end -->
+	<path d="M24 94H606" stroke="#9aa7b0" stroke-width="10" stroke-linecap="round" fill="none" />
+	<circle cx="24" cy="94" r="11" fill="#9aa7b0" />
+	<circle cx="606" cy="94" r="11" fill="#9aa7b0" />
+	<path d="M598 104L598 612L430 612L437.1 573L443.7 533.4L449.8 493.2L455.3 452.4L460.4 411L465 369L469.1 326.4L472.7 283.1L475.8 239.2L478.3 194.8L480.4 149.7L482 104Z" fill="#ef9c8a" />
+	<path d="M502 104L510 104L496 612L468 612Z" fill="#dd8676" />
+	<path d="M528 104L536 104L544 612L512 612Z" fill="#dd8676" />
+	<path d="M554 104L562 104L586 612L558 612Z" fill="#dd8676" />
+	<path d="M581 104L587 104L606 612L590 612Z" fill="#dd8676" />
+	<circle cx="534" cy="140" r="6" fill="#fbe3dc" />
+	<circle cx="578" cy="140" r="6" fill="#fbe3dc" />
+	<circle cx="512" cy="190" r="6" fill="#fbe3dc" />
+	<circle cx="556" cy="190" r="6" fill="#fbe3dc" />
+	<circle cx="490" cy="240" r="6" fill="#fbe3dc" />
+	<circle cx="534" cy="240" r="6" fill="#fbe3dc" />
+	<circle cx="578" cy="240" r="6" fill="#fbe3dc" />
+	<circle cx="512" cy="290" r="6" fill="#fbe3dc" />
+	<circle cx="556" cy="290" r="6" fill="#fbe3dc" />
+	<circle cx="490" cy="340" r="6" fill="#fbe3dc" />
+	<circle cx="534" cy="340" r="6" fill="#fbe3dc" />
+	<circle cx="578" cy="340" r="6" fill="#fbe3dc" />
+	<circle cx="512" cy="390" r="6" fill="#fbe3dc" />
+	<circle cx="556" cy="390" r="6" fill="#fbe3dc" />
+	<circle cx="490" cy="440" r="6" fill="#fbe3dc" />
+	<circle cx="534" cy="440" r="6" fill="#fbe3dc" />
+	<circle cx="578" cy="440" r="6" fill="#fbe3dc" />
+	<circle cx="468" cy="490" r="6" fill="#fbe3dc" />
+	<circle cx="512" cy="490" r="6" fill="#fbe3dc" />
+	<circle cx="556" cy="490" r="6" fill="#fbe3dc" />
+	<circle cx="490" cy="540" r="6" fill="#fbe3dc" />
+	<circle cx="534" cy="540" r="6" fill="#fbe3dc" />
+	<circle cx="578" cy="540" r="6" fill="#fbe3dc" />
+	<circle cx="468" cy="590" r="6" fill="#fbe3dc" />
+	<circle cx="512" cy="590" r="6" fill="#fbe3dc" />
+	<circle cx="556" cy="590" r="6" fill="#fbe3dc" />
+	<circle cx="488" cy="104" r="7" fill="#9aa7b0" />
+	<circle cx="488" cy="104" r="3.5" fill="#dbedf0" />
+	<circle cx="510" cy="104" r="7" fill="#9aa7b0" />
+	<circle cx="510" cy="104" r="3.5" fill="#dbedf0" />
+	<circle cx="532" cy="104" r="7" fill="#9aa7b0" />
+	<circle cx="532" cy="104" r="3.5" fill="#dbedf0" />
+	<circle cx="554" cy="104" r="7" fill="#9aa7b0" />
+	<circle cx="554" cy="104" r="3.5" fill="#dbedf0" />
+	<circle cx="576" cy="104" r="7" fill="#9aa7b0" />
+	<circle cx="576" cy="104" r="3.5" fill="#dbedf0" />
+	<circle cx="598" cy="104" r="7" fill="#9aa7b0" />
+	<circle cx="598" cy="104" r="3.5" fill="#dbedf0" />
+
+	<!-- the bathtub, on its four feet -->
+	<ellipse cx="315" cy="838" rx="270" ry="9" fill="#b88a5c" />
+	<path d="M96 780L138 780L134 812L146 834L98 836L104 812Z" fill="#d4a84a" />
+	<path d="M534 780L492 780L496 812L484 834L532 836L526 812Z" fill="#d4a84a" />
+	<path d="M44 616L586 616L580.7 676.4L571.2 721.2L557.9 752.7L541.2 773.2L521.7 785.3L499.7 791.2L475.6 793.3L450 794L180 794L154.4 793.3L130.3 791.2L108.3 785.3L88.8 773.2L72.1 752.7L58.8 721.2L49.3 676.4L44 616Z" fill="#fbfcfc" />
+	<path d="M70 730Q84 784 170 786H460Q546 784 560 730Q548 772 460 774H170Q82 772 70 730Z" fill="#e1e8ec" />
+	<rect x="44" y="616" width="542" height="10" fill="#e1e8ec" />
+	<rect x="30" y="590" width="570" height="28" rx="14" fill="#ffffff" />
+
+	<!-- a bottle of shampoo on the tub's rim -->
+	<rect x="54" y="474" width="58" height="118" rx="14" fill="#7d5ba6" />
+	<rect x="64" y="452" width="38" height="26" rx="6" fill="#5e4385" />
+	<rect x="62" y="508" width="42" height="52" rx="6" fill="#f1ecf7" />
+	<circle cx="83" cy="534" r="13" fill="#b9a6d9" />
+	<rect x="62" y="486" width="10" height="92" rx="5" fill="#9479bf" />
+
+	<!-- a sponge on the tub's rim -->
+	<path d="M274 590Q266 566 278 548Q296 532 322 538Q348 532 362 550Q372 570 364 590Z" fill="#f2c56b" />
+	<circle cx="286" cy="560" r="4" fill="#d9a548" />
+	<circle cx="304" cy="552" r="3" fill="#d9a548" />
+	<circle cx="320" cy="566" r="5" fill="#d9a548" />
+	<circle cx="338" cy="552" r="3.5" fill="#d9a548" />
+	<circle cx="352" cy="572" r="4" fill="#d9a548" />
+	<circle cx="298" cy="578" r="3.5" fill="#d9a548" />
+	<circle cx="332" cy="580" r="3" fill="#d9a548" />
+	<circle cx="282" cy="580" r="2.5" fill="#d9a548" />
+	<circle cx="352" cy="558" r="2.5" fill="#d9a548" />
+
+	<!-- a rubber duck on the tub's rim -->
+	<path d="M402 592Q394 556 418 546Q446 540 470 552L484 540Q490 562 476 578Q470 592 456 592Z" fill="#f6d34e" />
+	<path d="M430 566Q446 556 462 566Q452 580 432 576Z" fill="#ecc23a" />
+	<circle cx="424" cy="520" r="24" fill="#f6d34e" />
+	<path d="M402 520L382 526L386 534L404 532Z" fill="#e8902a" />
+	<circle cx="417" cy="513" r="3.5" fill="#2f3a44" />
+
+	<!-- the bath mat on the floor before the tub -->
+	<path d="M156 874H444Q468 874 474 896L484 934Q488 954 464 954H136Q112 954 116 934L126 896Q132 874 156 874Z" fill="#6fa8c9" />
+	<path d="M150 888H450M142 914H458M134 940H466" fill="none" stroke="#93c0db" stroke-width="8" stroke-linecap="round" />
+	<path d="M126 892h-14M124.3 901h-14M122.7 910h-14M121 919h-14M119.3 928h-14M117.7 937h-14M116 946h-14M474 892h14M475.7 901h14M477.3 910h14M479 919h14M480.7 928h14M482.3 937h14M484 946h14" fill="none" stroke="#6fa8c9" stroke-width="4" stroke-linecap="round" />
+
+	<!-- the mirror, and the shelf under it -->
+	<rect x="666" y="70" width="248" height="276" rx="22" fill="#d9a66b" />
+	<rect x="682" y="86" width="216" height="244" rx="12" fill="#cfe7f1" />
+	<path d="M720 330L786 86L820 86L754 330Z" fill="#e3f2f8" />
+	<path d="M772 330L838 86L852 86L786 330Z" fill="#e3f2f8" />
+	<path d="M640 448L652 448L652 468Z" fill="#9aa7b0" />
+	<path d="M948 448L960 448L948 468Z" fill="#9aa7b0" />
+	<rect x="612" y="436" width="376" height="12" rx="4" fill="#f5f3ee" />
+	<rect x="616" y="446" width="368" height="4" fill="#d9dfe3" />
+
+	<!-- a toothbrush in a cup on the shelf -->
+	<rect x="646" y="426" width="104" height="12" rx="6" fill="#5b8db8" transform="rotate(-105 646 432)" />
+	<rect x="666" y="426" width="40" height="12" rx="6" fill="#8fb4d6" transform="rotate(-105 646 432)" />
+	<path d="M613.8 335L612.6 322.9L620.4 320.8L625.4 331.9Z" fill="#5b8db8" />
+	<rect x="758" y="425" width="34" height="14" rx="6" fill="#5b8db8" transform="rotate(-105 646 432)" />
+	<rect x="761" y="438" width="28" height="14" rx="2" fill="#ffffff" transform="rotate(-105 646 432)" />
+	<path d="M622 315.2L633.6 312.1M620.7 310.4L632.3 307.3M619.4 305.6L631 302.5M618.1 300.8L629.7 297.6M616.8 295.9L628.4 292.8" fill="none" stroke="#b9d7ea" stroke-width="2.5" stroke-linecap="round" />
+	<path d="M622 386L674 386L670 436L626 436Z" fill="#bfdfe9" />
+	<path d="M630 392L640 392L638 430L633 430Z" fill="#e3f2f6" />
+
+	<!-- the toothpaste, standing on its cap -->
+	<rect x="710" y="416" width="24" height="20" rx="4" fill="#e26d5a" />
+	<path d="M698 402L746 402L734 420L710 420Z" fill="#f1f3f4" />
+	<path d="M692 346L752 346L746 404L698 404Z" fill="#fbfcfc" />
+	<path d="M694 366L750 366L748 386L696 386Z" fill="#5b8db8" />
+	<path d="M695 376L749 376L749 380L695 380Z" fill="#e26d5a" />
+	<rect x="689" y="334" width="66" height="14" rx="3" fill="#e3e8eb" />
+	<path d="M695 336V346M702 336V346M709 336V346M716 336V346M723 336V346M730 336V346M737 336V346M744 336V346M751 336V346" fill="none" stroke="#c4ced5" stroke-width="2" stroke-linecap="round" />
+
+	<!-- a comb, leaning on the wall -->
+	<rect x="864" y="416" width="132" height="15" rx="5" fill="#3d5a73" transform="rotate(-118 864 430)" />
+	<path d="M861.2 424.7L877.1 416.3M858.4 419.4L874.3 411M855.5 414.1L871.4 405.7M852.7 408.8L868.6 400.4M849.9 403.5L865.8 395.1M847.1 398.2L863 389.8M844.3 392.9L860.2 384.5M841.5 387.6L857.4 379.2M838.6 382.3L854.5 373.9M835.8 377L851.7 368.6M833 371.7L848.9 363.3M830.2 366.4L846.1 358M827.4 361.1L843.3 352.7M824.6 355.8L840.5 347.4M821.7 350.5L837.6 342.1M818.9 345.2L834.8 336.8M816.1 339.9L832 331.5M813.3 334.6L829.2 326.2M810.5 329.3L826.4 320.9M807.7 324L823.6 315.6M804.8 318.7L820.7 310.3" fill="none" stroke="#3d5a73" stroke-width="3.5" stroke-linecap="round" />
+
+	<!-- a hairbrush, leaning on the wall -->
+	<rect x="904" y="425" width="90" height="18" rx="9" fill="#b98250" transform="rotate(-70 904 434)" />
+	<path d="M924.3 352L923.7 339L950 348.6L941.2 358.1Z" fill="#b98250" />
+	<ellipse cx="947.1" cy="315.6" rx="40" ry="30" fill="#b98250" transform="rotate(-70 947.1 315.6)" />
+	<ellipse cx="947.4" cy="314.7" rx="32" ry="22" fill="#4a3628" transform="rotate(-70 947.4 314.7)" />
+	<circle cx="931.7" cy="334.5" r="2.4" fill="#e8dccb" />
+	<circle cx="939.2" cy="337.2" r="2.4" fill="#e8dccb" />
+	<circle cx="946.7" cy="339.9" r="2.4" fill="#e8dccb" />
+	<circle cx="926.9" cy="324.2" r="2.4" fill="#e8dccb" />
+	<circle cx="934.4" cy="327" r="2.4" fill="#e8dccb" />
+	<circle cx="942" cy="329.7" r="2.4" fill="#e8dccb" />
+	<circle cx="949.5" cy="332.4" r="2.4" fill="#e8dccb" />
+	<circle cx="957" cy="335.2" r="2.4" fill="#e8dccb" />
+	<circle cx="929.7" cy="316.7" r="2.4" fill="#e8dccb" />
+	<circle cx="937.2" cy="319.4" r="2.4" fill="#e8dccb" />
+	<circle cx="944.7" cy="322.2" r="2.4" fill="#e8dccb" />
+	<circle cx="952.2" cy="324.9" r="2.4" fill="#e8dccb" />
+	<circle cx="959.7" cy="327.6" r="2.4" fill="#e8dccb" />
+	<circle cx="932.4" cy="309.2" r="2.4" fill="#e8dccb" />
+	<circle cx="939.9" cy="311.9" r="2.4" fill="#e8dccb" />
+	<circle cx="947.4" cy="314.7" r="2.4" fill="#e8dccb" />
+	<circle cx="955" cy="317.4" r="2.4" fill="#e8dccb" />
+	<circle cx="962.5" cy="320.1" r="2.4" fill="#e8dccb" />
+	<circle cx="935.1" cy="301.7" r="2.4" fill="#e8dccb" />
+	<circle cx="942.7" cy="304.4" r="2.4" fill="#e8dccb" />
+	<circle cx="950.2" cy="307.1" r="2.4" fill="#e8dccb" />
+	<circle cx="957.7" cy="309.9" r="2.4" fill="#e8dccb" />
+	<circle cx="965.2" cy="312.6" r="2.4" fill="#e8dccb" />
+	<circle cx="937.9" cy="294.2" r="2.4" fill="#e8dccb" />
+	<circle cx="945.4" cy="296.9" r="2.4" fill="#e8dccb" />
+	<circle cx="952.9" cy="299.6" r="2.4" fill="#e8dccb" />
+	<circle cx="960.4" cy="302.4" r="2.4" fill="#e8dccb" />
+	<circle cx="967.9" cy="305.1" r="2.4" fill="#e8dccb" />
+	<circle cx="948.1" cy="289.4" r="2.4" fill="#e8dccb" />
+	<circle cx="955.6" cy="292.1" r="2.4" fill="#e8dccb" />
+	<circle cx="963.2" cy="294.8" r="2.4" fill="#e8dccb" />
+
+	<!-- the washbasin on its pedestal -->
+	<ellipse cx="790" cy="832" rx="70" ry="6" fill="#b88a5c" />
+	<path d="M754 640H826L834 806Q836 826 852 830H728Q744 826 746 806Z" fill="#fbfcfc" />
+	<path d="M806 646L812 806Q814 820 826 824H812Q800 820 800 806L796 646Z" fill="#e1e8ec" />
+	<path d="M646 566H934Q928 640 846 650H734Q652 640 646 566Z" fill="#fbfcfc" />
+	<path d="M670 600Q690 638 740 642H840Q890 638 910 600Q896 628 840 632H740Q684 628 670 600Z" fill="#e1e8ec" />
+	<rect x="632" y="548" width="316" height="20" rx="10" fill="#ffffff" />
+
+	<!-- the faucet at the basin's back -->
+	<rect x="772" y="540" width="40" height="12" rx="4" fill="#9aa7b0" />
+	<path d="M792 542L791.6 528.4L790.4 516.6L788.4 506.4L785.6 497.8L782 491L777.6 485.8L772.4 482.4L766.4 480.6L759.6 480.4L752 482L750 506" fill="none" stroke="#c4ced5" stroke-width="16" stroke-linecap="round" />
+	<rect x="742" y="500" width="16" height="10" rx="3" fill="#9aa7b0" />
+	<path d="M794 494L824 474" fill="none" stroke="#9aa7b0" stroke-width="9" stroke-linecap="round" />
+
+	<!-- a bar of soap on its dish, bubbles over it -->
+	<ellipse cx="684" cy="546" rx="42" ry="7" fill="#c4ced5" />
+	<rect x="652" y="512" width="64" height="32" rx="13" fill="#f3a6b8" />
+	<rect x="662" y="518" width="30" height="8" rx="4" fill="#f8c7d3" />
+	<circle cx="668" cy="496" r="8" fill="#f6fbfd" />
+	<circle cx="665.2" cy="493.2" r="2.4" fill="#ffffff" />
+	<circle cx="688" cy="486" r="6" fill="#f6fbfd" />
+	<circle cx="685.9" cy="483.9" r="1.8" fill="#ffffff" />
+	<circle cx="704" cy="498" r="7" fill="#f6fbfd" />
+	<circle cx="701.5" cy="495.6" r="2.1" fill="#ffffff" />
+
+	<!-- a roll of toilet paper on its holder -->
+	<rect x="994" y="586" width="14" height="46" rx="4" fill="#9aa7b0" />
+	<rect x="1004" y="576" width="82" height="70" rx="12" fill="#ffffff" />
+	<rect x="1004" y="634" width="82" height="10" rx="5" fill="#e9eef1" />
+	<ellipse cx="1008" cy="611" rx="13" ry="35" fill="#eef2f4" />
+	<ellipse cx="1008" cy="611" rx="6" ry="15" fill="#c9a06b" />
+	<rect x="1044" y="620" width="42" height="96" rx="2" fill="#ffffff" />
+	<path d="M1046 680H1084" fill="none" stroke="#d9e0e4" stroke-width="2" stroke-linecap="round" />
+	<rect x="1044" y="620" width="42" height="6" fill="#e9eef1" />
+
+	<!-- a towel on its rail -->
+	<path d="M1102 238H1318" stroke="#c4ced5" stroke-width="10" stroke-linecap="round" fill="none" />
+	<circle cx="1102" cy="238" r="10" fill="#9aa7b0" />
+	<circle cx="1318" cy="238" r="10" fill="#9aa7b0" />
+	<rect x="1138" y="226" width="144" height="30" rx="14" fill="#4a7aa6" />
+	<rect x="1138" y="238" width="144" height="196" rx="6" fill="#5b8db8" />
+	<rect x="1138" y="376" width="144" height="12" fill="#e9f1f8" />
+	<rect x="1138" y="396" width="144" height="8" fill="#e9f1f8" />
+	<path d="M1144 434V446M1154 434V446M1164 434V446M1174 434V446M1184 434V446M1194 434V446M1204 434V446M1214 434V446M1224 434V446M1234 434V446M1244 434V446M1254 434V446M1264 434V446M1274 434V446" fill="none" stroke="#5b8db8" stroke-width="4" stroke-linecap="round" />
+
+	<!-- the bidet sprayer in its clip, its hose down to a valve by the
+	     floor -->
+	<rect x="1355" y="526" width="12" height="30" rx="3" fill="#9aa7b0" />
+	<path d="M1361 612L1361.4 626.1L1362.3 639.3L1363.4 651.5L1364.7 662.8L1366.1 673.3L1367.3 683L1368.4 692L1369.1 700.2L1369.4 707.9L1369.1 715L1368.1 721.5L1366.2 727.6L1363.4 733.2L1359.5 738.5L1354.4 743.4L1348 748" fill="none" stroke="#9aa7b0" stroke-width="7" stroke-linecap="round" />
+	<circle cx="1342" cy="770" r="13" fill="#c4ced5" />
+	<circle cx="1342" cy="770" r="7" fill="#9aa7b0" />
+	<rect x="1336" y="746" width="12" height="22" fill="#c4ced5" />
+	<rect x="1333" y="740" width="18" height="9" rx="3" fill="#9aa7b0" />
+	<rect x="1352" y="764" width="20" height="12" rx="5" fill="#ffffff" />
+	<rect x="1350" y="546" width="22" height="68" rx="10" fill="#f4f6f7" />
+	<rect x="1364" y="552" width="8" height="56" rx="4" fill="#e1e8ec" />
+	<path d="M1350 560L1342 562L1336 600L1344 602Z" fill="#9aa7b0" />
+	<rect x="1361" y="543" width="40" height="26" rx="11" fill="#f4f6f7" transform="rotate(-135 1361 556)" />
+	<rect x="1397" y="544" width="9" height="24" rx="4" fill="#c4ced5" transform="rotate(-135 1361 556)" />
+	<rect x="1344" y="568" width="34" height="14" rx="6" fill="#c4ced5" />
+
+	<!-- the toilet, its lid up -->
+	<ellipse cx="1210" cy="838" rx="74" ry="6" fill="#b88a5c" />
+	<rect x="1198" y="454" width="32" height="12" rx="4" fill="#9aa7b0" />
+	<rect x="1124" y="476" width="172" height="138" rx="10" fill="#fbfcfc" />
+	<rect x="1114" y="462" width="192" height="20" rx="8" fill="#ffffff" />
+	<path d="M1112 694Q1118 770 1170 790L1162 826H1258L1250 790Q1302 770 1308 694Z" fill="#fbfcfc" />
+	<path d="M1262 704Q1284 760 1238 788L1244 822H1258L1250 790Q1294 768 1300 704Z" fill="#e1e8ec" />
+	<rect x="1150" y="820" width="120" height="16" rx="8" fill="#e1e8ec" />
+	<rect x="1144" y="520" width="132" height="166" rx="54" fill="#f2f5f7" />
+	<rect x="1158" y="536" width="104" height="136" rx="44" fill="#fbfcfc" />
+	<ellipse cx="1210" cy="692" rx="106" ry="30" fill="#ffffff" />
+	<ellipse cx="1210" cy="692" rx="74" ry="17" fill="#a9d6e6" />
+	<ellipse cx="1210" cy="688" rx="74" ry="12" fill="#d4eaf1" />
+
+	<!-- the hair dryer in its holder on the wall -->
+	<path d="M1470 396L1470.8 404.7L1470.2 412.3L1468.5 418.9L1465.9 424.5L1462.6 429.5L1458.8 433.8L1454.7 437.7L1450.5 441.2L1446.5 444.7L1442.8 448.1L1439.7 451.6L1437.4 455.3L1436 459.5L1435.9 464.3L1437.1 469.7L1440 476L1442.5 479.9L1445.6 482.6L1449 484.2L1452.7 484.8L1456.5 484.6L1460.5 483.5L1464.3 481.7L1468 479.2L1471.4 476.3L1474.4 472.9L1476.9 469.1L1478.8 465L1480 460.8L1480.3 456.5L1479.7 452.2L1478 448" fill="none" stroke="#4a4f55" stroke-width="6" stroke-linecap="round" />
+	<rect x="1442" y="279" width="106" height="34" rx="14" fill="#d9536a" transform="rotate(78 1446 296)" />
+	<rect x="1536" y="278" width="14" height="36" rx="6" fill="#b8445a" transform="rotate(78 1446 296)" />
+	<path d="M1352 276L1388 268L1388 312L1352 304Z" fill="#9aa7b0" />
+	<rect x="1376" y="256" width="112" height="64" rx="30" fill="#d9536a" />
+	<circle cx="1488" cy="288" r="30" fill="#b8445a" />
+	<circle cx="1488" cy="288" r="20" fill="#9c3a4d" />
+	<path d="M1474 288H1502M1488 274V302" fill="none" stroke="#c8687b" stroke-width="3" stroke-linecap="round" />
+	<rect x="1450" y="312" width="20" height="10" rx="4" fill="#f2d0d6" />
+	<rect x="1418" y="226" width="22" height="36" rx="4" fill="#9aa7b0" />
+	<rect x="1412" y="252" width="34" height="72" rx="8" fill="#c4ced5" />
+
+	<!-- the laundry basket in the corner -->
+	<ellipse cx="1460" cy="846" rx="68" ry="7" fill="#b88a5c" />
+	<path d="M1398 626H1522L1510 828Q1508 846 1490 846H1428Q1410 846 1408 828Z" fill="#d9b27c" />
+	<path d="M1405.3 650h10M1423.3 650h10M1441.3 650h10M1459.3 650h10M1477.3 650h10M1495.3 650h10M1415.3 668h10M1433.3 668h10M1451.3 668h10M1469.3 668h10M1487.3 668h10M1407.3 686h10M1425.3 686h10M1443.3 686h10M1461.3 686h10M1479.3 686h10M1497.3 686h10M1417.3 704h10M1435.3 704h10M1453.3 704h10M1471.3 704h10M1489.3 704h10M1409.2 722h10M1427.2 722h10M1445.2 722h10M1463.2 722h10M1481.2 722h10M1499.2 722h10M1419.2 740h10M1437.2 740h10M1455.2 740h10M1473.2 740h10M1491.2 740h10M1411.2 758h10M1429.2 758h10M1447.2 758h10M1465.2 758h10M1483.2 758h10M1421.2 776h10M1439.2 776h10M1457.2 776h10M1475.2 776h10M1493.2 776h10M1413.2 794h10M1431.2 794h10M1449.2 794h10M1467.2 794h10M1485.2 794h10M1423.1 812h10M1441.1 812h10M1459.1 812h10M1477.1 812h10M1495.1 812h10M1415.1 830h10M1433.1 830h10M1451.1 830h10M1469.1 830h10M1487.1 830h10" fill="none" stroke="#c49558" stroke-width="8" stroke-linecap="round" />
+	<rect x="1390" y="612" width="140" height="22" rx="9" fill="#c99c62" />
+	<ellipse cx="1424" cy="652" rx="14" ry="7" fill="#8a6a4a" />
+	<ellipse cx="1496" cy="652" rx="14" ry="7" fill="#8a6a4a" />
+
+	<!-- the bathroom scale on the floor -->
+	<path d="M1290 950H1454L1446 966Q1442 972 1434 972H1310Q1302 972 1298 966Z" fill="#9aa7b0" />
+	<path d="M1318 892H1426Q1440 892 1444 904L1454 942Q1456 952 1444 952H1300Q1288 952 1290 942L1300 904Q1304 892 1318 892Z" fill="#eef1f3" />
+	<rect x="1346" y="898" width="52" height="18" rx="4" fill="#3d5a73" />
+	<path d="M1372 900V914" fill="none" stroke="#e26d5a" stroke-width="3" stroke-linecap="round" />
+	<ellipse cx="1340" cy="932" rx="24" ry="9" fill="#d6dde2" />
+	<ellipse cx="1404" cy="932" rx="24" ry="9" fill="#d6dde2" />
+</svg>

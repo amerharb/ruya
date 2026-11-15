@@ -1,0 +1,291 @@
+{
+	"id": "bathroom",
+	"name": { "en": "bathroom", "ar": "حمام", "de": "das Badezimmer", "sv": "ett badrum", "es": "el cuarto de baño", "uk": "ванна кімната", "he": "חדר אמבטיה", "ja": "浴室" },
+	"voiced": false,
+	"things": {
+		"bathtub": {
+			"name": { "en": "bathtub", "ar": "حوض استحمام", "de": "die Badewanne", "sv": "ett badkar", "es": "la bañera", "uk": "ванна", "he": "אמבטיה", "ja": "浴槽" },
+			"plural": { "en": "bathtubs", "ar": "أحواض استحمام", "de": "die Badewannen", "sv": "badkar", "es": "las bañeras", "uk": "ванни", "he": "אמבטיות" },
+			"dual": { "ar": "حوضا استحمام" },
+			"reading": { "ar": "حَوْضُ اسْتِحْمَام", "ja": "浴槽[よくそう]" },
+			"dual_reading": { "ar": "حَوْضَا اسْتِحْمَام" },
+			"plural_reading": { "ar": "أَحْوَاضُ اسْتِحْمَام" }
+		},
+		"shower": {
+			"name": { "en": "shower", "ar": "دش", "de": "die Dusche", "sv": "en dusch", "es": "la ducha", "uk": "душ", "he": "מקלחת", "ja": "シャワー" },
+			"plural": { "en": "showers", "ar": "دشات", "de": "die Duschen", "sv": "duschar", "es": "las duchas", "uk": "душі", "he": "מקלחות" },
+			"dual": { "ar": "دشان" },
+			"reading": { "ar": "دُشّ" },
+			"dual_reading": { "ar": "دُشَّان" },
+			"plural_reading": { "ar": "دُشَّات" },
+			"note": "ar دش, the word as it is written and said; دشات its plural"
+		},
+		"shower-curtain": {
+			"name": { "en": "shower curtain", "ar": "ستارة دش", "de": "der Duschvorhang", "sv": "ett duschdraperi", "es": "la cortina de ducha", "uk": "шторка для душу", "he": "וילון מקלחת", "ja": "シャワーカーテン" },
+			"plural": { "en": "shower curtains", "ar": "ستائر دش", "de": "die Duschvorhänge", "sv": "duschdraperier", "es": "las cortinas de ducha", "uk": "шторки для душу", "he": "וילונות מקלחת" },
+			"dual": { "ar": "ستارتا دش" },
+			"reading": { "ar": "سِتَارَةُ دُشّ" },
+			"dual_reading": { "ar": "سِتَارَتَا دُشّ" },
+			"plural_reading": { "ar": "سَتَائِرُ دُشّ" }
+		},
+		"toilet": {
+			"name": { "en": "toilet", "ar": "مرحاض", "de": "die Toilette", "sv": "en toalett", "es": "el inodoro", "uk": "унітаз", "he": "אסלה", "ja": "トイレ" },
+			"plural": { "en": "toilets", "ar": "مراحيض", "de": "die Toiletten", "sv": "toaletter", "es": "los inodoros", "uk": "унітази", "he": "אסלות" },
+			"dual": { "ar": "مرحاضان" },
+			"reading": { "ar": "مِرْحَاض" },
+			"dual_reading": { "ar": "مِرْحَاضَان" },
+			"plural_reading": { "ar": "مَرَاحِيض" },
+			"note": "the bowl: es inodoro, váter as often in speech; uk унітаз; he אסלה"
+		},
+		"toilet-paper": {
+			"name": { "en": "toilet paper", "ar": "ورق حمام", "de": "das Toilettenpapier", "sv": "en toarulle", "es": "el papel higiénico", "uk": "туалетний папір", "he": "נייר טואלט", "ja": "トイレットペーパー" },
+			"plural": { "en": "rolls of toilet paper", "ar": "لفات ورق حمام", "de": "die Toilettenpapierrollen", "sv": "toarullar", "es": "los rollos de papel higiénico", "uk": "рулони туалетного паперу", "he": "גלילי נייר טואלט" },
+			"dual": { "ar": "لفتا ورق حمام" },
+			"reading": { "ar": "وَرَقُ حَمَّام" },
+			"dual_reading": { "ar": "لَفَّتَا وَرَقِ حَمَّام" },
+			"plural_reading": { "ar": "لَفَّاتُ وَرَقِ حَمَّام" },
+			"note": "a roll of it: the name for one is the paper, the plural counts the rolls; sv toarulle, the roll, as it is called"
+		},
+		"bidet-sprayer": {
+			"name": { "en": "bidet sprayer", "ar": "شطافة", "de": "die Hygienedusche", "sv": "en bidédusch", "es": "la ducha higiénica", "uk": "гігієнічний душ", "he": "שוטפן", "ja": "ビデシャワー" },
+			"plural": { "en": "bidet sprayers", "ar": "شطافات", "de": "die Hygieneduschen", "sv": "bidéduschar", "es": "las duchas higiénicas", "uk": "гігієнічні душі", "he": "שוטפנים" },
+			"dual": { "ar": "شطافتان" },
+			"reading": { "ar": "شَطَّافَة" },
+			"dual_reading": { "ar": "شَطَّافَتَان" },
+			"plural_reading": { "ar": "شَطَّافَات" },
+			"note": "the hand sprayer by the toilet, the shattaf: ar شطافة; de Hygienedusche, es ducha higiénica, uk гігієнічний душ, a hygiene shower; he שוטפן, a rinser; ja ビデシャワー, a bidet shower, Japan washing with a seat that sprays instead"
+		},
+		"sink": {
+			"name": { "en": "sink", "ar": "مغسلة", "de": "das Waschbecken", "sv": "ett handfat", "es": "el lavabo", "uk": "умивальник", "he": "כיור", "ja": "洗面台" },
+			"plural": { "en": "sinks", "ar": "مغاسل", "de": "die Waschbecken", "sv": "handfat", "es": "los lavabos", "uk": "умивальники", "he": "כיורים" },
+			"dual": { "ar": "مغسلتان" },
+			"reading": { "ar": "مِغْسَلَة", "ja": "洗面台[せんめんだい]" },
+			"dual_reading": { "ar": "مِغْسَلَتَان" },
+			"plural_reading": { "ar": "مَغَاسِل" },
+			"note": "the washbasin, not the kitchen's sink: ar مغسلة, de Waschbecken, sv handfat, es lavabo, uk умивальник, ja 洗面台"
+		},
+		"faucet": {
+			"name": { "en": "faucet", "ar": "صنبور", "de": "der Wasserhahn", "sv": "en kran", "es": "el grifo", "uk": "кран", "he": "ברז", "ja": "蛇口" },
+			"plural": { "en": "faucets", "ar": "صنابير", "de": "die Wasserhähne", "sv": "kranar", "es": "los grifos", "uk": "крани", "he": "ברזים" },
+			"dual": { "ar": "صنبوران" },
+			"reading": { "ar": "صُنْبُور", "ja": "蛇口[じゃぐち]" },
+			"dual_reading": { "ar": "صُنْبُورَان" },
+			"plural_reading": { "ar": "صَنَابِير" }
+		},
+		"mirror": {
+			"name": { "en": "mirror", "ar": "مرآة", "de": "der Spiegel", "sv": "en spegel", "es": "el espejo", "uk": "дзеркало", "he": "מראה", "ja": "鏡" },
+			"plural": { "en": "mirrors", "ar": "مرايا", "de": "die Spiegel", "sv": "speglar", "es": "los espejos", "uk": "дзеркала", "he": "מראות" },
+			"dual": { "ar": "مرآتان" },
+			"reading": { "ar": "مِرْآة", "ja": "鏡[かがみ]" },
+			"dual_reading": { "ar": "مِرْآتَان" },
+			"plural_reading": { "ar": "مَرَايَا" }
+		},
+		"towel": {
+			"name": { "en": "towel", "ar": "منشفة", "de": "das Handtuch", "sv": "en handduk", "es": "la toalla", "uk": "рушник", "he": "מגבת", "ja": "タオル" },
+			"plural": { "en": "towels", "ar": "مناشف", "de": "die Handtücher", "sv": "handdukar", "es": "las toallas", "uk": "рушники", "he": "מגבות" },
+			"dual": { "ar": "منشفتان" },
+			"reading": { "ar": "مِنْشَفَة" },
+			"dual_reading": { "ar": "مِنْشَفَتَان" },
+			"plural_reading": { "ar": "مَنَاشِف" }
+		},
+		"bath-mat": {
+			"name": { "en": "bath mat", "ar": "سجادة حمام", "de": "die Badematte", "sv": "en badrumsmatta", "es": "la alfombrilla de baño", "uk": "килимок для ванної", "he": "שטיח אמבטיה", "ja": "バスマット" },
+			"plural": { "en": "bath mats", "ar": "سجادات حمام", "de": "die Badematten", "sv": "badrumsmattor", "es": "las alfombrillas de baño", "uk": "килимки для ванної", "he": "שטיחי אמבטיה" },
+			"dual": { "ar": "سجادتا حمام" },
+			"reading": { "ar": "سَجَّادَةُ حَمَّام" },
+			"dual_reading": { "ar": "سَجَّادَتَا حَمَّام" },
+			"plural_reading": { "ar": "سَجَّادَاتُ حَمَّام" }
+		},
+		"soap": {
+			"name": { "en": "soap", "ar": "صابونة", "de": "die Seife", "sv": "en tvål", "es": "el jabón", "uk": "мило", "he": "סבון", "ja": "せっけん" },
+			"plural": { "en": "bars of soap", "ar": "صابونات", "de": "die Seifen", "sv": "tvålar", "es": "las pastillas de jabón", "uk": "шматки мила", "he": "סבונים" },
+			"dual": { "ar": "صابونتان" },
+			"reading": { "ar": "صَابُونَة" },
+			"dual_reading": { "ar": "صَابُونَتَان" },
+			"plural_reading": { "ar": "صَابُونَات" },
+			"note": "a bar of it: en and es count the bars, uk the pieces; ja せっけん, in kana, as it is usually written"
+		},
+		"toothbrush": {
+			"name": { "en": "toothbrush", "ar": "فرشاة أسنان", "de": "die Zahnbürste", "sv": "en tandborste", "es": "el cepillo de dientes", "uk": "зубна щітка", "he": "מברשת שיניים", "ja": "歯ブラシ" },
+			"plural": { "en": "toothbrushes", "ar": "فرش أسنان", "de": "die Zahnbürsten", "sv": "tandborstar", "es": "los cepillos de dientes", "uk": "зубні щітки", "he": "מברשות שיניים" },
+			"dual": { "ar": "فرشاتا أسنان" },
+			"reading": { "ar": "فُرْشَاةُ أَسْنَان", "ja": "歯[は]ブラシ" },
+			"dual_reading": { "ar": "فُرْشَاتَا أَسْنَان" },
+			"plural_reading": { "ar": "فُرَشُ أَسْنَان" }
+		},
+		"toothpaste": {
+			"name": { "en": "toothpaste", "ar": "معجون أسنان", "de": "die Zahnpasta", "sv": "en tandkräm", "es": "la pasta de dientes", "uk": "зубна паста", "he": "משחת שיניים", "ja": "歯磨き粉" },
+			"plural": { "en": "tubes of toothpaste", "ar": "معاجين أسنان", "de": "die Zahnpastatuben", "sv": "tandkrämstuber", "es": "los tubos de pasta de dientes", "uk": "тюбики зубної пасти", "he": "משחות שיניים" },
+			"dual": { "ar": "معجونا أسنان" },
+			"reading": { "ar": "مَعْجُونُ أَسْنَان", "ja": "歯磨[はみが]き粉[こ]" },
+			"dual_reading": { "ar": "مَعْجُونَا أَسْنَان" },
+			"plural_reading": { "ar": "مَعَاجِينُ أَسْنَان" },
+			"note": "a tube of it: the plural counts the tubes where the word is a mass noun"
+		},
+		"comb": {
+			"name": { "en": "comb", "ar": "مشط", "de": "der Kamm", "sv": "en kam", "es": "el peine", "uk": "гребінець", "he": "מסרק", "ja": "くし" },
+			"plural": { "en": "combs", "ar": "أمشاط", "de": "die Kämme", "sv": "kammar", "es": "los peines", "uk": "гребінці", "he": "מסרקים" },
+			"dual": { "ar": "مشطان" },
+			"reading": { "ar": "مُشْط" },
+			"dual_reading": { "ar": "مُشْطَان" },
+			"plural_reading": { "ar": "أَمْشَاط" }
+		},
+		"hairbrush": {
+			"name": { "en": "hairbrush", "ar": "فرشاة شعر", "de": "die Haarbürste", "sv": "en hårborste", "es": "el cepillo del pelo", "uk": "щітка для волосся", "he": "מברשת שיער", "ja": "ヘアブラシ" },
+			"plural": { "en": "hairbrushes", "ar": "فرش شعر", "de": "die Haarbürsten", "sv": "hårborstar", "es": "los cepillos del pelo", "uk": "щітки для волосся", "he": "מברשות שיער" },
+			"dual": { "ar": "فرشاتا شعر" },
+			"reading": { "ar": "فُرْشَاةُ شَعْر" },
+			"dual_reading": { "ar": "فُرْشَاتَا شَعْر" },
+			"plural_reading": { "ar": "فُرَشُ شَعْر" }
+		},
+		"shampoo": {
+			"name": { "en": "shampoo", "ar": "شامبو", "de": "das Shampoo", "sv": "ett schampo", "es": "el champú", "uk": "шампунь", "he": "שמפו", "ja": "シャンプー" },
+			"plural": { "en": "bottles of shampoo", "ar": "عبوات شامبو", "de": "die Shampooflaschen", "sv": "schampoflaskor", "es": "los botes de champú", "uk": "пляшки шампуню", "he": "בקבוקי שמפו" },
+			"dual": { "ar": "عبوتا شامبو" },
+			"reading": { "ar": "شَامْبُو" },
+			"dual_reading": { "ar": "عُبُوَّتَا شَامْبُو" },
+			"plural_reading": { "ar": "عُبُوَّاتُ شَامْبُو" },
+			"note": "a bottle of it: the plural counts the bottles"
+		},
+		"sponge": {
+			"name": { "en": "sponge", "ar": "إسفنجة", "de": "der Schwamm", "sv": "en svamp", "es": "la esponja", "uk": "губка", "he": "ספוג", "ja": "スポンジ" },
+			"plural": { "en": "sponges", "ar": "إسفنجات", "de": "die Schwämme", "sv": "svampar", "es": "las esponjas", "uk": "губки", "he": "ספוגים" },
+			"dual": { "ar": "إسفنجتان" },
+			"reading": { "ar": "إِسْفَنْجَة" },
+			"dual_reading": { "ar": "إِسْفَنْجَتَان" },
+			"plural_reading": { "ar": "إِسْفَنْجَات" }
+		},
+		"hair-dryer": {
+			"name": { "en": "hair dryer", "ar": "مجفف شعر", "de": "der Föhn", "sv": "en hårtork", "es": "el secador de pelo", "uk": "фен", "he": "מייבש שיער", "ja": "ドライヤー" },
+			"plural": { "en": "hair dryers", "ar": "مجففات شعر", "de": "die Föhne", "sv": "hårtorkar", "es": "los secadores de pelo", "uk": "фени", "he": "מייבשי שיער" },
+			"dual": { "ar": "مجففا شعر" },
+			"reading": { "ar": "مُجَفِّفُ شَعْر" },
+			"dual_reading": { "ar": "مُجَفِّفَا شَعْر" },
+			"plural_reading": { "ar": "مُجَفِّفَاتُ شَعْر" },
+			"note": "de Föhn, the word said, Haartrockner the formal one"
+		},
+		"scale": {
+			"name": { "en": "scale", "ar": "ميزان", "de": "die Waage", "sv": "en våg", "es": "la báscula", "uk": "ваги", "he": "משקל", "ja": "体重計" },
+			"plural": { "en": "scales", "ar": "موازين", "de": "die Waagen", "sv": "vågar", "es": "las básculas", "uk": "ваги", "he": "משקלים" },
+			"dual": { "ar": "ميزانان" },
+			"reading": { "ar": "مِيزَان", "ja": "体重計[たいじゅうけい]" },
+			"dual_reading": { "ar": "مِيزَانَان" },
+			"plural_reading": { "ar": "مَوَازِين" },
+			"note": "the bathroom scale: uk ваги, plural only; ja 体重計, a body-weight meter"
+		},
+		"laundry-basket": {
+			"name": { "en": "laundry basket", "ar": "سلة غسيل", "de": "der Wäschekorb", "sv": "en tvättkorg", "es": "el cesto de la ropa", "uk": "кошик для білизни", "he": "סל כביסה", "ja": "洗濯かご" },
+			"plural": { "en": "laundry baskets", "ar": "سلال غسيل", "de": "die Wäschekörbe", "sv": "tvättkorgar", "es": "los cestos de la ropa", "uk": "кошики для білизни", "he": "סלי כביסה" },
+			"dual": { "ar": "سلتا غسيل" },
+			"reading": { "ar": "سَلَّةُ غَسِيل", "ja": "洗濯[せんたく]かご" },
+			"dual_reading": { "ar": "سَلَّتَا غَسِيل" },
+			"plural_reading": { "ar": "سِلَالُ غَسِيل" }
+		},
+		"rubber-duck": {
+			"name": { "en": "rubber duck", "ar": "بطة مطاطية", "de": "die Badeente", "sv": "en badanka", "es": "el patito de goma", "uk": "гумова качечка", "he": "ברווז גומי", "ja": "アヒルのおもちゃ" },
+			"plural": { "en": "rubber ducks", "ar": "بطات مطاطية", "de": "die Badeenten", "sv": "badankor", "es": "los patitos de goma", "uk": "гумові качечки", "he": "ברווזי גומי" },
+			"dual": { "ar": "بطتان مطاطيتان" },
+			"reading": { "ar": "بَطَّةٌ مَطَّاطِيَّة" },
+			"dual_reading": { "ar": "بَطَّتَانِ مَطَّاطِيَّتَان" },
+			"plural_reading": { "ar": "بَطَّاتٌ مَطَّاطِيَّة" },
+			"note": "de Badeente, Quietscheente as often; ja アヒルのおもちゃ, a toy duck"
+		},
+		"tile": {
+			"name": { "en": "tile", "ar": "بلاطة", "de": "die Fliese", "sv": "en kakelplatta", "es": "el azulejo", "uk": "плитка", "he": "אריח", "ja": "タイル" },
+			"plural": { "en": "tiles", "ar": "بلاطات", "de": "die Fliesen", "sv": "kakelplattor", "es": "los azulejos", "uk": "плитки", "he": "אריחים" },
+			"dual": { "ar": "بلاطتان" },
+			"reading": { "ar": "بَلَاطَة" },
+			"dual_reading": { "ar": "بَلَاطَتَان" },
+			"plural_reading": { "ar": "بَلَاطَات" },
+			"note": "the wall's tiles: sv kakelplatta, es azulejo, a wall tile; ar بلاطات, counted, بلاط the collective"
+		}
+	},
+	"styles": {
+		"basic": {
+			"picture": { "src": "scenes/bathroom/basic.svg", "thumb": "scenes/bathroom/basic.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "tile", "d": "M0 0L1536 0L1536 800L0 800Z", "at": [1000, 230] },
+				{ "thing": "shower", "d": "M144 198L148 192L193 157L208 148L235 145L259 157L268 172L272 190L291 520L290 524L254 570L215 574L199 569L181 554L144 494L142 308Z" },
+				{ "thing": "shower-curtain", "d": "M430 612L482 104L598 104L598 612Z", "at": [530, 250] },
+				{ "thing": "bathtub", "d": "M30 590L600 590L600 618L571 721L532 836L98 836L59 721L30 618Z" },
+				{ "thing": "shampoo", "d": "M54 474L64 452L102 452L112 474L112 592L54 592Z" },
+				{ "thing": "sponge", "d": "M268 590L274 548L296 536L322 534L348 534L364 548L370 590Z" },
+				{ "thing": "rubber-duck", "d": "M382 526L407 503L419 496L437 500L486 538L480 574L460 592L398 592Z", "at": [424, 516] },
+				{ "thing": "bath-mat", "d": "M100 948L110 890L132 874L468 874L490 890L500 948L488 954L112 954Z" },
+				{ "thing": "mirror", "d": "M666 70L914 70L914 346L666 346Z" },
+				{ "thing": "toothbrush", "d": "M601 293L615 289L628 289L674 386L670 436L626 436Z", "at": [628, 322] },
+				{ "thing": "toothpaste", "d": "M689 334L755 334L755 348L746 404L734 436L710 436L698 404L689 348Z", "at": [722, 404] },
+				{ "thing": "comb", "d": "M790 320L803 313L818 305L880 422L852 437Z", "at": [846, 404] },
+				{ "thing": "hairbrush", "d": "M896 431L917 313L931 286L949 277L961 278L977 296L978 311L972 333L912 437Z", "at": [942, 318] },
+				{ "thing": "sink", "d": "M632 548L948 548L948 568L852 830L728 830L632 568Z" },
+				{ "thing": "faucet", "d": "M744 482L746 476L760 472L824 470L828 474L812 552L772 552L742 510Z" },
+				{ "thing": "soap", "d": "M642 546L652 512L662 490L690 480L710 494L726 546L707 552L676 553L645 549Z" },
+				{ "thing": "toilet-paper", "d": "M994 586L1004 576L1086 576L1086 716L1044 716L994 632Z" },
+				{ "thing": "towel", "d": "M1100 228L1138 226L1282 226L1320 228L1328 240L1280 448L1140 448L1092 240Z" },
+				{ "thing": "bidet-sprayer", "d": "M1321 533L1338 516L1367 526L1378 568L1378 582L1372 776L1339 783L1329 773Z", "at": [1360, 566] },
+				{ "thing": "toilet", "d": "M1104 692L1114 462L1198 454L1230 454L1306 462L1316 692L1270 836L1150 836Z" },
+				{ "thing": "hair-dryer", "d": "M1352 276L1376 256L1418 226L1440 226L1505 263L1513 271L1518 288L1483 461L1477 475L1463 486L1453 488L1440 482L1352 304Z" },
+				{ "thing": "laundry-basket", "d": "M1390 612L1530 612L1530 634L1510 846L1408 846L1390 634Z" },
+				{ "thing": "scale", "d": "M1288 952L1304 892L1440 892L1456 952L1446 972L1298 972Z" }
+			]
+		},
+		"realistic": {
+			"picture": { "src": "scenes/bathroom/realistic.webp", "thumb": "scenes/bathroom/realistic.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "tile", "d": "M72 0L1536 0L1536 1024L72 1024Z", "at": [1055, 220] },
+				{ "thing": "mirror", "d": "M1108 81L1500 11L1500 341L1108 343Z" },
+				{ "thing": "towel", "d": "M706 174L735 172L855 172L886 174L886 214L860 214L858 422L728 424L728 214L706 214Z" },
+				{ "thing": "hair-dryer", "d": "M938 128L972 128L984 165L984 230L1006 238L1006 288L984 288L984 382L934 382L934 292L904 274L904 232L934 224Z", "at": [956, 258] },
+				{ "thing": "shower", "d": "M232 66L262 66L270 108L292 104L316 110L316 138L296 150L288 190L302 260L318 340L326 420L326 500L316 532L248 534L240 500L232 352Z", "at": [290, 124] },
+				{ "thing": "faucet", "d": "M194 424L290 424L290 474L194 474Z" },
+				{ "thing": "bathtub", "d": "M72 550L490 514L490 697L77 803L74 722L92 722L140 668L140 640L72 630Z", "at": [300, 620] },
+				{ "thing": "shampoo", "d": "M388 446L436 446L436 524L388 524Z" },
+				{ "thing": "sponge", "d": "M326 490L384 490L384 538L326 538Z" },
+				{ "thing": "rubber-duck", "d": "M72 546L138 546L138 612L72 612Z" },
+				{ "thing": "shower-curtain", "d": "M494 96L592 96L600 140L604 690L560 697L487 693L490 140Z" },
+				{ "thing": "laundry-basket", "d": "M615 515L640 507L720 507L745 515L740 560L735 690L700 707L645 707L625 690L618 560Z" },
+				{ "thing": "bath-mat", "d": "M140 815L507 723L683 810L279 951Z" },
+				{ "thing": "toilet-paper", "d": "M778 484L838 484L838 544L778 544Z" },
+				{ "thing": "toilet", "d": "M857 470L870 462L970 462L982 478L980 612L970 625L948 660L938 700L936 780L915 790L810 790L800 770L805 700L790 670L768 640L767 610L780 600L857 598Z" },
+				{ "thing": "bidet-sprayer", "d": "M1012 460L1040 460L1052 480L1052 530L1046 560L1056 598L1086 598L1086 628L1074 640L1080 700L1066 725L1030 725L1012 700L1010 640L1020 560L1014 520Z", "at": [1032, 492] },
+				{ "thing": "sink", "d": "M1100 520L1120 500L1200 492L1300 490L1400 490L1450 500L1459 520L1450 560L1400 590L1350 605L1350 720L1335 740L1225 740L1210 720L1207 610L1150 590L1110 560Z" },
+				{ "thing": "faucet", "d": "M1240 450L1268 428L1298 428L1298 514L1268 514L1268 480L1240 478Z" },
+				{ "thing": "soap", "d": "M1354 486L1426 486L1426 534L1354 534Z" },
+				{ "thing": "toothbrush", "d": "M1106 362L1184 362L1184 410L1106 410Z" },
+				{ "thing": "toothpaste", "d": "M1186 358L1266 358L1266 406L1186 406Z" },
+				{ "thing": "comb", "d": "M1284 360L1362 360L1362 408L1284 408Z" },
+				{ "thing": "hairbrush", "d": "M1368 356L1488 356L1488 404L1368 404Z" },
+				{ "thing": "scale", "d": "M1020 885L1045 812L1100 806L1170 810L1205 825L1208 872L1160 940L1100 938L1020 918Z" }
+			]
+		},
+		"ghibli": {
+			"picture": { "src": "scenes/bathroom/ghibli.webp", "thumb": "scenes/bathroom/ghibli.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "tile", "d": "M72 0L1536 0L1536 1024L72 1024Z", "at": [1055, 220] },
+				{ "thing": "mirror", "d": "M1108 81L1500 11L1500 341L1108 343Z" },
+				{ "thing": "towel", "d": "M706 174L735 172L855 172L886 174L886 214L860 214L858 422L720 424L720 214L706 214Z" },
+				{ "thing": "hair-dryer", "d": "M938 128L972 128L984 165L984 230L1006 238L1006 288L984 288L984 382L934 382L934 292L904 274L904 232L934 224Z", "at": [956, 258] },
+				{ "thing": "shower", "d": "M232 66L262 66L270 108L292 104L316 110L316 138L296 150L288 190L302 260L318 340L326 420L326 500L316 532L248 534L240 500L232 352Z", "at": [290, 124] },
+				{ "thing": "faucet", "d": "M194 424L290 424L290 474L194 474Z" },
+				{ "thing": "bathtub", "d": "M72 550L484 516L478 700L77 803L74 722L92 722L138 668L138 632L72 622Z", "at": [300, 620] },
+				{ "thing": "shampoo", "d": "M388 446L436 446L436 524L388 524Z" },
+				{ "thing": "sponge", "d": "M326 490L384 490L384 538L326 538Z" },
+				{ "thing": "rubber-duck", "d": "M72 546L138 546L138 612L72 612Z" },
+				{ "thing": "shower-curtain", "d": "M492 96L592 96L600 140L604 690L560 700L472 698L482 400L490 140Z" },
+				{ "thing": "laundry-basket", "d": "M615 515L640 507L720 507L745 515L740 560L735 690L700 707L645 707L625 690L618 560Z" },
+				{ "thing": "bath-mat", "d": "M134 812L507 721L686 810L279 953Z" },
+				{ "thing": "toilet-paper", "d": "M778 484L838 484L838 544L778 544Z" },
+				{ "thing": "toilet", "d": "M857 470L870 462L970 462L982 478L980 612L970 625L948 660L938 700L936 780L915 790L810 790L800 770L805 700L790 670L768 640L767 610L780 600L857 598Z" },
+				{ "thing": "bidet-sprayer", "d": "M1012 460L1040 460L1052 480L1052 530L1046 560L1056 598L1086 598L1086 628L1074 640L1080 700L1066 725L1030 725L1012 700L1010 640L1020 560L1014 520Z", "at": [1032, 492] },
+				{ "thing": "sink", "d": "M1100 520L1120 500L1200 492L1300 490L1400 490L1450 500L1459 520L1450 560L1400 590L1350 605L1350 720L1335 740L1225 740L1210 720L1207 610L1150 590L1110 560Z" },
+				{ "thing": "faucet", "d": "M1240 450L1268 428L1298 428L1298 514L1268 514L1268 480L1240 478Z" },
+				{ "thing": "soap", "d": "M1354 486L1426 486L1426 534L1354 534Z" },
+				{ "thing": "toothbrush", "d": "M1106 362L1184 362L1184 410L1106 410Z" },
+				{ "thing": "toothpaste", "d": "M1186 358L1266 358L1266 406L1186 406Z" },
+				{ "thing": "comb", "d": "M1284 360L1362 360L1362 408L1284 408Z" },
+				{ "thing": "hairbrush", "d": "M1368 356L1488 356L1488 404L1368 404Z" },
+				{ "thing": "scale", "d": "M1014 880L1044 810L1100 804L1170 808L1206 824L1210 874L1164 942L1100 942L1016 920Z" }
+			]
+		}
+	}
+}
