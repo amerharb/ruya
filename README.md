@@ -97,6 +97,11 @@ browser's languages it has, else English.
   Japanese have the bare noun.
 - **Lowercase**, except German nouns.
 - **Arabic** is Modern Standard Arabic as printed, without vowel marks.
+  Each name is written again with its harakat, every form of it, in the
+  scene file: every letter's vowel, or its sukun, a word inside a phrase
+  with its case ending (طَاوِلَةُ قَهْوَة, بَيْتٌ رِيفِيّ), and the last letter
+  bare, as the name is said alone (ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات), as Hamed
+  says it. They are not shown yet: Arabic has no readings button.
 - **Japanese** is written as it usually is: kanji where the word has them
   in everyday use (窓, 冷蔵庫), hiragana where its kanji are not (りんご, as
   林檎 is rare), katakana for words from abroad (テレビ, フォーク). The
@@ -237,7 +242,9 @@ per style and the regions over it:
 			"name": { "en": "fridge", "ar": "ثلاجة", … },
 			"plural": { "en": "fridges", "ar": "ثلاجات", … },
 			"dual": { "ar": "ثلاجتان" },
-			"reading": { "ja": "冷蔵庫[れいぞうこ]" },
+			"reading": { "ar": "ثَلَّاجَة", "ja": "冷蔵庫[れいぞうこ]" },
+			"dual_reading": { "ar": "ثَلَّاجَتَان" },
+			"plural_reading": { "ar": "ثَلَّاجَات" },
 			"note": "es: nevera, the everyday word in Spain"
 		}
 	},
@@ -263,9 +270,12 @@ per style and the regions over it:
   parse. **`name`** is for one of the thing, **`plural`** for many, a field
   per language that has a plural — all but Japanese — and **`dual`** for
   two, a field per language that has one: Arabic. **`reading`** is the
-  name with its furigana, for a Japanese name with kanji: each run of
-  kanji followed by its reading in hiragana, in brackets — 冷蔵庫[れいぞうこ],
-  肘[ひじ]掛[か]け椅子[いす]. `note`, optional, says why a word was chosen.
+  name for one with its readings: in Japanese its furigana, for a name
+  with kanji, each run of kanji followed by its reading in hiragana, in
+  brackets — 冷蔵庫[れいぞうこ], 肘[ひじ]掛[か]け椅子[いす]; in Arabic the name with
+  its harakat, for every name. **`dual_reading`** and
+  **`plural_reading`** are the Arabic names for two and for many with
+  theirs. `note`, optional, says why a word was chosen.
 - **`styles`** holds any of `basic`, `realistic` and `ghibli`. A style the
   scene lacks is left out.
 - The **picture** is in the scene's own folder, `public/scenes/<scene>/`,
@@ -299,6 +309,8 @@ per style and the regions over it:
 script, a thing's for one, two or many wherever its language has that
 form and nowhere else; a reading for every Japanese name with kanji, in
 hiragana, over every kanji, and the name again without its brackets;
+every Arabic name's harakat in each of its forms, the name again
+without them, every letter vowelled and the last left bare;
 every region naming a thing, and every thing in some style; every
 region inside the picture and at least 48 units across, so it can be tapped
 on a phone; every label point on its region; a thing lying on another after
@@ -311,9 +323,10 @@ logged as saying the name as it now is, and none left over.
 
 ### Adding a thing, a scene or a language
 
-- **A thing:** add it to `things` with its names, and a region for it to
-  each style it is in; record its names with `python3 tools/voice.py
-  <lang>` for each language; run `cargo test`.
+- **A thing:** add it to `things` with its names, its Arabic ones again
+  with their harakat in `reading`, `dual_reading` and `plural_reading`,
+  and a region for it to each style it is in; record its names with
+  `python3 tools/voice.py <lang>` for each language; run `cargo test`.
 - **A scene:** a folder for it, `public/scenes/<id>/`, holding a picture
   and a thumbnail per style (`basic.svg`, `realistic.webp`,
   `realistic.thumb.webp`, …); its file in `scenes/`, named by its id; and a
@@ -327,8 +340,9 @@ logged as saying the name as it now is, and none left over.
   `Plurals` and `Duals` if it has a plural or a dual (`src/lang.rs`), with
   `Lang::numbers` saying which; in `Readings` too if its names need
   readings over them, as Japanese does, with `Lang::readings_name` naming
-  them. The compiler then points at every match to extend, and
-  `cargo test` at every scene still missing a name. Then each sign's words
+  them (Arabic's are in `Readings` and `ArabicReading`, with no name yet:
+  they are not shown). The compiler then points at every match to extend,
+  and `cargo test` at every scene still missing a name. Then each sign's words
   in the language, and its patches, with `python3 tools/signs.py
   scenes/<scene>.json` (adding the font for a new script to its `FONTS`).
 - **A voice for a language:** pick one of Edge's voices by ear; put it in

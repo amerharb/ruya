@@ -6,130 +6,176 @@
 			"name": { "en": "farmhouse", "ar": "بيت ريفي", "de": "das Bauernhaus", "sv": "ett boningshus", "es": "la casa de labranza", "uk": "хата", "he": "בית חווה", "ja": "農家" },
 			"plural": { "en": "farmhouses", "ar": "بيوت ريفية", "de": "die Bauernhäuser", "sv": "boningshus", "es": "las casas de labranza", "uk": "хати", "he": "בתי חווה" },
 			"dual": { "ar": "بيتان ريفيان" },
-			"reading": { "ja": "農家[のうか]" },
+			"reading": { "ar": "بَيْتٌ رِيفِيّ", "ja": "農家[のうか]" },
+			"dual_reading": { "ar": "بَيْتَانِ رِيفِيَّان" },
+			"plural_reading": { "ar": "بُيُوتٌ رِيفِيَّة" },
 			"note": "the house the farmer lives in: sv boningshus, a bondgård being the whole farm; es casa de labranza, as a farm's house is called; uk хата, a village house; ja 農家, a farmer's house and household"
 		},
 		"barn": {
 			"name": { "en": "barn", "ar": "حظيرة", "de": "die Scheune", "sv": "en ladugård", "es": "el granero", "uk": "стодола", "he": "אסם", "ja": "納屋" },
 			"plural": { "en": "barns", "ar": "حظائر", "de": "die Scheunen", "sv": "ladugårdar", "es": "los graneros", "uk": "стодоли", "he": "אסמים" },
 			"dual": { "ar": "حظيرتان" },
-			"reading": { "ja": "納屋[なや]" },
+			"reading": { "ar": "حَظِيرَة", "ja": "納屋[なや]" },
+			"dual_reading": { "ar": "حَظِيرَتَان" },
+			"plural_reading": { "ar": "حَظَائِر" },
 			"note": "sv ladugård, a farm's big barn, a lada holding only hay; he אסם, the barn for the crops, a רפת housing cows"
 		},
 		"chicken-coop": {
 			"name": { "en": "chicken coop", "ar": "قن دجاج", "de": "der Hühnerstall", "sv": "ett hönshus", "es": "el gallinero", "uk": "курник", "he": "לול", "ja": "鶏小屋" },
 			"plural": { "en": "chicken coops", "ar": "أقنان دجاج", "de": "die Hühnerställe", "sv": "hönshus", "es": "los gallineros", "uk": "курники", "he": "לולים" },
 			"dual": { "ar": "قنا دجاج" },
-			"reading": { "ja": "鶏小屋[にわとりごや]" }
+			"reading": { "ar": "قِنُّ دَجَاج", "ja": "鶏小屋[にわとりごや]" },
+			"dual_reading": { "ar": "قِنَّا دَجَاج" },
+			"plural_reading": { "ar": "أَقْنَانُ دَجَاج" }
 		},
 		"beehive": {
 			"name": { "en": "beehive", "ar": "خلية نحل", "de": "der Bienenstock", "sv": "en bikupa", "es": "la colmena", "uk": "вулик", "he": "כוורת", "ja": "巣箱" },
 			"plural": { "en": "beehives", "ar": "خلايا نحل", "de": "die Bienenstöcke", "sv": "bikupor", "es": "las colmenas", "uk": "вулики", "he": "כוורות" },
 			"dual": { "ar": "خليتا نحل" },
-			"reading": { "ja": "巣箱[すばこ]" },
+			"reading": { "ar": "خَلِيَّةُ نَحْل", "ja": "巣箱[すばこ]" },
+			"dual_reading": { "ar": "خَلِيَّتَا نَحْل" },
+			"plural_reading": { "ar": "خَلَايَا نَحْل" },
 			"note": "ja 巣箱, the beekeeper's box, 蜂の巣 being the bees' own nest"
 		},
 		"well": {
 			"name": { "en": "well", "ar": "بئر", "de": "der Brunnen", "sv": "en brunn", "es": "el pozo", "uk": "колодязь", "he": "באר", "ja": "井戸" },
 			"plural": { "en": "wells", "ar": "آبار", "de": "die Brunnen", "sv": "brunnar", "es": "los pozos", "uk": "колодязі", "he": "בארות" },
 			"dual": { "ar": "بئران" },
-			"reading": { "ja": "井戸[いど]" }
+			"reading": { "ar": "بِئْر", "ja": "井戸[いど]" },
+			"dual_reading": { "ar": "بِئْرَان" },
+			"plural_reading": { "ar": "آبَار" }
 		},
 		"bucket": {
 			"name": { "en": "bucket", "ar": "دلو", "de": "der Eimer", "sv": "en hink", "es": "el cubo", "uk": "відро", "he": "דלי", "ja": "バケツ" },
 			"plural": { "en": "buckets", "ar": "دلاء", "de": "die Eimer", "sv": "hinkar", "es": "los cubos", "uk": "відра", "he": "דליים" },
 			"dual": { "ar": "دلوان" },
+			"reading": { "ar": "دَلْو" },
+			"dual_reading": { "ar": "دَلْوَان" },
+			"plural_reading": { "ar": "دِلَاء" },
 			"note": "es cubo, Spain's word, balde in the Americas"
 		},
 		"pitchfork": {
 			"name": { "en": "pitchfork", "ar": "مذراة", "de": "die Heugabel", "sv": "en högaffel", "es": "la horca", "uk": "вила", "he": "קלשון", "ja": "ピッチフォーク" },
 			"plural": { "en": "pitchforks", "ar": "مذار", "de": "die Heugabeln", "sv": "högafflar", "es": "las horcas", "uk": "вила", "he": "קלשונים" },
 			"dual": { "ar": "مذراتان" },
+			"reading": { "ar": "مِذْرَاة" },
+			"dual_reading": { "ar": "مِذْرَاتَان" },
+			"plural_reading": { "ar": "مَذَار" },
 			"note": "uk: вила has no singular; es horca, the farm's fork, bieldo as often"
 		},
 		"pond": {
 			"name": { "en": "pond", "ar": "بركة", "de": "der Teich", "sv": "en damm", "es": "el estanque", "uk": "ставок", "he": "בריכה", "ja": "池" },
 			"plural": { "en": "ponds", "ar": "برك", "de": "die Teiche", "sv": "dammar", "es": "los estanques", "uk": "ставки", "he": "בריכות" },
 			"dual": { "ar": "بركتان" },
-			"reading": { "ja": "池[いけ]" },
+			"reading": { "ar": "بِرْكَة", "ja": "池[いけ]" },
+			"dual_reading": { "ar": "بِرْكَتَان" },
+			"plural_reading": { "ar": "بِرَك" },
 			"note": "he בריכה, a pond and a pool alike"
 		},
 		"duck": {
 			"name": { "en": "duck", "ar": "بطة", "de": "die Ente", "sv": "en anka", "es": "el pato", "uk": "качка", "he": "ברווז", "ja": "あひる" },
 			"plural": { "en": "ducks", "ar": "بط", "de": "die Enten", "sv": "ankor", "es": "los patos", "uk": "качки", "he": "ברווזים" },
 			"dual": { "ar": "بطتان" },
+			"reading": { "ar": "بَطَّة" },
+			"dual_reading": { "ar": "بَطَّتَان" },
+			"plural_reading": { "ar": "بَطّ" },
 			"note": "the farm's duck: sv anka, an and being wild; ja あひる, as かも is wild, written as it usually is"
 		},
 		"duckling": {
 			"name": { "en": "duckling", "ar": "فرخ بط", "de": "das Entenküken", "sv": "en ankunge", "es": "el patito", "uk": "каченя", "he": "ברווזון", "ja": "あひるの子" },
 			"plural": { "en": "ducklings", "ar": "فراخ بط", "de": "die Entenküken", "sv": "ankungar", "es": "los patitos", "uk": "каченята", "he": "ברווזונים" },
 			"dual": { "ar": "فرخا بط" },
-			"reading": { "ja": "あひるの子[こ]" },
+			"reading": { "ar": "فَرْخُ بَطّ", "ja": "あひるの子[こ]" },
+			"dual_reading": { "ar": "فَرْخَا بَطّ" },
+			"plural_reading": { "ar": "فِرَاخُ بَطّ" },
 			"note": "ar فرخ, any bird's young, here a duck's; ja あひるの子, a duck's child"
 		},
 		"goose": {
 			"name": { "en": "goose", "ar": "إوزة", "de": "die Gans", "sv": "en gås", "es": "la oca", "uk": "гуска", "he": "אווז", "ja": "がちょう" },
 			"plural": { "en": "geese", "ar": "إوز", "de": "die Gänse", "sv": "gäss", "es": "las ocas", "uk": "гуси", "he": "אווזים" },
 			"dual": { "ar": "إوزتان" },
+			"reading": { "ar": "إِوَزَّة" },
+			"dual_reading": { "ar": "إِوَزَّتَان" },
+			"plural_reading": { "ar": "إِوَزّ" },
 			"note": "es oca, the farm goose in Spain, ganso as often; ja がちょう, the farm goose, written as it usually is"
 		},
 		"hen": {
 			"name": { "en": "hen", "ar": "دجاجة", "de": "das Huhn", "sv": "en höna", "es": "la gallina", "uk": "курка", "he": "תרנגולת", "ja": "雌鶏" },
 			"plural": { "en": "hens", "ar": "دجاج", "de": "die Hühner", "sv": "hönor", "es": "las gallinas", "uk": "кури", "he": "תרנגולות" },
 			"dual": { "ar": "دجاجتان" },
-			"reading": { "ja": "雌鶏[めんどり]" },
+			"reading": { "ar": "دَجَاجَة", "ja": "雌鶏[めんどり]" },
+			"dual_reading": { "ar": "دَجَاجَتَان" },
+			"plural_reading": { "ar": "دَجَاج" },
 			"note": "de Huhn, the everyday word, Henne the hen exactly; ar دجاج, the collective, for many"
 		},
 		"chick": {
 			"name": { "en": "chick", "ar": "كتكوت", "de": "das Küken", "sv": "en kyckling", "es": "el pollito", "uk": "курча", "he": "אפרוח", "ja": "ひよこ" },
 			"plural": { "en": "chicks", "ar": "كتاكيت", "de": "die Küken", "sv": "kycklingar", "es": "los pollitos", "uk": "курчата", "he": "אפרוחים" },
 			"dual": { "ar": "كتكوتان" },
+			"reading": { "ar": "كَتْكُوت" },
+			"dual_reading": { "ar": "كَتْكُوتَان" },
+			"plural_reading": { "ar": "كَتَاكِيت" },
 			"note": "ar كتكوت, a hen's chick, فرخ being any bird's young; ja ひよこ, written as it usually is"
 		},
 		"rooster": {
 			"name": { "en": "rooster", "ar": "ديك", "de": "der Hahn", "sv": "en tupp", "es": "el gallo", "uk": "півень", "he": "תרנגול", "ja": "雄鶏" },
 			"plural": { "en": "roosters", "ar": "ديوك", "de": "die Hähne", "sv": "tuppar", "es": "los gallos", "uk": "півні", "he": "תרנגולים" },
 			"dual": { "ar": "ديكان" },
-			"reading": { "ja": "雄鶏[おんどり]" },
+			"reading": { "ar": "دِيك", "ja": "雄鶏[おんどり]" },
+			"dual_reading": { "ar": "دِيكَان" },
+			"plural_reading": { "ar": "دُيُوك" },
 			"note": "American rooster, British cock"
 		},
 		"turkey": {
 			"name": { "en": "turkey", "ar": "ديك رومي", "de": "der Truthahn", "sv": "en kalkon", "es": "el pavo", "uk": "індик", "he": "תרנגול הודו", "ja": "七面鳥" },
 			"plural": { "en": "turkeys", "ar": "ديوك رومية", "de": "die Truthähne", "sv": "kalkoner", "es": "los pavos", "uk": "індики", "he": "תרנגולי הודו" },
 			"dual": { "ar": "ديكان روميان" },
-			"reading": { "ja": "七面鳥[しちめんちょう]" },
+			"reading": { "ar": "دِيكٌ رُومِيّ", "ja": "七面鳥[しちめんちょう]" },
+			"dual_reading": { "ar": "دِيكَانِ رُومِيَّان" },
+			"plural_reading": { "ar": "دُيُوكٌ رُومِيَّة" },
 			"note": "a male, his tail spread: de Truthahn, the hen a Pute; ar ديك رومي, as printed, ديك حبش in the Levant"
 		},
 		"dog": {
 			"name": { "en": "dog", "ar": "كلب", "de": "der Hund", "sv": "en hund", "es": "el perro", "uk": "собака", "he": "כלב", "ja": "犬" },
 			"plural": { "en": "dogs", "ar": "كلاب", "de": "die Hunde", "sv": "hundar", "es": "los perros", "uk": "собаки", "he": "כלבים" },
 			"dual": { "ar": "كلبان" },
-			"reading": { "ja": "犬[いぬ]" }
+			"reading": { "ar": "كَلْب", "ja": "犬[いぬ]" },
+			"dual_reading": { "ar": "كَلْبَان" },
+			"plural_reading": { "ar": "كِلَاب" }
 		},
 		"cat": {
 			"name": { "en": "cat", "ar": "قطة", "de": "die Katze", "sv": "en katt", "es": "el gato", "uk": "кіт", "he": "חתול", "ja": "猫" },
 			"plural": { "en": "cats", "ar": "قطط", "de": "die Katzen", "sv": "katter", "es": "los gatos", "uk": "коти", "he": "חתולים" },
 			"dual": { "ar": "قطتان" },
-			"reading": { "ja": "猫[ねこ]" }
+			"reading": { "ar": "قِطَّة", "ja": "猫[ねこ]" },
+			"dual_reading": { "ar": "قِطَّتَان" },
+			"plural_reading": { "ar": "قِطَط" }
 		},
 		"rabbit": {
 			"name": { "en": "rabbit", "ar": "أرنب", "de": "das Kaninchen", "sv": "en kanin", "es": "el conejo", "uk": "кролик", "he": "ארנב", "ja": "うさぎ" },
 			"plural": { "en": "rabbits", "ar": "أرانب", "de": "die Kaninchen", "sv": "kaniner", "es": "los conejos", "uk": "кролики", "he": "ארנבים" },
 			"dual": { "ar": "أرنبان" },
+			"reading": { "ar": "أَرْنَب" },
+			"dual_reading": { "ar": "أَرْنَبَان" },
+			"plural_reading": { "ar": "أَرَانِب" },
 			"note": "the tame rabbit: de Kaninchen and uk кролик, a Hase and a заєць being the wild hare; ja うさぎ, written as it usually is"
 		},
 		"wheelbarrow": {
 			"name": { "en": "wheelbarrow", "ar": "عربة يد", "de": "die Schubkarre", "sv": "en skottkärra", "es": "la carretilla", "uk": "тачка", "he": "מריצה", "ja": "一輪車" },
 			"plural": { "en": "wheelbarrows", "ar": "عربات يد", "de": "die Schubkarren", "sv": "skottkärror", "es": "las carretillas", "uk": "тачки", "he": "מריצות" },
 			"dual": { "ar": "عربتا يد" },
-			"reading": { "ja": "一輪車[いちりんしゃ]" },
+			"reading": { "ar": "عَرَبَةُ يَد", "ja": "一輪車[いちりんしゃ]" },
+			"dual_reading": { "ar": "عَرَبَتَا يَد" },
+			"plural_reading": { "ar": "عَرَبَاتُ يَد" },
 			"note": "ja 一輪車, one wheel, a unicycle too"
 		},
 		"nest": {
 			"name": { "en": "nest", "ar": "عش", "de": "das Nest", "sv": "ett bo", "es": "el nido", "uk": "гніздо", "he": "קן", "ja": "巣" },
 			"plural": { "en": "nests", "ar": "أعشاش", "de": "die Nester", "sv": "bon", "es": "los nidos", "uk": "гнізда", "he": "קנים" },
 			"dual": { "ar": "عشان" },
-			"reading": { "ja": "巣[す]" },
+			"reading": { "ar": "عُشّ", "ja": "巣[す]" },
+			"dual_reading": { "ar": "عُشَّان" },
+			"plural_reading": { "ar": "أَعْشَاش" },
 			"note": "a hen's nest, with her eggs; sv bo, rede as often"
 		}
 	},

@@ -16,7 +16,7 @@
 //! cannot fail in a browser.
 
 use crate::geometry::{self, Ring};
-use crate::lang::{Duals, Lang, Names, Number, Plurals, Readings};
+use crate::lang::{ArabicReading, Duals, Lang, Names, Number, Plurals, Readings};
 use crate::style::Style;
 use serde::Deserialize;
 use std::collections::BTreeMap;
@@ -59,10 +59,15 @@ pub struct Thing {
     pub plural: Plurals,
     /// For two of it, in a language with a dual.
     pub dual: Duals,
-    /// Its name for one with readings over it, where the language has them
-    /// and the name needs them: Japanese with kanji.
-    #[serde(default)]
+    /// Its name for one with readings, where the language has them: in
+    /// Japanese over its kanji, where it has any; in Arabic every name,
+    /// with its harakat.
     pub reading: Readings,
+    /// Its names for two and for many with their harakat, in Arabic.
+    #[allow(dead_code)]
+    pub dual_reading: ArabicReading,
+    #[allow(dead_code)]
+    pub plural_reading: ArabicReading,
     /// Why a word was chosen, where that is not obvious. JSON has no comments.
     #[serde(default)]
     #[allow(dead_code)]
@@ -567,6 +572,117 @@ mod tests {
                                 "{file}: {id}: {text} has a kanji with no reading"
                             ),
                         }
+                    }
+                }
+            }
+        }
+    }
+
+    /// The harakat that say a letter's vowel, or that it has none: the
+    /// three tanweens, fatha, damma, kasra and sukun.
+    const VOWELS: [char; 7] = [
+        '\u{64B}', '\u{64C}', '\u{64D}', '\u{64E}', '\u{64F}', '\u{650}', '\u{652}',
+    ];
+    /// The haraka that doubles a letter, beside its vowel.
+    const SHADDA: char = '\u{651}';
+
+    /// What is wrong with an Arabic reading of `name`, if anything. It is
+    /// the name with harakat added and nothing else; every letter has its
+    /// vowel, or a sukun, a word inside a phrase its case ending (طَاوِلَةُ
+    /// قَهْوَة); the last letter has none, as the name is said alone, though
+    /// a shadda of the word's own stays (كُرْسِيّ). Alif takes no mark, nor a
+    /// long و after a damma or a long ي after a kasra, nor the ل of ال before
+    /// a letter that takes it into its shadda (الرَّصِيف).
+    fn harakat_problem(reading: &str, name: &str) -> Option<String> {
+        let bare: String = reading
+            .chars()
+            .filter(|c| !VOWELS.contains(c) && *c != SHADDA)
+            .collect();
+        if bare != name {
+            return Some("is not the name with harakat".into());
+        }
+        // each letter, with the marks on it
+        let mut letters: Vec<(char, Vec<char>)> = Vec::new();
+        for c in reading.chars() {
+            if VOWELS.contains(&c) || c == SHADDA {
+                match letters.last_mut() {
+                    Some((l, marks)) if *l != ' ' => marks.push(c),
+                    _ => return Some("has a mark on no letter".into()),
+                }
+            } else {
+                letters.push((c, Vec::new()));
+            }
+        }
+        let vowels = |marks: &[char]| marks.iter().filter(|m| VOWELS.contains(m)).count();
+        let alif = |c: char| "اآى".contains(c);
+        let after = |i: usize, mark: char| i > 0 && letters[i - 1].1.contains(&mark);
+        let last = letters.len() - 1;
+        for (i, (c, marks)) in letters.iter().enumerate() {
+            let c = *c;
+            if c == ' ' {
+                continue;
+            }
+            if vowels(marks) > 1 || marks.iter().filter(|&&m| m == SHADDA).count() > 1 {
+                return Some(format!("has two vowels or two shaddas on {c}"));
+            }
+            if alif(c) && !marks.is_empty() {
+                return Some(format!("marks {c}, which takes none"));
+            }
+            if i == last {
+                if vowels(marks) > 0 {
+                    return Some("ends in a vowel, where the name is said alone".into());
+                }
+                continue;
+            }
+            let long = (c == 'و' && after(i, '\u{64F}')) || (c == 'ي' && after(i, '\u{650}'));
+            let article = c == 'ل'
+                && i > 0
+                && letters[i - 1].0 == 'ا'
+                && (i < 2 || letters[i - 2].0 == ' ')
+                && letters[i + 1].1.contains(&SHADDA);
+            if vowels(marks) == 0 && !alif(c) && !long && !article {
+                return Some(format!("leaves {c} with no vowel"));
+            }
+        }
+        None
+    }
+
+    #[test]
+    fn harakat_are_checked() {
+        for good in ["ثَلَّاجَة", "طَاوِلَةُ قَهْوَة", "كُرْسِيّ", "حَافَّةُ الرَّصِيف", "تُوتُ الْعُلَّيْق"]
+        {
+            let name: String = good
+                .chars()
+                .filter(|c| !VOWELS.contains(c) && *c != SHADDA)
+                .collect();
+            assert_eq!(harakat_problem(good, &name), None, "{good}");
+        }
+        for (bad, name) in [
+            ("ثَلَّاجَةٌ", "ثلاجة"),             // a case ending at the end
+            ("ثَلَّاجَة", "براد"),             // another word
+            ("ثَلَّاجة", "ثلاجة"),             // a letter left bare
+            ("طَاوِلَة قَهْوَة", "طاولة قهوة"), // a word's ending inside a phrase
+            ("ثَلَّاَجَة", "ثلاجة"),             // a mark on alif
+        ] {
+            assert!(harakat_problem(bad, name).is_some(), "{bad}");
+        }
+    }
+
+    #[test]
+    fn every_arabic_name_has_its_harakat() {
+        for (file, scene) in scenes() {
+            for (id, thing) in &scene.things {
+                for (number, reading) in [
+                    (Number::Singular, &thing.reading.ar),
+                    (Number::Dual, &thing.dual_reading.ar),
+                    (Number::Plural, &thing.plural_reading.ar),
+                ] {
+                    let name = thing.name_for(Lang::Ar, number).unwrap();
+                    if let Some(problem) = harakat_problem(reading, name) {
+                        panic!(
+                            "{file}: {id}'s Arabic reading for {}, {reading}, {problem}",
+                            number.code()
+                        );
                     }
                 }
             }

@@ -398,23 +398,42 @@ impl Duals {
     }
 }
 
-/// A name with its readings — see [`crate::reading`] — in a language that
-/// has them: Japanese, wherever its name has kanji. A field for any other
+/// A name with its readings, in a language that has them. Japanese's are
+/// furigana — see [`crate::reading`] — wherever its name has kanji.
+/// Arabic's is every name with its harakat, the vowels and marks the name
+/// is written without, as said alone: ثَلَّاجَة. A field for any other
 /// language fails to parse.
-#[derive(Clone, Debug, Default, Deserialize)]
+#[derive(Clone, Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Readings {
     #[serde(default)]
     pub ja: Option<String>,
+    /// Not shown yet: Arabic has no readings button. Checked by cargo test.
+    #[allow(dead_code)]
+    pub ar: String,
 }
 
 impl Readings {
+    /// The readings the label shows, when they are asked for. None in
+    /// Arabic for now, so that readings asked for in Japanese do not carry
+    /// over to Arabic, where there is no button to take them off.
     pub fn get(&self, lang: Lang) -> Option<&str> {
         match lang {
             Lang::Ja => self.ja.as_deref(),
             Lang::En | Lang::Ar | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
         }
     }
+}
+
+/// A name for two or for many of it with its harakat, as `Readings::ar` is
+/// for one: Arabic is the one language with readings in more than one
+/// form. A field for any other language fails to parse.
+#[derive(Clone, Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ArabicReading {
+    /// Not shown yet, as `Readings::ar`.
+    #[allow(dead_code)]
+    pub ar: String,
 }
 
 #[cfg(test)]

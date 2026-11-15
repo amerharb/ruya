@@ -4,6 +4,15 @@
 
 ## [0.6.0] (unreleased)
 
+### Added
+- **The Arabic names with their harakat, in the scene files** — every
+  Arabic name, in each of its forms, written again with its vowels:
+  ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات. Every letter is vowelled, a word inside a
+  phrase with its case ending (طَاوِلَةُ قَهْوَة), and the last letter is left
+  bare, as the name is said alone. Every thing in every scene has them,
+  checked by `cargo test`: each is its name with harakat added, nothing
+  else, and no letter is left without its vowel. Not shown yet: Arabic
+  has no readings button.
 ## [0.5.0] 2026-11-15
 
 ### Added
