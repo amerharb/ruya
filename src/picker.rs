@@ -1,13 +1,14 @@
 //! The choices in the bar: the scene, as its name; the style, as a little
 //! picture of each; every name or one at a time; the forms each name shows;
-//! readings over the names, in Japanese; the names said aloud, in a language
-//! with a voice; and the language. The scene and the language are the
-//! browser's own `<select>`, which every phone turns into its best native
-//! chooser.
+//! the names' readings, in Japanese and Arabic; the names said aloud, in a
+//! language with a voice; and the language. The scene and the language are
+//! the browser's own `<select>`, which every phone turns into its best
+//! native chooser.
 
 use crate::lang::{Forms, Lang, Number};
 use crate::scene::{SCENES, Scene};
 use crate::style::Style;
+use leptos::either::Either;
 use leptos::prelude::*;
 
 /// The scene's name, as the page's heading. With more than one scene the name
@@ -128,8 +129,8 @@ pub fn AllNames(
     }
 }
 
-/// Readings over the names, or none: furigana over Japanese kanji. A button
-/// only in a language that has readings.
+/// The names' readings, or none: furigana over Japanese kanji, the harakat
+/// on Arabic names. A button only in a language that has readings.
 #[component]
 pub fn ReadingsButton(
     readings: ReadSignal<bool>,
@@ -137,7 +138,27 @@ pub fn ReadingsButton(
     lang: ReadSignal<Lang>,
 ) -> impl IntoView {
     move || {
-        lang.get().readings_name().map(|word| {
+        let l = lang.get();
+        l.readings_name().map(|word| {
+            let sign = if l == Lang::Ar {
+                // a damma over a kasra, the vowels the names get, drawn
+                // rather than set: as text each would sit at its height over
+                // or under a letter, in whatever Arabic font the phone has
+                Either::Left(view! {
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M15.5 8a2.2 2.2 0 1 1 2.2-2.2c0 3-2.2 5.2-6.2 6" />
+                        <path d="M13 16l-7 4.5" />
+                    </svg>
+                })
+            } else {
+                // a kanji with its reading over it, as the names get
+                Either::Right(view! {
+                    <ruby lang="ja" aria-hidden="true">
+                        "字"
+                        <rt>"じ"</rt>
+                    </ruby>
+                })
+            };
             view! {
                 <button
                     class="readings"
@@ -147,11 +168,7 @@ pub fn ReadingsButton(
                     title=word
                     on:click=move |_| set_readings.update(|on| *on = !*on)
                 >
-                    // a kanji with its reading over it, as the names get
-                    <ruby lang="ja" aria-hidden="true">
-                        "字"
-                        <rt>"じ"</rt>
-                    </ruby>
+                    {sign}
                 </button>
             }
         })

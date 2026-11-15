@@ -138,9 +138,9 @@ body {
 	outline-offset: 2px;
 }
 
-/* every name at once: two name tags, filled while they show; readings over
-   the names, in Japanese, and the names said aloud, buttons of the same
-   make */
+/* every name at once: two name tags, filled while they show; the names'
+   readings, in Japanese and Arabic, and the names said aloud, buttons of
+   the same make */
 .all-names,
 .readings,
 .voice {
@@ -163,6 +163,7 @@ body {
 }
 
 .all-names svg,
+.readings svg,
 .voice svg {
 	width: 22px;
 	height: 22px;
@@ -171,6 +172,7 @@ body {
 	stroke-width: 2;
 }
 
+.readings svg,
 .voice svg {
 	stroke-linecap: round;
 	stroke-linejoin: round;

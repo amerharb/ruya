@@ -5,14 +5,16 @@
 ## [0.6.0] (unreleased)
 
 ### Added
-- **The Arabic names with their harakat, in the scene files** — every
-  Arabic name, in each of its forms, written again with its vowels:
-  ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات. Every letter is vowelled, a word inside a
-  phrase with its case ending (طَاوِلَةُ قَهْوَة), and the last letter is left
-  bare, as the name is said alone. Every thing in every scene has them,
-  checked by `cargo test`: each is its name with harakat added, nothing
-  else, and no letter is left without its vowel. Not shown yet: Arabic
-  has no readings button.
+- **The harakat, in Arabic** — a button showing a damma over a kasra,
+  after the form buttons, writes every Arabic name with its vowels, in the
+  label and the tags and in each form shown: ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات.
+  It is Japanese's furigana button in Arabic, and the two share `?r=on`.
+  Every letter is vowelled, a word inside a phrase with its case ending
+  (طَاوِلَةُ قَهْوَة), and the last letter is left bare, as the name is said
+  alone. Every thing in every scene has them, in its scene file, checked
+  by `cargo test`: each is its name with harakat added, nothing else, and
+  no letter is left without its vowel.
+
 ## [0.5.0] 2026-11-15
 
 ### Added

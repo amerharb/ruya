@@ -107,13 +107,15 @@ impl Lang {
         }
     }
 
-    /// What the language calls the readings over its names, in one that has
-    /// them: Japanese's furigana, over its kanji. None where the letters
-    /// already say the sound.
+    /// What the language calls the readings of its names, in one that has
+    /// them, and the readings button's name: Japanese's furigana, over its
+    /// kanji, and Arabic's harakat, the vowels its names are written
+    /// without. None where the letters already say the sound.
     pub fn readings_name(self) -> Option<&'static str> {
         match self {
             Lang::Ja => Some("ふりがな"),
-            Lang::En | Lang::Ar | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
+            Lang::Ar => Some("الحركات"),
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
         }
     }
 
@@ -408,19 +410,16 @@ impl Duals {
 pub struct Readings {
     #[serde(default)]
     pub ja: Option<String>,
-    /// Not shown yet: Arabic has no readings button. Checked by cargo test.
-    #[allow(dead_code)]
     pub ar: String,
 }
 
 impl Readings {
-    /// The readings the label shows, when they are asked for. None in
-    /// Arabic for now, so that readings asked for in Japanese do not carry
-    /// over to Arabic, where there is no button to take them off.
+    /// The name for one with its readings, in a language that has them.
     pub fn get(&self, lang: Lang) -> Option<&str> {
         match lang {
             Lang::Ja => self.ja.as_deref(),
-            Lang::En | Lang::Ar | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
+            Lang::Ar => Some(&self.ar),
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
         }
     }
 }
@@ -431,8 +430,6 @@ impl Readings {
 #[derive(Clone, Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct ArabicReading {
-    /// Not shown yet, as `Readings::ar`.
-    #[allow(dead_code)]
     pub ar: String,
 }
 

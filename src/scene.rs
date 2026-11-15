@@ -64,9 +64,7 @@ pub struct Thing {
     /// with its harakat.
     pub reading: Readings,
     /// Its names for two and for many with their harakat, in Arabic.
-    #[allow(dead_code)]
     pub dual_reading: ArabicReading,
-    #[allow(dead_code)]
     pub plural_reading: ArabicReading,
     /// Why a word was chosen, where that is not obvious. JSON has no comments.
     #[serde(default)]
@@ -82,6 +80,18 @@ impl Thing {
             Number::Singular => Some(self.name.get(lang)),
             Number::Dual => self.dual.get(lang),
             Number::Plural => self.plural.get(lang),
+        }
+    }
+
+    /// Its name for one, two or many of it with its readings, where the
+    /// language has them: Japanese's for one, over its kanji, and Arabic's
+    /// for each, the name with its harakat.
+    pub fn reading_for(&self, lang: Lang, number: Number) -> Option<&str> {
+        match (lang, number) {
+            (_, Number::Singular) => self.reading.get(lang),
+            (Lang::Ar, Number::Dual) => Some(&self.dual_reading.ar),
+            (Lang::Ar, Number::Plural) => Some(&self.plural_reading.ar),
+            _ => None,
         }
     }
 }
@@ -542,7 +552,9 @@ mod tests {
         let hiragana = |c: char| ('\u{3041}'..='\u{309F}').contains(&c);
         for (file, scene) in scenes() {
             for (id, thing) in &scene.things {
-                for lang in Lang::ALL {
+                // Arabic's readings are every name's harakat, not readings
+                // over it: every_arabic_name_has_its_harakat checks them
+                for lang in Lang::ALL.into_iter().filter(|&l| l != Lang::Ar) {
                     let name = thing.name.get(lang);
                     let reading = thing.reading.get(lang);
                     let needs = lang.readings_name().is_some() && name.chars().any(is_kanji);

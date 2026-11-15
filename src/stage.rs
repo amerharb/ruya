@@ -29,7 +29,7 @@
 //! A stage an edge or a swipe stepped to slides in from that side, and on a
 //! phone held upright opens at the end it was entered from.
 
-use crate::lang::{Forms, Lang, Number};
+use crate::lang::{Forms, Lang};
 use crate::reading::pieces;
 use crate::scene::{Rendering, SCENES, Scene, Step};
 use crate::spread::{Tag, spread};
@@ -65,17 +65,19 @@ pub fn Stage(
             .filter_map(|n| thing.name_for(l, n))
             .collect()
     };
-    // the same, a line each, for the label and the tags; the name for one
-    // with its readings over it, where they are asked for and it has some
+    // the same, a line each, for the label and the tags; each with its
+    // readings, where they are asked for and it has some: in Japanese the
+    // name for one with readings over its kanji, in Arabic every form with
+    // its harakat, which has no brackets and so goes through `ruby` as it is
     let lines = move |i: usize, l: Lang| {
         let thing = scene.thing(&rendering.regions[i].thing);
-        let over = readings.get().then(|| thing.reading.get(l)).flatten();
+        let readings = readings.get();
         forms
             .get()
             .shown(l)
             .filter_map(|n| {
                 let word = thing.name_for(l, n)?;
-                Some(match over.filter(|_| n == Number::Singular) {
+                Some(match readings.then(|| thing.reading_for(l, n)).flatten() {
                     Some(annotated) => Either::Left(view! { <span>{ruby(annotated)}</span> }),
                     None => Either::Right(view! { <span>{word}</span> }),
                 })

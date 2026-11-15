@@ -48,11 +48,15 @@ start WebAssembly.
   big label and the tags both show the forms chosen. A dual chosen in
   Arabic waits through a language that has none and shows again on coming
   back. Japanese has no plural, so it shows no dot buttons at all.
-- **Furigana:** in Japanese, the button showing 字 with じ over it puts each
-  kanji's reading over it in small hiragana — ねこ over 猫 — in the label
-  and the tags, so a name can be read aloud by someone who does not know
-  its kanji. Katakana words already spell their sound and get none. The
-  button is there only in Japanese.
+- **Furigana and harakat:** in Japanese, the button showing 字 with じ over
+  it puts each kanji's reading over it in small hiragana — ねこ over 猫 — in
+  the label and the tags, so a name can be read aloud by someone who does
+  not know its kanji. Katakana words already spell their sound and get
+  none. In Arabic the button shows a damma over a kasra, and writes every
+  name with its harakat, in each form shown — نَافِذَة, نَافِذَتَان, نَوَافِذ
+  for نافذة — so it can be sounded out by someone still learning to read.
+  The button is there only in these two, and stays pressed from one to the
+  other.
 - **Voice:** the speaker button, left of the language list, has the names
   said aloud. Pressed, a thing tapped or clicked says its name in each
   form shown, singular then plural; with the keyboard, Enter or the space
@@ -101,7 +105,7 @@ browser's languages it has, else English.
   scene file: every letter's vowel, or its sukun, a word inside a phrase
   with its case ending (طَاوِلَةُ قَهْوَة, بَيْتٌ رِيفِيّ), and the last letter
   bare, as the name is said alone (ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات), as Hamed
-  says it. They are not shown yet: Arabic has no readings button.
+  says it. The harakat button shows them (see Using it).
 - **Japanese** is written as it usually is: kanji where the word has them
   in everyday use (窓, 冷蔵庫), hiragana where its kanji are not (りんご, as
   林檎 is rare), katakana for words from abroad (テレビ, フォーク). The
@@ -148,8 +152,9 @@ browser's languages it has, else English.
 - `f` — the forms each name shows, of `one`, `two` and `many`, joined by
   `-`: `?f=one-many` is singular and plural. Written when a form button is
   pressed; absent — or back at the singular alone — the singular alone.
-- `r` — `?r=on` opens with furigana over Japanese kanji. Written when the
-  furigana button is pressed, and taken out again when it is released.
+- `r` — `?r=on` opens with furigana over Japanese kanji, and the Arabic
+  names with their harakat. Written when the readings button is pressed,
+  and taken out again when it is released.
 - `v` — `?v=on` opens with the speaker on, so a thing tapped says its name.
   Written when the speaker button is pressed, and taken out again when it
   is released.
@@ -338,13 +343,15 @@ logged as saying the name as it now is, and none left over.
   that has it, and its regions in that scene's file.
 - **A language:** a variant in `Lang` and a field in `Names`, and in
   `Plurals` and `Duals` if it has a plural or a dual (`src/lang.rs`), with
-  `Lang::numbers` saying which; in `Readings` too if its names need
-  readings over them, as Japanese does, with `Lang::readings_name` naming
-  them (Arabic's are in `Readings` and `ArabicReading`, with no name yet:
-  they are not shown). The compiler then points at every match to extend,
-  and `cargo test` at every scene still missing a name. Then each sign's words
-  in the language, and its patches, with `python3 tools/signs.py
-  scenes/<scene>.json` (adding the font for a new script to its `FONTS`).
+  `Lang::numbers` saying which; in `Readings` too if its names have
+  readings, as Japanese's furigana and Arabic's harakat, with
+  `Lang::readings_name` naming them, and its button's sign in
+  `ReadingsButton` (`src/picker.rs`); readings for two or many as well,
+  as Arabic's, go in `Thing::reading_for` (`src/scene.rs`). The compiler
+  then points at every match to extend, and `cargo test` at every scene
+  still missing a name. Then each sign's words in the language, and its
+  patches, with `python3 tools/signs.py scenes/<scene>.json` (adding the
+  font for a new script to its `FONTS`).
 - **A voice for a language:** pick one of Edge's voices by ear; put it in
   `VOICES` in `tools/voice.py`, with the language's forms in `NUMBERS`,
   and run `python3 tools/voice.py <lang>`; then put the same voice in
