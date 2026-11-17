@@ -20,6 +20,14 @@
   the basic style, by a script, `art/bathroom/basic.py`, which writes its
   regions too, and painted, realistic and Ghibli, seen from its open door.
   Named in all eight languages, the Arabic with its harakat; not said yet.
+- **The bedroom** — a new scene, a grown-ups', before the bathroom in the
+  list, with 24 things: the bed with its headboard, pillows and
+  comforter, the nightstand and the flip alarm clock on it, the dressing
+  table, its stool and what lies on it, the clothes, the bags and the
+  slippers, and a walk-in closet, its door open. Drawn in SVG, the basic
+  style, by a script, `art/bedroom/basic.py`, which writes its regions
+  too, and painted, realistic and Ghibli. Named in all eight languages,
+  the Arabic with its harakat; not said yet.
 - **A scene before its recordings** — `"voiced": false` in a scene's
   file: a thing tapped in it says nothing, `tools/voice.py` passes it by
   unless it is named, and `cargo test` keeps it free of recordings till

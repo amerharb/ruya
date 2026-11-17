@@ -1,0 +1,419 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024">
+	<!-- Ruya's bedroom, drawn by art/bedroom/basic.py: change the script
+	     and run it again, rather than this file. -->
+
+	<!-- the wall, papered in broad sage stripes, and the ceiling over it -->
+	<rect width="1536" height="1024" fill="#d3dec8" />
+	<path d="M24 48h48V740h-48ZM120 48h48V740h-48ZM216 48h48V740h-48ZM312 48h48V740h-48ZM408 48h48V740h-48ZM504 48h48V740h-48ZM600 48h48V740h-48ZM696 48h48V740h-48ZM792 48h48V740h-48ZM888 48h48V740h-48ZM984 48h48V740h-48ZM1080 48h48V740h-48ZM1176 48h48V740h-48ZM1272 48h48V740h-48ZM1368 48h48V740h-48ZM1464 48h48V740h-48Z" fill="#c8d5bc" />
+	<rect width="1536" height="40" fill="#f4f1ea" />
+	<rect y="36" width="1536" height="14" fill="#e9e3d7" />
+	<rect y="48" width="1536" height="3" fill="#d8d0c0" />
+
+	<!-- the skirting and the floorboards -->
+	<rect y="756" width="1536" height="268" fill="#d6bd9a" />
+	<path d="M0 806H1536M0 864H1536M0 930H1536M0 1004H1536" stroke="#c1a47f" stroke-width="3" />
+	<path d="M220 756V806M860 756V806M1300 756V806M80 806V864M640 806V864M1180 806V864M420 864V930M1000 864V930M1420 864V930M160 930V1004M760 930V1004M1260 930V1004M540 1004V1024M1100 1004V1024" stroke="#c1a47f" stroke-width="3" />
+	<rect y="730" width="1536" height="26" fill="#f5f3ee" />
+	<rect y="752" width="1536" height="4" fill="#e2ddd2" />
+
+	<!-- the walk-in closet at the right: its doorway, and its door open
+	     against the wall -->
+	<rect x="1204" y="220" width="148" height="536" fill="#f5f3ee" />
+	<rect x="1222" y="242" width="114" height="232" rx="3" fill="#e2ddd2" />
+	<rect x="1228" y="248" width="102" height="220" rx="2" fill="#f5f3ee" />
+	<rect x="1222" y="496" width="114" height="238" rx="3" fill="#e2ddd2" />
+	<rect x="1228" y="502" width="102" height="226" rx="2" fill="#f5f3ee" />
+	<rect x="1346" y="260" width="8" height="30" rx="2" fill="#9aa3aa" />
+	<rect x="1346" y="686" width="8" height="30" rx="2" fill="#9aa3aa" />
+	<rect x="1209" y="468" width="12" height="38" rx="4" fill="#b38a34" />
+	<circle cx="1215" cy="487" r="7" fill="#d4a94a" />
+	<path d="M1282 288V302Q1282 314 1292 306" fill="none" stroke="#b38a34" stroke-width="6" stroke-linecap="round" />
+	<circle cx="1282" cy="288" r="7" fill="#d4a94a" />
+	<rect x="1368" y="220" width="148" height="536" fill="#ece3d3" />
+	<rect x="1368" y="220" width="148" height="16" fill="#d9ccb6" />
+	<rect x="1368" y="220" width="10" height="476" fill="#d9ccb6" />
+	<rect x="1368" y="696" width="148" height="8" fill="#f5f3ee" />
+	<rect x="1368" y="704" width="148" height="52" fill="#d6bd9a" />
+	<path d="M1368 730H1516" fill="none" stroke="#c1a47f" stroke-width="3" stroke-linecap="round" />
+	<rect x="1384" y="272" width="34" height="12" rx="3" fill="#f1ece3" />
+	<rect x="1384" y="260" width="34" height="12" rx="3" fill="#e5a084" />
+	<rect x="1384" y="248" width="34" height="12" rx="3" fill="#9cc3e0" />
+	<rect x="1426" y="272" width="34" height="12" rx="3" fill="#c8d5bc" />
+	<rect x="1426" y="260" width="34" height="12" rx="3" fill="#56749a" />
+	<rect x="1468" y="272" width="34" height="12" rx="3" fill="#7d4f86" />
+	<rect x="1468" y="260" width="34" height="12" rx="3" fill="#fbf8f2" />
+	<rect x="1468" y="248" width="34" height="12" rx="3" fill="#d27c5c" />
+	<rect x="1368" y="284" width="148" height="8" fill="#b98250" />
+	<rect x="1368" y="320" width="148" height="6" rx="3" fill="#9aa3aa" />
+	<path d="M1390 334V326Q1390 314 1396 320" fill="none" stroke="#2f3a44" stroke-width="2" stroke-linecap="round" />
+	<path d="M1384 334L1396 334L1405 340L1407 470L1373 470L1375 340Z" fill="#fbf8f2" />
+	<path d="M1390 338V466" fill="none" stroke="#dcd5c8" stroke-width="2" stroke-linecap="round" />
+	<path d="M1421 334V326Q1421 314 1427 320" fill="none" stroke="#2f3a44" stroke-width="2" stroke-linecap="round" />
+	<path d="M1415 334L1427 334L1436 340L1446 572L1396 572L1406 340Z" fill="#d27c5c" />
+	<path d="M1421 338V568" fill="none" stroke="#b8644a" stroke-width="2" stroke-linecap="round" />
+	<path d="M1455 334V326Q1455 314 1461 320" fill="none" stroke="#2f3a44" stroke-width="2" stroke-linecap="round" />
+	<path d="M1449 334L1461 334L1470 340L1473 490L1437 490L1440 340Z" fill="#3e5878" />
+	<path d="M1455 338V486" fill="none" stroke="#2f4562" stroke-width="2" stroke-linecap="round" />
+	<path d="M1489 334V326Q1489 314 1495 320" fill="none" stroke="#2f3a44" stroke-width="2" stroke-linecap="round" />
+	<path d="M1483 334L1495 334L1504 340L1510 602L1468 602L1474 340Z" fill="#c9b28c" />
+	<path d="M1489 338V598" fill="none" stroke="#a8916c" stroke-width="2" stroke-linecap="round" />
+	<path d="M1382 742A13 13 0 0 1 1408 742Z" fill="#c4444c" />
+	<rect x="1380" y="740" width="30" height="6" rx="3" fill="#2f3a44" />
+	<path d="M1410 742A13 13 0 0 1 1436 742Z" fill="#c4444c" />
+	<rect x="1408" y="740" width="30" height="6" rx="3" fill="#2f3a44" />
+	<path d="M1452 742A13 13 0 0 1 1478 742Z" fill="#7a4a2e" />
+	<rect x="1450" y="740" width="30" height="6" rx="3" fill="#2f3a44" />
+	<path d="M1480 742A13 13 0 0 1 1506 742Z" fill="#7a4a2e" />
+	<rect x="1478" y="740" width="30" height="6" rx="3" fill="#2f3a44" />
+	<rect x="1354" y="206" width="176" height="14" fill="#f5f3ee" />
+	<rect x="1354" y="206" width="14" height="550" fill="#f5f3ee" />
+	<rect x="1516" y="206" width="14" height="550" fill="#f5f3ee" />
+	<path d="M1367 220V756M1517 220V756M1368 219H1516" fill="none" stroke="#e2ddd2" stroke-width="2" stroke-linecap="round" />
+
+	<!-- the dressing table, at the left -->
+	<path d="M38 620L60 620L55 778L43 778Z" fill="#8a5a3b" />
+	<path d="M286 620L308 620L303 778L291 778Z" fill="#8a5a3b" />
+	<rect x="28" y="562" width="290" height="62" fill="#b98250" />
+	<rect x="40" y="572" width="126" height="42" rx="3" fill="#d9a66b" />
+	<circle cx="103" cy="593" r="6" fill="#d4a94a" />
+	<rect x="180" y="572" width="126" height="42" rx="3" fill="#d9a66b" />
+	<circle cx="243" cy="593" r="6" fill="#d4a94a" />
+	<rect x="20" y="548" width="306" height="16" rx="4" fill="#8a5a3b" />
+
+	<!-- its mirror, on the wall over it -->
+	<rect x="106" y="214" width="166" height="322" rx="16" fill="#d4a94a" />
+	<rect x="112" y="220" width="154" height="310" rx="12" fill="#b38a34" />
+	<rect x="120" y="228" width="138" height="294" rx="6" fill="#cfe3ea" />
+	<path d="M120 364L226 228L256 228L120 402Z" fill="#e7f2f5" />
+	<path d="M120 440L256 266L256 284L120 458Z" fill="#e7f2f5" />
+
+	<!-- a pearl necklace, hung over the mirror's corner -->
+	<circle cx="226" cy="212" r="6.5" fill="#9a9286" />
+	<circle cx="226.3" cy="223" r="6.5" fill="#9a9286" />
+	<circle cx="226.9" cy="234" r="6.5" fill="#9a9286" />
+	<circle cx="227.9" cy="244.9" r="6.5" fill="#9a9286" />
+	<circle cx="229.3" cy="255.8" r="6.5" fill="#9a9286" />
+	<circle cx="231.1" cy="266.7" r="6.5" fill="#9a9286" />
+	<circle cx="233.5" cy="277.4" r="6.5" fill="#9a9286" />
+	<circle cx="236.6" cy="288" r="6.5" fill="#9a9286" />
+	<circle cx="240.8" cy="298.1" r="6.5" fill="#9a9286" />
+	<circle cx="246.8" cy="307.3" r="6.5" fill="#9a9286" />
+	<circle cx="256" cy="312.7" r="6.5" fill="#9a9286" />
+	<circle cx="264.9" cy="306.9" r="6.5" fill="#9a9286" />
+	<circle cx="269.5" cy="297" r="6.5" fill="#9a9286" />
+	<circle cx="272.1" cy="286.3" r="6.5" fill="#9a9286" />
+	<circle cx="273.5" cy="275.4" r="6.5" fill="#9a9286" />
+	<circle cx="274.1" cy="264.4" r="6.5" fill="#9a9286" />
+	<circle cx="274.2" cy="253.4" r="6.5" fill="#9a9286" />
+	<circle cx="274" cy="248" r="6.5" fill="#9a9286" />
+	<circle cx="226" cy="212" r="5" fill="#fbf8f2" />
+	<circle cx="224.5" cy="210.5" r="1.6" fill="#ffffff" />
+	<circle cx="226.3" cy="223" r="5" fill="#fbf8f2" />
+	<circle cx="224.8" cy="221.5" r="1.6" fill="#ffffff" />
+	<circle cx="226.9" cy="234" r="5" fill="#fbf8f2" />
+	<circle cx="225.4" cy="232.5" r="1.6" fill="#ffffff" />
+	<circle cx="227.9" cy="244.9" r="5" fill="#fbf8f2" />
+	<circle cx="226.4" cy="243.4" r="1.6" fill="#ffffff" />
+	<circle cx="229.3" cy="255.8" r="5" fill="#fbf8f2" />
+	<circle cx="227.8" cy="254.3" r="1.6" fill="#ffffff" />
+	<circle cx="231.1" cy="266.7" r="5" fill="#fbf8f2" />
+	<circle cx="229.6" cy="265.2" r="1.6" fill="#ffffff" />
+	<circle cx="233.5" cy="277.4" r="5" fill="#fbf8f2" />
+	<circle cx="232" cy="275.9" r="1.6" fill="#ffffff" />
+	<circle cx="236.6" cy="288" r="5" fill="#fbf8f2" />
+	<circle cx="235.1" cy="286.5" r="1.6" fill="#ffffff" />
+	<circle cx="240.8" cy="298.1" r="5" fill="#fbf8f2" />
+	<circle cx="239.3" cy="296.6" r="1.6" fill="#ffffff" />
+	<circle cx="246.8" cy="307.3" r="5" fill="#fbf8f2" />
+	<circle cx="245.3" cy="305.8" r="1.6" fill="#ffffff" />
+	<circle cx="256" cy="312.7" r="5" fill="#fbf8f2" />
+	<circle cx="254.5" cy="311.2" r="1.6" fill="#ffffff" />
+	<circle cx="264.9" cy="306.9" r="5" fill="#fbf8f2" />
+	<circle cx="263.4" cy="305.4" r="1.6" fill="#ffffff" />
+	<circle cx="269.5" cy="297" r="5" fill="#fbf8f2" />
+	<circle cx="268" cy="295.5" r="1.6" fill="#ffffff" />
+	<circle cx="272.1" cy="286.3" r="5" fill="#fbf8f2" />
+	<circle cx="270.6" cy="284.8" r="1.6" fill="#ffffff" />
+	<circle cx="273.5" cy="275.4" r="5" fill="#fbf8f2" />
+	<circle cx="272" cy="273.9" r="1.6" fill="#ffffff" />
+	<circle cx="274.1" cy="264.4" r="5" fill="#fbf8f2" />
+	<circle cx="272.6" cy="262.9" r="1.6" fill="#ffffff" />
+	<circle cx="274.2" cy="253.4" r="5" fill="#fbf8f2" />
+	<circle cx="272.7" cy="251.9" r="1.6" fill="#ffffff" />
+	<circle cx="274" cy="248" r="5" fill="#fbf8f2" />
+	<circle cx="272.5" cy="246.5" r="1.6" fill="#ffffff" />
+	<rect x="253" y="316.7" width="6" height="7" fill="#d4a94a" />
+	<path d="M256 322.7Q267 334.7 256 344.7Q245 334.7 256 322.7Z" fill="#c8323f" />
+	<circle cx="254" cy="331.7" r="2.4" fill="#ef8a90" />
+
+	<!-- a bottle of perfume on the dressing table -->
+	<path d="M54 478Q72 464 88 476" fill="none" stroke="#2f3a44" stroke-width="3" stroke-linecap="round" />
+	<circle cx="90" cy="482" r="11" fill="#c8323f" />
+	<path d="M90 492V508" fill="none" stroke="#d4a94a" stroke-width="3" stroke-linecap="round" />
+	<rect x="86" y="506" width="8" height="12" rx="3" fill="#d4a94a" />
+	<path d="M32 492L39 485L69 485L76 492L76 541L69 548L39 548L32 541Z" fill="#f6c6d2" />
+	<path d="M32 512L76 512L76 541L69 548L39 548L32 541Z" fill="#ea8ea8" />
+	<rect x="39" y="492" width="6" height="44" rx="3" fill="#fde8ee" />
+	<rect x="47" y="472" width="14" height="14" fill="#d4a94a" />
+	<rect x="42" y="452" width="24" height="22" rx="6" fill="#b38a34" />
+	<rect x="48" y="456" width="5" height="14" rx="2" fill="#d4a94a" />
+
+	<!-- the jewelry box -->
+	<rect x="118" y="540" width="12" height="8" fill="#d4a94a" />
+	<rect x="196" y="540" width="12" height="8" fill="#d4a94a" />
+	<rect x="112" y="504" width="102" height="37" fill="#7d4f86" />
+	<rect x="122" y="512" width="82" height="22" rx="3" fill="#653f6d" />
+	<path d="M108 504V494Q108 478 126 478H200Q218 478 218 494V504Z" fill="#9a6ba4" />
+	<rect x="108" y="501" width="110" height="6" fill="#d4a94a" />
+	<rect x="155" y="496" width="16" height="18" rx="3" fill="#d4a94a" />
+	<circle cx="163" cy="505" r="3" fill="#b38a34" />
+
+	<!-- a watch -->
+	<rect x="222" y="516" width="34" height="20" rx="8" fill="#7a4a2e" />
+	<rect x="292" y="516" width="34" height="20" rx="8" fill="#7a4a2e" />
+	<path d="M228 517V535" fill="none" stroke="#9aa3aa" stroke-width="4" stroke-linecap="round" />
+	<circle cx="304" cy="526" r="2.2" fill="#5e3820" />
+	<circle cx="314" cy="526" r="2.2" fill="#5e3820" />
+	<rect x="250" y="514" width="48" height="24" rx="6" fill="#b38a34" />
+	<rect x="268" y="497" width="12" height="9" rx="2" fill="#b38a34" />
+	<path d="M271 499V504M274 499V504M277 499V504" fill="none" stroke="#5e3820" stroke-width="1.2" stroke-linecap="round" />
+	<circle cx="274" cy="526" r="22" fill="#d4a94a" />
+	<circle cx="274" cy="526" r="17" fill="#fbf8f2" />
+	<path d="M274 514L274 511" fill="none" stroke="#2f3a44" stroke-width="2.5" stroke-linecap="round" />
+	<path d="M286 526L289 526" fill="none" stroke="#2f3a44" stroke-width="2.5" stroke-linecap="round" />
+	<path d="M274 538L274 541" fill="none" stroke="#2f3a44" stroke-width="2.5" stroke-linecap="round" />
+	<path d="M262 526L259 526" fill="none" stroke="#2f3a44" stroke-width="2.5" stroke-linecap="round" />
+	<path d="M274 526L266.6 529.1M274 526L272.7 514.1" fill="none" stroke="#2f3a44" stroke-width="3" stroke-linecap="round" />
+	<circle cx="274" cy="526" r="2.5" fill="#2f3a44" />
+
+	<!-- a stool, pulled up to the dressing table -->
+	<ellipse cx="166" cy="806" rx="76" ry="7" fill="#bb9e78" />
+	<path d="M131 698L141 698L129 790L123 790Z" fill="#8a5a3b" />
+	<path d="M191 698L201 698L209 790L203 790Z" fill="#8a5a3b" />
+	<path d="M111 702L125 702L111 798L101 798Z" fill="#b98250" />
+	<rect x="100" y="796" width="12" height="8" rx="2" fill="#d4a94a" />
+	<path d="M207 702L221 702L231 798L221 798Z" fill="#b98250" />
+	<rect x="220" y="796" width="12" height="8" rx="2" fill="#d4a94a" />
+	<rect x="100" y="668" width="132" height="42" rx="14" fill="#3e5878" />
+	<rect x="100" y="698" width="132" height="12" rx="6" fill="#2f4562" />
+	<ellipse cx="166" cy="668" rx="66" ry="16" fill="#56749a" />
+	<path d="M102 672Q166 692 230 672" fill="none" stroke="#2f4562" stroke-width="3" stroke-linecap="round" />
+	<circle cx="166" cy="668" r="3.5" fill="#2f4562" />
+
+	<!-- the bathrobe, on a hook on the closet's door -->
+	<path d="M1275 322Q1275 298 1282 298Q1289 298 1289 322" fill="none" stroke="#82acd0" stroke-width="4" stroke-linecap="round" />
+	<path d="M1244 330L1225.8 346L1218.2 604L1237.9 610L1241 382Z" fill="#82acd0" />
+	<path d="M1218.9 584L1218.2 604L1237.9 610L1238.7 590Z" fill="#c6def0" />
+	<path d="M1320 330L1338.2 346L1345.8 604L1326.1 610L1323 382Z" fill="#82acd0" />
+	<path d="M1345.1 584L1345.8 604L1326.1 610L1325.3 590Z" fill="#c6def0" />
+	<path d="M1269.8 312L1237.9 332L1231.8 704L1332.2 704L1326.1 332L1294.2 312Z" fill="#9cc3e0" />
+	<path d="M1269.8 312L1294.2 312L1285 462L1279 462Z" fill="#6f97bd" />
+	<path d="M1269.8 312L1256.2 320L1280.5 478L1286.6 464Z" fill="#c6def0" />
+	<path d="M1294.2 312L1307.8 320L1288.1 480L1279 462Z" fill="#c6def0" />
+	<path d="M1286.6 478L1294.2 704" fill="none" stroke="#82acd0" stroke-width="4" stroke-linecap="round" />
+	<rect x="1231.8" y="690" width="100.3" height="14" fill="#c6def0" />
+	<rect x="1242.5" y="548" width="27.4" height="44" rx="4" fill="#82acd0" />
+	<rect x="1242.5" y="548" width="27.4" height="8" rx="3" fill="#c6def0" />
+	<rect x="1294.2" y="548" width="27.4" height="44" rx="4" fill="#82acd0" />
+	<rect x="1294.2" y="548" width="27.4" height="8" rx="3" fill="#c6def0" />
+	<rect x="1237.9" y="472" width="88.2" height="16" fill="#c6def0" />
+	<path d="M1283.5 482L1292.6 482L1285 562L1275.9 560Z" fill="#c6def0" />
+	<path d="M1289.6 482L1298.7 482L1304.8 544L1295.7 546Z" fill="#c6def0" />
+	<circle cx="1288.8" cy="482" r="10" fill="#c6def0" />
+	<path d="M1283.5 478Q1288.8 488 1294.2 478" fill="none" stroke="#82acd0" stroke-width="2.5" stroke-linecap="round" />
+
+	<!-- the nightstand left of the bed -->
+	<rect x="354" y="762" width="14" height="18" fill="#8a5a3b" />
+	<rect x="492" y="762" width="14" height="18" fill="#8a5a3b" />
+	<rect x="340" y="610" width="180" height="154" fill="#b98250" />
+	<rect x="352" y="622" width="156" height="60" rx="3" fill="#d9a66b" />
+	<rect x="410" y="648" width="40" height="8" rx="4" fill="#d4a94a" />
+	<rect x="352" y="692" width="156" height="60" rx="3" fill="#d9a66b" />
+	<rect x="410" y="718" width="40" height="8" rx="4" fill="#d4a94a" />
+	<rect x="332" y="596" width="196" height="16" rx="4" fill="#8a5a3b" />
+
+	<!-- its lamp -->
+	<rect x="372" y="580" width="44" height="16" rx="5" fill="#c9963a" />
+	<ellipse cx="394" cy="544" rx="30" ry="34" fill="#e3b04b" />
+	<ellipse cx="382" cy="536" rx="6" ry="15" fill="#efc874" />
+	<rect x="388" y="490" width="12" height="22" fill="#d4a94a" />
+	<path d="M354 408L434 408L456 494L332 494Z" fill="#f7eedb" />
+	<path d="M334 486L454 486L456 494L332 494Z" fill="#e6d8bb" />
+	<circle cx="394" cy="403" r="5" fill="#d4a94a" />
+
+	<!-- a wallet, in front of the lamp -->
+	<rect x="364" y="544" width="56" height="20" rx="2" fill="#9cc58a" />
+	<rect x="372" y="549" width="40" height="10" rx="2" fill="#83b070" />
+	<rect x="352" y="556" width="84" height="40" rx="8" fill="#7a4a2e" />
+	<path d="M358 563H430" fill="none" stroke="#a8744f" stroke-width="2" stroke-linecap="round" />
+	<path d="M358 589H412" fill="none" stroke="#a8744f" stroke-width="2" stroke-linecap="round" />
+	<rect x="410" y="566" width="32" height="20" rx="7" fill="#5e3820" />
+	<circle cx="432" cy="576" r="4" fill="#d4a94a" />
+
+	<!-- a phone, standing in its stand -->
+	<rect x="460" y="500" width="46" height="88" rx="9" fill="#2f3a44" />
+	<rect x="464" y="511" width="38" height="66" rx="3" fill="#5f8db8" />
+	<path d="M464 550L502 530L502 577L464 577Z" fill="#79a5cd" />
+	<circle cx="483" cy="506" r="2" fill="#59636c" />
+	<rect x="454" y="582" width="58" height="14" rx="4" fill="#59636c" />
+
+	<!-- the nightstand right of the bed -->
+	<rect x="1014" y="762" width="14" height="18" fill="#8a5a3b" />
+	<rect x="1152" y="762" width="14" height="18" fill="#8a5a3b" />
+	<rect x="1000" y="610" width="180" height="154" fill="#b98250" />
+	<rect x="1012" y="622" width="156" height="60" rx="3" fill="#d9a66b" />
+	<rect x="1070" y="648" width="40" height="8" rx="4" fill="#d4a94a" />
+	<rect x="1012" y="692" width="156" height="60" rx="3" fill="#d9a66b" />
+	<rect x="1070" y="718" width="40" height="8" rx="4" fill="#d4a94a" />
+	<rect x="992" y="596" width="196" height="16" rx="4" fill="#8a5a3b" />
+
+	<!-- its lamp -->
+	<rect x="1112" y="580" width="44" height="16" rx="5" fill="#c9963a" />
+	<ellipse cx="1134" cy="544" rx="30" ry="34" fill="#e3b04b" />
+	<ellipse cx="1122" cy="536" rx="6" ry="15" fill="#efc874" />
+	<rect x="1128" y="490" width="12" height="22" fill="#d4a94a" />
+	<path d="M1094 408L1174 408L1196 494L1072 494Z" fill="#f7eedb" />
+	<path d="M1074 486L1194 486L1196 494L1072 494Z" fill="#e6d8bb" />
+	<circle cx="1134" cy="403" r="5" fill="#d4a94a" />
+
+	<!-- a flip alarm clock, beside it -->
+	<rect x="1024" y="536" width="28" height="8" rx="3" fill="#59636c" />
+	<rect x="1004" y="590" width="12" height="6" rx="2" fill="#59636c" />
+	<rect x="1060" y="590" width="12" height="6" rx="2" fill="#59636c" />
+	<rect x="994" y="542" width="88" height="48" rx="10" fill="#d9d3c7" />
+	<rect x="996" y="544" width="84" height="41" rx="9" fill="#f7f4ee" />
+	<rect x="1001" y="550" width="74" height="32" rx="4" fill="#3a3f45" />
+	<rect x="1003" y="552" width="14" height="28" rx="2" fill="#2b2f34" />
+	<rect x="1003" y="552" width="14" height="14" rx="2" fill="#363b41" />
+	<path d="M1007.5 560L1011 557V575" fill="none" stroke="#fbf8f2" stroke-width="2.2" stroke-linecap="round" />
+	<path d="M1003 566H1017" fill="none" stroke="#15181b" stroke-width="1.5" stroke-linecap="round" />
+	<rect x="1019" y="552" width="14" height="28" rx="2" fill="#2b2f34" />
+	<rect x="1019" y="552" width="14" height="14" rx="2" fill="#363b41" />
+	<path d="M1023.5 560L1027 557V575" fill="none" stroke="#fbf8f2" stroke-width="2.2" stroke-linecap="round" />
+	<path d="M1019 566H1033" fill="none" stroke="#15181b" stroke-width="1.5" stroke-linecap="round" />
+	<rect x="1043" y="552" width="14" height="28" rx="2" fill="#2b2f34" />
+	<rect x="1043" y="552" width="14" height="14" rx="2" fill="#363b41" />
+	<path d="M1047.5 560L1051 557V575" fill="none" stroke="#fbf8f2" stroke-width="2.2" stroke-linecap="round" />
+	<path d="M1043 566H1057" fill="none" stroke="#15181b" stroke-width="1.5" stroke-linecap="round" />
+	<rect x="1059" y="552" width="14" height="28" rx="2" fill="#2b2f34" />
+	<rect x="1059" y="552" width="14" height="14" rx="2" fill="#363b41" />
+	<path d="M1068 575V557L1062.5 569H1070" fill="none" stroke="#fbf8f2" stroke-width="2.2" stroke-linecap="round" />
+	<path d="M1059 566H1073" fill="none" stroke="#15181b" stroke-width="1.5" stroke-linecap="round" />
+	<circle cx="1038" cy="561" r="1.8" fill="#fbf8f2" />
+	<circle cx="1038" cy="571" r="1.8" fill="#fbf8f2" />
+
+	<!-- a pair of glasses, in front of the lamp -->
+	<path d="M1092 566L1085 594" fill="none" stroke="#2f3a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+	<path d="M1178 566L1185 594" fill="none" stroke="#2f3a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+	<circle cx="1112" cy="572" r="20" fill="#2f3a44" />
+	<circle cx="1112" cy="572" r="15" fill="#d5ebf2" />
+	<path d="M1104 568Q1106 562 1112 561" fill="none" stroke="#f2f9fb" stroke-width="3" stroke-linecap="round" />
+	<circle cx="1158" cy="572" r="20" fill="#2f3a44" />
+	<circle cx="1158" cy="572" r="15" fill="#d5ebf2" />
+	<path d="M1150 568Q1152 562 1158 561" fill="none" stroke="#f2f9fb" stroke-width="3" stroke-linecap="round" />
+	<path d="M1129 566Q1135 559 1141 566" fill="none" stroke="#2f3a44" stroke-width="5" stroke-linecap="round" />
+
+	<!-- the bed, facing us: its base and its mattress -->
+	<ellipse cx="760" cy="918" rx="236" ry="9" fill="#bb9e78" />
+	<rect x="566" y="896" width="16" height="22" fill="#8a5a3b" />
+	<rect x="938" y="896" width="16" height="22" fill="#8a5a3b" />
+	<rect x="546" y="844" width="428" height="58" rx="10" fill="#3e5878" />
+	<rect x="552" y="852" width="416" height="5" rx="2" fill="#56749a" />
+	<rect x="548" y="632" width="424" height="216" fill="#f1ece3" />
+
+	<!-- its headboard, upholstered, channelled, scalloped along the top -->
+	<path d="M540 636V360A27.5 27.5 0 0 1 595 360A27.5 27.5 0 0 1 650 360A27.5 27.5 0 0 1 705 360A27.5 27.5 0 0 1 760 360A27.5 27.5 0 0 1 815 360A27.5 27.5 0 0 1 870 360A27.5 27.5 0 0 1 925 360A27.5 27.5 0 0 1 980 360V636Z" fill="#3e5878" />
+	<path d="M549 360A18.5 18.5 0 0 1 586 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M604 360A18.5 18.5 0 0 1 641 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M659 360A18.5 18.5 0 0 1 696 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M714 360A18.5 18.5 0 0 1 751 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M769 360A18.5 18.5 0 0 1 806 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M824 360A18.5 18.5 0 0 1 861 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M879 360A18.5 18.5 0 0 1 916 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M934 360A18.5 18.5 0 0 1 971 360" fill="none" stroke="#56749a" stroke-width="5" stroke-linecap="round" />
+	<path d="M595 360V636M650 360V636M705 360V636M760 360V636M815 360V636M870 360V636M925 360V636" fill="none" stroke="#2f4562" stroke-width="5" stroke-linecap="round" />
+
+	<!-- a pillow -->
+	<ellipse cx="658" cy="646" rx="86" ry="8" fill="#dcd5c8" />
+	<rect x="566" y="554" width="184" height="92" rx="34" fill="#fbf8f2" />
+	<path d="M586 626Q658 642 730 626" fill="none" stroke="#e4ded2" stroke-width="5" stroke-linecap="round" />
+	<path d="M596 568Q658 561 720 568" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+
+	<!-- a pillow, the other -->
+	<ellipse cx="862" cy="646" rx="86" ry="8" fill="#dcd5c8" />
+	<rect x="770" y="554" width="184" height="92" rx="34" fill="#fbf8f2" />
+	<path d="M790 626Q862 642 934 626" fill="none" stroke="#e4ded2" stroke-width="5" stroke-linecap="round" />
+	<path d="M800 568Q862 561 924 568" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+
+	<!-- the comforter, the sheet turned down over its top -->
+	<rect x="542" y="650" width="436" height="116" fill="#d27c5c" />
+	<path d="M546 736L586 756M546 706L646 756M546 676L706 756M602 674L546 702M602 674L766 756M662 674L546 732M662 674L826 756M722 674L558 756M722 674L886 756M782 674L618 756M782 674L946 756M842 674L678 756M842 674L974 740M902 674L738 756M902 674L974 710M962 674L798 756M962 674L974 680M974 698L858 756M974 728L918 756" fill="none" stroke="#e5a084" stroke-width="2.5" stroke-linecap="round" />
+	<path d="M538 762L982 762L982 852L937.6 858L893.2 852L848.8 858L804.4 852L760 858L715.6 852L671.2 858L626.8 852L582.4 858L538 852L538 762Z" fill="#b8644a" />
+	<path d="M596 776V846M650 776V846M704 776V846M758 776V846M812 776V846M866 776V846M920 776V846" fill="none" stroke="#a95a42" stroke-width="3" stroke-linecap="round" />
+	<rect x="538" y="754" width="444" height="16" rx="8" fill="#d27c5c" />
+	<rect x="542" y="648" width="436" height="26" rx="6" fill="#f1ece3" />
+	<path d="M550 669H970" fill="none" stroke="#dcd5c8" stroke-width="3" stroke-linecap="round" />
+
+	<!-- a belt, dropped on the comforter -->
+	<path d="M604 712L604 716L604.4 719.7L605.1 723.3L606 726.6L607.3 729.8L608.8 732.7L610.6 735.5L612.6 738.1L614.8 740.4L617.2 742.6L619.8 744.5L622.6 746.2L625.5 747.8L628.5 749.1L631.6 750.2L634.8 751.1L638.1 751.8L641.5 752.2L644.8 752.5L648.2 752.5L651.7 752.3L655.1 751.9L658.4 751.3L661.7 750.4L665 749.4L668.2 748.1L671.2 746.6L674.2 744.8L677 742.9L679.7 740.7L682.1 738.3L684.4 735.6L686.5 732.7L688.4 729.6L690.1 726.3L691.4 722.7L692.5 718.9L693.3 714.8L693.8 710.5L694 706" fill="none" stroke="#7a4a2e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+	<path d="M604 712L604 716L604.4 719.7L605.1 723.3L606 726.6L607.3 729.8L608.8 732.7L610.6 735.5L612.6 738.1L614.8 740.4L617.2 742.6L619.8 744.5L622.6 746.2L625.5 747.8L628.5 749.1L631.6 750.2L634.8 751.1L638.1 751.8L641.5 752.2L644.8 752.5L648.2 752.5L651.7 752.3L655.1 751.9L658.4 751.3L661.7 750.4L665 749.4L668.2 748.1L671.2 746.6L674.2 744.8L677 742.9L679.7 740.7L682.1 738.3L684.4 735.6L686.5 732.7L688.4 729.6L690.1 726.3L691.4 722.7L692.5 718.9L693.3 714.8L693.8 710.5L694 706" fill="none" stroke="#9a6a44" stroke-width="16" stroke-dasharray="5 4" />
+	<path d="M604 712L604 716L604.4 719.7L605.1 723.3L606 726.6L607.3 729.8L608.8 732.7L610.6 735.5L612.6 738.1L614.8 740.4L617.2 742.6L619.8 744.5L622.6 746.2L625.5 747.8L628.5 749.1L631.6 750.2L634.8 751.1L638.1 751.8L641.5 752.2L644.8 752.5L648.2 752.5L651.7 752.3L655.1 751.9L658.4 751.3L661.7 750.4L665 749.4L668.2 748.1L671.2 746.6L674.2 744.8L677 742.9L679.7 740.7L682.1 738.3L684.4 735.6L686.5 732.7L688.4 729.6L690.1 726.3L691.4 722.7L692.5 718.9L693.3 714.8L693.8 710.5L694 706" fill="none" stroke="#7a4a2e" stroke-width="13" />
+	<circle cx="671.2" cy="746.6" r="2.8" fill="#5e3820" />
+	<circle cx="684.4" cy="735.6" r="2.8" fill="#5e3820" />
+	<circle cx="692.5" cy="718.9" r="2.8" fill="#5e3820" />
+	<rect x="588" y="678" width="32" height="34" rx="8" fill="none" stroke="#9aa3aa" stroke-width="6" />
+	<rect x="602" y="682" width="4" height="30" rx="2" fill="#c3cad0" />
+
+	<!-- a tie, laid on the comforter -->
+	<path d="M734.1 696.4L744.9 692.1L840.1 705.1L945 707.6L965.2 733L938.1 751L837.6 720.9L743.1 703.9Z" fill="#2f4a6e" />
+	<path d="M758.8 694L767.7 695.2L777.5 710.1L768.7 708.5Z" fill="#e0b04a" />
+	<path d="M784.6 697.5L793.5 698.7L803.1 714.7L794.3 713.1Z" fill="#e0b04a" />
+	<path d="M810.3 701L819.3 702.3L828.7 719.3L819.8 717.7Z" fill="#e0b04a" />
+	<path d="M836.1 704.6L845.1 705.2L854 725.8L845.3 723.2Z" fill="#e0b04a" />
+	<path d="M862.3 705.6L871.3 705.8L879.1 733.4L870.4 730.8Z" fill="#e0b04a" />
+	<path d="M888.5 706.2L897.6 706.5L904.3 740.9L895.6 738.3Z" fill="#e0b04a" />
+	<path d="M914.7 706.9L923.8 707.1L929.4 748.4L920.7 745.8Z" fill="#e0b04a" />
+
+	<!-- the suitcase, standing below the bathrobe -->
+	<ellipse cx="1278" cy="976" rx="84" ry="8" fill="#bb9e78" />
+	<circle cx="1230" cy="964" r="11" fill="#3a3a3a" />
+	<circle cx="1230" cy="964" r="4" fill="#c0c6cc" />
+	<circle cx="1326" cy="964" r="11" fill="#3a3a3a" />
+	<circle cx="1326" cy="964" r="4" fill="#c0c6cc" />
+	<rect x="1254" y="714" width="8" height="64" fill="#9aa3aa" />
+	<rect x="1294" y="714" width="8" height="64" fill="#9aa3aa" />
+	<rect x="1246" y="704" width="64" height="16" rx="7" fill="#2f3a44" />
+	<rect x="1208" y="774" width="140" height="184" rx="18" fill="#3f8f8c" />
+	<rect x="1216" y="782" width="10" height="168" rx="5" fill="#5aa8a4" />
+	<rect x="1238" y="790" width="8" height="152" rx="4" fill="#327674" />
+	<rect x="1274" y="790" width="8" height="152" rx="4" fill="#327674" />
+	<rect x="1310" y="790" width="8" height="152" rx="4" fill="#327674" />
+	<rect x="1208" y="774" width="22" height="22" rx="8" fill="#327674" />
+	<rect x="1326" y="774" width="22" height="22" rx="8" fill="#327674" />
+	<rect x="1208" y="936" width="22" height="22" rx="8" fill="#327674" />
+	<rect x="1326" y="936" width="22" height="22" rx="8" fill="#327674" />
+
+	<!-- a purse on the floor -->
+	<ellipse cx="300" cy="962" rx="84" ry="7" fill="#bb9e78" />
+	<path d="M256 878Q300 786 344 878" fill="none" stroke="#a3353d" stroke-width="9" stroke-linecap="round" />
+	<path d="M238 876L362 876L376 962L224 962Z" fill="#c4444c" />
+	<path d="M230 950H370" fill="none" stroke="#a3353d" stroke-width="3" stroke-linecap="round" />
+	<path d="M238 876L362 876L360 912L300 928L240 912Z" fill="#a3353d" />
+	<rect x="291" y="916" width="18" height="14" rx="3" fill="#d4a94a" />
+
+	<!-- a slipper, in front of the bed -->
+	<ellipse cx="664" cy="992" rx="72" ry="6" fill="#bb9e78" />
+	<rect x="598" y="970" width="72" height="12" rx="6" fill="#ece4d6" />
+	<path d="M640 980L640.7 972.9L641.8 966.5L643.4 960.8L645.3 955.8L647.7 951.4L650.5 947.8L653.7 944.7L657.3 942.2L661.4 940.3L665.8 939L670.7 938.3L676 938L676 938L683.4 938.3L690.7 939.3L697.7 940.9L704.3 943.1L710.4 945.9L716 949.2L720.9 953.1L725 957.6L728.3 962.5L730.6 967.9L731.9 973.7L732 980Z" fill="#8f8579" />
+	<path d="M643 978C645 952 656 940 676 939" fill="none" stroke="#ece4d6" stroke-width="7" stroke-linecap="round" />
+	<path d="M686 942Q712 948 720 972" fill="none" stroke="#6f665b" stroke-width="2.5" stroke-linecap="round" />
+	<rect x="594" y="978" width="140" height="14" rx="7" fill="#6f665b" />
+
+	<!-- a slipper, the other -->
+	<ellipse cx="814" cy="1004" rx="72" ry="6" fill="#bb9e78" />
+	<rect x="748" y="982" width="72" height="12" rx="6" fill="#ece4d6" />
+	<path d="M790 992L790.7 984.9L791.8 978.5L793.4 972.8L795.3 967.8L797.7 963.4L800.5 959.8L803.7 956.7L807.3 954.2L811.4 952.3L815.8 951L820.7 950.3L826 950L826 950L833.4 950.3L840.7 951.3L847.7 952.9L854.3 955.1L860.4 957.9L866 961.2L870.9 965.1L875 969.6L878.3 974.5L880.6 979.9L881.9 985.7L882 992Z" fill="#8f8579" />
+	<path d="M793 990C795 964 806 952 826 951" fill="none" stroke="#ece4d6" stroke-width="7" stroke-linecap="round" />
+	<path d="M836 954Q862 960 870 984" fill="none" stroke="#6f665b" stroke-width="2.5" stroke-linecap="round" />
+	<rect x="744" y="990" width="140" height="14" rx="7" fill="#6f665b" />
+</svg>

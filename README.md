@@ -378,11 +378,11 @@ logged as saying the name as it now is, and none left over.
   a sixteenth to a thirtieth of the bytes, and the same picture to the eye.
 - **Basic** pictures are SVG, drawn by hand in a 1536 × 1024 `viewBox`:
   flat shapes, no text. The fruit and the vegetable stand's, too many heaps
-  to place by hand, the farmyard's and the pasture's, and the bathroom's
-  are drawn by scripts, `python3 art/<scene>/basic.py`, which write the
-  SVG and the regions in the scene file: a stand's says what is in its
-  crates and how to draw it, the stand around them being
-  `tools/stand.py`'s, and the farm's two and the bathroom draw each thing
+  to place by hand, the farmyard's and the pasture's, and the bedroom's
+  and the bathroom's are drawn by scripts, `python3 art/<scene>/basic.py`,
+  which write the SVG and the regions in the scene file: a stand's says
+  what is in its crates and how to draw it, the stand around them being
+  `tools/stand.py`'s, and the farm's two and the two rooms draw each thing
   with the stand's shapes. Change the script and run it again, rather than
   the SVG.
 - **Thumbnails** are made from the picture with
@@ -429,6 +429,9 @@ kept beside it in `art/<scene>/`.
 | pasture | realistic | `art/pasture/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-14 | `art/pasture/realistic.prompt.md` |
 | pasture | basic | `public/scenes/pasture/basic.svg` | drawn by `art/pasture/basic.py`, 2026-11-14 | — |
 | pasture | ghibli | `art/pasture/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-15 | not recorded |
+| bedroom | realistic | `art/bedroom/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | `art/bedroom/realistic.prompt.md` |
+| bedroom | basic | `public/scenes/bedroom/basic.svg` | drawn by `art/bedroom/basic.py`, 2026-11-15; four things added 2026-11-16 | — |
+| bedroom | ghibli | `art/bedroom/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | not recorded |
 | bathroom | realistic | `art/bathroom/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | `art/bathroom/realistic.prompt.md` |
 | bathroom | basic | `public/scenes/bathroom/basic.svg` | drawn by `art/bathroom/basic.py`, 2026-11-15 | — |
 | bathroom | ghibli | `art/bathroom/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | not recorded |
@@ -639,6 +642,43 @@ units. The Ghibli bathroom kept every thing where it was; its regions are
 the realistic ones but four drawn again: the curtain, which flares wider
 at its foot, the bathtub, the bath mat and the scale. As WebP they are
 93 KB and 173 KB, the painting being smoother than the farm's.
+
+The bedroom was drawn with the bathroom, to be painted later, its prompt
+written as the bathroom's was. It is a grown-ups', its walls striped:
+the bed, which faces us, its tall headboard, two pillows and the
+comforter, the belt and the tie dropped on it; a nightstand either side,
+a lamp on each, the wallet and the phone on one, the flip alarm clock
+and the glasses on the other; on the left the dressing table, the
+perfume, the jewelry box and the watch on it, the mirror above it with
+the necklace hung from its corner, its stool pulled up to it, and the
+purse on the floor; on the right the walk-in closet, its door open flat
+against the wall, the bathrobe on a hook on the door and the suitcase
+below it; and the slippers in front of the bed. It was drawn first with
+the bathrobe, the tie and the belt on a rail of hooks where the closet
+is; the closet, the stool, the alarm clock and the slippers were drawn
+in after the painted pictures brought them, and the belt and the tie
+went to the comforter, where the pictures have them. The closet's shelf
+of folded clothes, the clothes on its rail and its shoes are drawn but
+have no region. An open laptop lay on the comforter at first and a
+ceiling fan hung over the bed; both were taken out, at Amer's word, the
+laptop to wait for an office or a study. It has 24 things; its SVG is 30
+KB.
+
+The bedroom was painted next, supplied 2026-11-16: the realistic picture
+from its prompt and the Ghibli one, the realistic painted again loosely,
+every thing a little moved and the bed larger, so each of its regions
+was drawn anew. It took its own angle, the bed seen from its foot, the
+belt and the tie lying on the comforter; a nightstand each side, a lamp
+on each, the phone, the glasses, the wallet and the watch on the left
+one, the necklace on the right one and the purse hung from its corner;
+the bathrobe on a hook at the left, the suitcase by the far wall, and
+the dressing table on the right, its mirror over it. It added four
+things not asked for, and Amer made each a thing of the scene: a walk-in
+closet, its door open, the clothes and the shoes in it left unnamed for
+a scene of their own; the dressing table's stool; an alarm clock, a flip
+clock, by the right lamp; and a pair of slippers on the rug, each its
+own region. The rug is not named. The four were drawn into the basic
+style too. As WebP the two are 140 KB and 221 KB.
 
 For later scenes, the plan is to paint a flat colour per thing on a mask
 layer, as a PNG — never a lossy format, which smears the colours — and
