@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024">
+	<!-- Ruya's classroom, drawn by art/classroom/basic.py: change the
+	     script and run it again, rather than this file. -->
+
+	<!-- the wall, its rail and lower part, the skirting and the floor, its
+	     tiles running away from us -->
+	<rect width="1536" height="1024" fill="#f2ecd9" />
+	<rect y="432" width="1536" height="58" fill="#e6dcc2" />
+	<rect y="426" width="1536" height="8" fill="#d3c4a2" />
+	<rect y="490" width="1536" height="534" fill="#bcc6cc" />
+	<path d="M-582 496L-2477.7 1024M-432 496L-2117.1 1024M-282 496L-1756.5 1024M-132 496L-1395.8 1024M18 496L-1035.2 1024M168 496L-674.6 1024M318 496L-313.9 1024M468 496L46.7 1024M618 496L407.4 1024M768 496L768 1024M918 496L1128.6 1024M1068 496L1489.3 1024M1218 496L1849.9 1024M1368 496L2210.6 1024M1518 496L2571.2 1024M1668 496L2931.8 1024M1818 496L3292.5 1024M1968 496L3653.1 1024M2118 496L4013.7 1024M0 532H1536M0 590H1536M0 672H1536M0 790H1536M0 960H1536" stroke="#aeb9c0" stroke-width="3" />
+	<rect y="484" width="1536" height="12" fill="#d3c4a2" />
+
+	<!-- a map of the world, hung on the wall -->
+	<path d="M92 146L226 108L360 146" fill="none" stroke="#8a6a4a" stroke-width="3" stroke-linecap="round" />
+	<circle cx="226" cy="108" r="5" fill="#6f5238" />
+	<rect x="92" y="148" width="268" height="180" fill="#a9d6ea" />
+	<path d="M137 150V326M182 150V326M226 150V326M271 150V326M316 150V326M94 194H358M94 239H358M94 284H358" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5" />
+	<path d="M112 178L150 166L196 170L206 186L186 204L178 224L162 236L152 250L142 236L128 214L114 196Z" fill="#8cc084" />
+	<path d="M162 256L184 252L200 266L194 290L180 312L170 316L166 292L158 272Z" fill="#8cc084" />
+	<path d="M236 176L256 168L268 178L260 192L242 196L232 186Z" fill="#a7cf7c" />
+	<path d="M234 206L262 200L282 214L288 236L274 262L264 292L252 294L244 266L232 242L226 220Z" fill="#e0c27a" />
+	<path d="M272 174L312 160L346 170L352 192L336 210L322 232L302 236L286 222L274 198Z" fill="#a7cf7c" />
+	<path d="M312 274L334 266L348 278L342 296L320 300L308 290Z" fill="#e0a86c" />
+	<rect x="84" y="142" width="284" height="10" rx="5" fill="#6f5238" />
+	<rect x="84" y="324" width="284" height="10" rx="5" fill="#6f5238" />
+
+	<!-- the clock over the blackboard, at a quarter past ten -->
+	<circle cx="770" cy="66" r="46" fill="#c94f3d" />
+	<circle cx="770" cy="66" r="38" fill="#ffffff" />
+	<path d="M770 38L770 31M785.5 39.2L787.5 35.7M796.8 50.5L800.3 48.5M798 66L805 66M796.8 81.5L800.3 83.5M785.5 92.8L787.5 96.3M770 94L770 101M754.5 92.8L752.5 96.3M743.2 81.5L739.7 83.5M742 66L735 66M743.2 50.5L739.7 48.5M754.5 39.2L752.5 35.7" fill="none" stroke="#2f3a44" stroke-width="3" stroke-linecap="round" />
+	<path d="M770 66L755.6 55.2" fill="none" stroke="#2f3a44" stroke-width="6" stroke-linecap="round" />
+	<path d="M770 66L798 66" fill="none" stroke="#2f3a44" stroke-width="4" stroke-linecap="round" />
+	<path d="M770 74L766 36" fill="none" stroke="#c94f3d" stroke-width="2" stroke-linecap="round" />
+	<circle cx="770" cy="66" r="4" fill="#2f3a44" />
+
+	<!-- the blackboard, shapes drawn on it in chalk, a ledge along its
+	     foot -->
+	<rect x="430" y="124" width="680" height="254" rx="6" fill="#a8743f" />
+	<rect x="446" y="140" width="648" height="222" fill="#2f5d4a" />
+	<ellipse cx="560" cy="190" rx="70" ry="26" fill="#386a55" />
+	<ellipse cx="900" cy="300" rx="90" ry="24" fill="#386a55" />
+	<ellipse cx="1010" cy="190" rx="50" ry="30" fill="#386a55" />
+	<path d="M500 316L566 200L632 316ZM722 258A56 56 0 1 0 834 258A56 56 0 1 0 722 258ZM880 204H984V308H880ZM484 344Q520 330 556 344T628 344T700 344" fill="none" stroke="#eef3ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9" />
+	<path d="M1034 184L1051.6 238.3L1005.5 204.7L1062.5 204.7L1016.4 238.3L1034 184" fill="none" stroke="#eef3ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9" />
+	<path d="M424 368L1116 368L1124 380L416 380Z" fill="#c4904f" />
+	<rect x="416" y="380" width="708" height="12" fill="#8a6a4a" />
+
+	<!-- sticks of chalk on the ledge -->
+	<g transform="translate(494 373) rotate(-5)">
+		<rect x="-18" y="-5" width="36" height="10" rx="4" fill="#ffffff" />
+		<rect x="-16" y="1" width="32" height="4" rx="2" fill="#dcdad2" />
+	</g>
+	<g transform="translate(532 371) rotate(7)">
+		<rect x="-14" y="-5" width="28" height="10" rx="4" fill="#f6e27a" />
+		<rect x="-12" y="1" width="24" height="4" rx="2" fill="#e2cc5e" />
+	</g>
+	<g transform="translate(568 374) rotate(-3)">
+		<rect x="-17" y="-5" width="34" height="10" rx="4" fill="#ffffff" />
+		<rect x="-15" y="1" width="30" height="4" rx="2" fill="#dcdad2" />
+	</g>
+	<g transform="translate(601 372) rotate(10)">
+		<rect x="-11" y="-5" width="22" height="10" rx="4" fill="#f4b6c2" />
+		<rect x="-9" y="1" width="18" height="4" rx="2" fill="#e09eac" />
+	</g>
+
+	<!-- the teacher's desk, its drawers on the right -->
+	<ellipse cx="1315" cy="558" rx="176" ry="9" fill="#a3aeb6" />
+	<rect x="1158" y="530" width="18" height="26" fill="#6f4529" />
+	<rect x="1454" y="530" width="18" height="26" fill="#6f4529" />
+	<rect x="1156" y="430" width="318" height="104" fill="#8a5a3b" />
+	<rect x="1172" y="446" width="160" height="74" rx="3" fill="#7f5235" />
+	<rect x="1346" y="442" width="116" height="40" rx="3" fill="#9c6a48" />
+	<rect x="1388" y="459" width="32" height="6" rx="3" fill="#e0b050" />
+	<rect x="1346" y="490" width="116" height="40" rx="3" fill="#9c6a48" />
+	<rect x="1388" y="507" width="32" height="6" rx="3" fill="#e0b050" />
+	<path d="M1160 404L1470 404L1486 420L1144 420Z" fill="#b07a4a" />
+	<rect x="1144" y="418" width="342" height="14" rx="2" fill="#7a4e30" />
+
+	<!-- a globe on the teacher's desk -->
+	<rect x="1231" y="384" width="10" height="22" fill="#6f5238" />
+	<ellipse cx="1236" cy="406" rx="34" ry="8" fill="#6f5238" />
+	<ellipse cx="1236" cy="404" rx="26" ry="4" fill="#8a6a4a" />
+	<circle cx="1236" cy="336" r="44" fill="#7fc0e0" />
+	<path d="M1210 310L1228 300L1244 308L1240 324L1226 336L1214 330Z" fill="#7fb46a" />
+	<path d="M1226 344L1240 342L1246 360L1236 374L1228 362Z" fill="#7fb46a" />
+	<path d="M1252 316L1268 322L1272 342L1260 352L1252 336Z" fill="#7fb46a" />
+	<ellipse cx="1214" cy="312" rx="9" ry="5" fill="#d6eef8" transform="rotate(-40 1214 312)" />
+	<circle cx="1236" cy="336" r="44" fill="none" stroke="#5aa5c8" stroke-width="3" />
+	<path d="M1216.5 287.8A52 52 0 0 1 1255.5 384.2" fill="none" stroke="#c9a24a" stroke-width="6" stroke-linecap="round" />
+	<circle cx="1216.5" cy="287.8" r="5" fill="#a8843a" />
+	<circle cx="1255.5" cy="384.2" r="5" fill="#a8843a" />
+	<path d="M1255.5 384.2L1236 386" fill="none" stroke="#6f5238" stroke-width="6" stroke-linecap="round" />
+
+	<!-- a pupil's desk, in the row ahead -->
+	<ellipse cx="230" cy="688" rx="152" ry="8" fill="#a3aeb6" />
+	<rect x="86" y="572" width="10" height="116" fill="#8d979e" />
+	<rect x="364" y="572" width="10" height="116" fill="#8d979e" />
+	<rect x="94" y="572" width="272" height="30" fill="#76818a" />
+	<path d="M84 548L376 548L384 564L76 564Z" fill="#e8c48f" />
+	<rect x="76" y="564" width="308" height="10" fill="#c99c6e" />
+
+	<!-- its chair, its back to us -->
+	<ellipse cx="230" cy="726" rx="82" ry="6" fill="#a3aeb6" />
+	<rect x="178" y="660" width="7" height="50" fill="#76818a" />
+	<rect x="275" y="660" width="7" height="50" fill="#76818a" />
+	<path d="M160 646L300 646L306 662L154 662Z" fill="#6aa6bd" />
+	<rect x="154" y="662" width="152" height="8" fill="#3f7a91" />
+	<rect x="164" y="600" width="9" height="126" fill="#8d979e" />
+	<rect x="287" y="600" width="9" height="126" fill="#8d979e" />
+	<rect x="156" y="598" width="148" height="44" rx="10" fill="#4f8fa8" />
+	<rect x="166" y="628" width="128" height="6" rx="3" fill="#3f7a91" />
+
+	<!-- a pupil's desk, in the row ahead -->
+	<ellipse cx="620" cy="688" rx="152" ry="8" fill="#a3aeb6" />
+	<rect x="476" y="572" width="10" height="116" fill="#8d979e" />
+	<rect x="754" y="572" width="10" height="116" fill="#8d979e" />
+	<rect x="484" y="572" width="272" height="30" fill="#76818a" />
+	<path d="M474 548L766 548L774 564L466 564Z" fill="#e8c48f" />
+	<rect x="466" y="564" width="308" height="10" fill="#c99c6e" />
+
+	<!-- its chair, its back to us -->
+	<ellipse cx="620" cy="726" rx="82" ry="6" fill="#a3aeb6" />
+	<rect x="568" y="660" width="7" height="50" fill="#76818a" />
+	<rect x="665" y="660" width="7" height="50" fill="#76818a" />
+	<path d="M550 646L690 646L696 662L544 662Z" fill="#6aa6bd" />
+	<rect x="544" y="662" width="152" height="8" fill="#3f7a91" />
+	<rect x="554" y="600" width="9" height="126" fill="#8d979e" />
+	<rect x="677" y="600" width="9" height="126" fill="#8d979e" />
+	<rect x="546" y="598" width="148" height="44" rx="10" fill="#4f8fa8" />
+	<rect x="556" y="628" width="128" height="6" rx="3" fill="#3f7a91" />
+
+	<!-- a pupil's desk, in the row ahead -->
+	<ellipse cx="1010" cy="688" rx="152" ry="8" fill="#a3aeb6" />
+	<rect x="866" y="572" width="10" height="116" fill="#8d979e" />
+	<rect x="1144" y="572" width="10" height="116" fill="#8d979e" />
+	<rect x="874" y="572" width="272" height="30" fill="#76818a" />
+	<path d="M864 548L1156 548L1164 564L856 564Z" fill="#e8c48f" />
+	<rect x="856" y="564" width="308" height="10" fill="#c99c6e" />
+
+	<!-- its chair, its back to us -->
+	<ellipse cx="1010" cy="726" rx="82" ry="6" fill="#a3aeb6" />
+	<rect x="958" y="660" width="7" height="50" fill="#76818a" />
+	<rect x="1055" y="660" width="7" height="50" fill="#76818a" />
+	<path d="M940 646L1080 646L1086 662L934 662Z" fill="#6aa6bd" />
+	<rect x="934" y="662" width="152" height="8" fill="#3f7a91" />
+	<rect x="944" y="600" width="9" height="126" fill="#8d979e" />
+	<rect x="1067" y="600" width="9" height="126" fill="#8d979e" />
+	<rect x="936" y="598" width="148" height="44" rx="10" fill="#4f8fa8" />
+	<rect x="946" y="628" width="128" height="6" rx="3" fill="#3f7a91" />
+
+	<!-- the pupil's own desk, in front, seen from above -->
+	<path d="M140 730L1250 730L1320 1008L60 1008Z" fill="#e8c48f" />
+	<path d="M60 1008L1320 1008L1320 1024L60 1024Z" fill="#c99c6e" />
+	<path d="M150 742H1240" fill="none" stroke="#f1d3a6" stroke-width="4" stroke-linecap="round" />
+	<path d="M160 870Q520 858 860 872T1290 866M110 958Q460 944 820 958T1310 952" fill="none" stroke="#dcb57c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" />
+
+	<!-- a pencil case, zipped shut -->
+	<g transform="translate(268 786) rotate(-5)">
+		<rect x="-96" y="-26" width="200" height="60" rx="26" fill="#d6ad74" />
+		<rect x="-100" y="-30" width="200" height="60" rx="26" fill="#7d5ba6" />
+		<rect x="-96" y="4" width="192" height="22" rx="12" fill="#6d4f94" />
+		<path d="M-84 -14H84" fill="none" stroke="#5e4485" stroke-width="4" stroke-linecap="round" />
+		<path d="M-84 -14H84" fill="none" stroke="#c9b8de" stroke-width="1.5" stroke-linecap="round" />
+		<rect x="58" y="-20" width="22" height="9" rx="3" fill="#d9d6cc" />
+		<circle cx="80" cy="-15" r="4" fill="#d9d6cc" />
+	</g>
+
+	<!-- a book, shut -->
+	<g transform="translate(258 916) rotate(4)">
+		<rect x="-94" y="-58" width="196" height="126" rx="4" fill="#d6ad74" />
+		<rect x="-94" y="-60" width="192" height="124" rx="3" fill="#f4efe4" />
+		<path d="M-90 58H94M-90 52H94" fill="none" stroke="#ddd5c4" stroke-width="2" stroke-linecap="round" />
+		<rect x="-98" y="-64" width="190" height="120" rx="4" fill="#c94f3d" />
+		<rect x="-98" y="-64" width="22" height="120" rx="4" fill="#a63e30" />
+		<rect x="-36" y="-36" width="96" height="46" rx="5" fill="#f3e3c3" />
+		<circle cx="12" cy="-13" r="12" fill="#e0a84a" />
+	</g>
+
+	<!-- a ruler, at a slant -->
+	<g transform="translate(560 770) rotate(4)">
+		<rect x="-140" y="-17" width="280" height="34" rx="3" fill="#f0d277" />
+		<rect x="-140" y="11" width="280" height="6" rx="2" fill="#d4ab45" />
+		<path d="M-130 -17V-1M-120 -17V-9M-110 -17V-9M-100 -17V-9M-90 -17V-9M-80 -17V-1M-70 -17V-9M-60 -17V-9M-50 -17V-9M-40 -17V-9M-30 -17V-1M-20 -17V-9M-10 -17V-9M0 -17V-9M10 -17V-9M20 -17V-1M30 -17V-9M40 -17V-9M50 -17V-9M60 -17V-9M70 -17V-1M80 -17V-9M90 -17V-9M100 -17V-9M110 -17V-9M120 -17V-1M130 -17V-9" fill="none" stroke="#6b5030" stroke-width="2" stroke-linecap="round" />
+		<circle cx="-128" cy="2" r="4" fill="#d4ab45" />
+	</g>
+
+	<!-- a notebook, open, some writing in it -->
+	<g transform="translate(548 906) rotate(-2)">
+		<rect x="-146" y="-82" width="300" height="172" rx="6" fill="#d6ad74" />
+		<rect x="-150" y="-86" width="300" height="172" rx="6" fill="#5b8db8" />
+		<rect x="-144" y="-80" width="141" height="160" rx="2" fill="#fbfaf5" />
+		<rect x="3" y="-80" width="141" height="160" rx="2" fill="#fbfaf5" />
+		<rect x="-10" y="-80" width="20" height="160" fill="#ebe8df" />
+		<path d="M-136 -52H-14M14 -52H136M-136 -38H-14M14 -38H136M-136 -24H-14M14 -24H136M-136 -10H-14M14 -10H136M-136 4H-14M14 4H136M-136 18H-14M14 18H136M-136 32H-14M14 32H136M-136 46H-14M14 46H136M-136 60H-14M14 60H136M-136 74H-14M14 74H136" fill="none" stroke="#b9d3ea" stroke-width="2" stroke-linecap="round" />
+		<path d="M-122 -80V80M28 -80V80" fill="none" stroke="#efb1b1" stroke-width="2" stroke-linecap="round" />
+		<path d="M-112 -46Q-104 -54 -96 -46T-80 -46T-64 -46T-48 -46T-32 -46M-112 -18Q-104 -26 -96 -18T-80 -18T-64 -18T-48 -18M-112 10Q-104 2 -96 10T-80 10T-64 10T-48 10T-32 10T-16 10" fill="none" stroke="#5f6b73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8" />
+		<ellipse cx="0" cy="-74" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="-61" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="-48" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="-35" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="-22" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="-9" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="4" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="17" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="30" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="43" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="56" rx="7" ry="3.5" fill="#6d7880" />
+		<ellipse cx="0" cy="69" rx="7" ry="3.5" fill="#6d7880" />
+	</g>
+
+	<!-- three crayons, red, blue and green -->
+	<g transform="translate(778 777) rotate(-10)">
+		<rect x="-56" y="-24" width="84" height="14" rx="2" fill="#d8323a" />
+		<rect x="-36" y="-24" width="44" height="14" fill="#a8232a" />
+		<path d="M-32 -24V-10M4 -24V-10" fill="none" stroke="#d8323a" stroke-width="2" stroke-linecap="round" />
+		<path d="M28 -23L41 -19L44 -17L41 -15L28 -11Z" fill="#d8323a" />
+		<rect x="-44" y="-7" width="84" height="14" rx="2" fill="#3a78c2" />
+		<rect x="-24" y="-7" width="44" height="14" fill="#2a5a96" />
+		<path d="M-20 -7V7M16 -7V7" fill="none" stroke="#3a78c2" stroke-width="2" stroke-linecap="round" />
+		<path d="M40 -6L53 -2L56 0L53 2L40 6Z" fill="#3a78c2" />
+		<rect x="-52" y="10" width="84" height="14" rx="2" fill="#4f9a4a" />
+		<rect x="-32" y="10" width="44" height="14" fill="#3a7a36" />
+		<path d="M-28 10V24M8 10V24" fill="none" stroke="#4f9a4a" stroke-width="2" stroke-linecap="round" />
+		<path d="M32 11L45 15L48 17L45 19L32 23Z" fill="#4f9a4a" />
+	</g>
+
+	<!-- a calculator -->
+	<g transform="translate(770 908) rotate(6)">
+		<rect x="-48" y="-66" width="104" height="140" rx="10" fill="#d6ad74" />
+		<rect x="-52" y="-70" width="104" height="140" rx="10" fill="#4a5560" />
+		<rect x="-40" y="-58" width="80" height="30" rx="4" fill="#cfe0c8" />
+		<rect x="-40" y="-58" width="80" height="6" rx="3" fill="#bcd0b4" />
+		<rect x="-40" y="-16" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="-19" y="-16" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="2" y="-16" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="23" y="-16" width="17" height="14" rx="3" fill="#e9a23b" />
+		<rect x="-40" y="5" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="-19" y="5" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="2" y="5" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="23" y="5" width="17" height="14" rx="3" fill="#e9a23b" />
+		<rect x="-40" y="26" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="-19" y="26" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="2" y="26" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="23" y="26" width="17" height="14" rx="3" fill="#e9a23b" />
+		<rect x="-40" y="47" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="-19" y="47" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="2" y="47" width="17" height="14" rx="3" fill="#d9dee2" />
+		<rect x="23" y="47" width="17" height="14" rx="3" fill="#e9a23b" />
+	</g>
+
+	<!-- a pencil, sharpened -->
+	<g transform="translate(944 778) rotate(-12)">
+		<rect x="-84" y="-7" width="154" height="14" fill="#f2c230" />
+		<rect x="-84" y="-7" width="154" height="4" fill="#f7d96a" />
+		<rect x="-84" y="3" width="154" height="4" fill="#d9a520" />
+		<rect x="-94" y="-7" width="11" height="14" fill="#b8b0a2" />
+		<path d="M-90 -7V7M-87 -7V7" fill="none" stroke="#9a9286" stroke-width="1.5" stroke-linecap="round" />
+		<rect x="-102" y="-7" width="10" height="14" rx="3" fill="#f2a7b0" />
+		<path d="M70 -7L88 -2L88 2L70 7Z" fill="#cf9a5e" />
+		<path d="M84 -3L96 0L84 3Z" fill="#3a3a3a" />
+	</g>
+
+	<!-- a pen, its cap on its end -->
+	<g transform="translate(938 846) rotate(12)">
+		<rect x="-86" y="-7" width="14" height="14" rx="4" fill="#2b3f52" />
+		<rect x="-78" y="-8" width="116" height="16" rx="6" fill="#3d5a73" />
+		<rect x="30" y="-7" width="30" height="14" fill="#2b3f52" />
+		<path d="M58 -7L78 -2L78 2L58 7Z" fill="#2b3f52" />
+		<path d="M77 -2L88 0L77 2Z" fill="#b8b0a2" />
+		<rect x="-78" y="-12" width="58" height="5" rx="2" fill="#b8b0a2" />
+		<rect x="-70" y="-4" width="70" height="3" rx="1.5" fill="#5b7a94" />
+	</g>
+
+	<!-- an eraser in its sleeve -->
+	<g transform="translate(892 936) rotate(-8)">
+		<rect x="-36" y="-21" width="72" height="42" rx="8" fill="#d6ad74" />
+		<rect x="-38" y="-22" width="72" height="42" rx="8" fill="#f2a7b0" />
+		<rect x="-2" y="-23" width="30" height="44" fill="#5b8db8" />
+		<rect x="8" y="-23" width="6" height="44" fill="#ffffff" />
+	</g>
+
+	<!-- a pencil sharpener -->
+	<g transform="translate(985 936) rotate(4)">
+		<rect x="-24" y="-27" width="54" height="60" rx="7" fill="#d6ad74" />
+		<rect x="-28" y="-30" width="56" height="60" rx="7" fill="#6fb07f" />
+		<rect x="-28" y="-30" width="56" height="11" rx="6" fill="#86c294" />
+		<circle cx="0" cy="-2" r="14" fill="#3f6f4a" />
+		<circle cx="0" cy="-2" r="8" fill="#2f3a44" />
+		<rect x="-19" y="15" width="38" height="8" rx="2" fill="#b8c2c8" />
+		<circle cx="-12" cy="19" r="2" fill="#76818a" />
+	</g>
+
+	<!-- a pair of scissors, open -->
+	<g transform="translate(1114 792) rotate(-12)">
+		<ellipse cx="-50" cy="-15" rx="18" ry="11" fill="none" stroke="#e9a23b" stroke-width="8" />
+		<ellipse cx="-50" cy="17" rx="18" ry="11" fill="none" stroke="#e9a23b" stroke-width="8" />
+		<path d="M-34 -10L-6 -4L0 3L-30 -1Z" fill="#e9a23b" />
+		<path d="M-34 13L-6 5L0 -2L-30 5Z" fill="#e9a23b" />
+		<path d="M-8 -3L86 12L92 17L86 21L-4 10Z" fill="#8d969c" />
+		<path d="M-8 7L82 -26L92 -25L88 -19L4 9Z" fill="#b8c2c8" />
+		<path d="M4 2L80 -23" fill="none" stroke="#d6dde1" stroke-width="2" stroke-linecap="round" />
+		<circle cx="0" cy="2" r="4" fill="#5f6b73" />
+	</g>
+
+	<!-- a stapler -->
+	<g transform="translate(1116 904) rotate(4)">
+		<rect x="-71" y="13" width="148" height="14" rx="6" fill="#d6ad74" />
+		<rect x="-75" y="10" width="150" height="14" rx="6" fill="#2f3a44" />
+		<rect x="-58" y="2" width="118" height="9" rx="2" fill="#b8c2c8" />
+		<path d="M-74 6Q-74 -22 -44 -22H62Q76 -22 76 -8V2Q76 8 68 8H-66Q-74 8 -74 6Z" fill="#3f8f86" />
+		<path d="M-62 -12Q-60 -16 -44 -16H60" fill="none" stroke="#62b0a6" stroke-width="3" stroke-linecap="round" />
+		<circle cx="-62" cy="10" r="7" fill="#5f6b73" />
+		<rect x="52" y="22" width="20" height="4" fill="#b8c2c8" />
+	</g>
+
+	<!-- a paintbrush, along the desk's right side -->
+	<g transform="translate(1222 880) rotate(-82)">
+		<path d="M-104 -4L30 -7L30 7L-104 4Z" fill="#b5653a" />
+		<circle cx="-104" cy="0" r="4" fill="#b5653a" />
+		<rect x="28" y="-8" width="30" height="16" rx="2" fill="#b8c2c8" />
+		<path d="M36 -8V8M44 -8V8" fill="none" stroke="#8d969c" stroke-width="2" stroke-linecap="round" />
+		<path d="M58 -8Q86 -11 106 0Q86 11 58 8Z" fill="#6b4430" />
+		<path d="M88 -6Q100 -4 106 0Q100 4 88 6Q84 0 88 -6Z" fill="#3a78c2" />
+	</g>
+
+	<!-- the pupil's backpack, on the floor beside the desk -->
+	<ellipse cx="1428" cy="1010" rx="96" ry="12" fill="#a3aeb6" />
+	<path d="M1402 792L1406.8 783L1411.6 776L1416.4 771L1421.2 768L1426 767L1430.8 768L1435.6 771L1440.4 776L1445.2 783L1450 792" fill="none" stroke="#7a3f22" stroke-width="9" stroke-linecap="round" />
+	<path d="M1352 1006V836Q1352 780 1426 780Q1500 780 1500 836V1006Z" fill="#e9894a" />
+	<path d="M1478 846Q1490 848 1490 870V996H1500V836Q1500 806 1478 846Z" fill="#d6743a" />
+	<path d="M1352 866Q1426 846 1500 866V836Q1500 780 1426 780Q1352 780 1352 836Z" fill="#d6743a" />
+	<path d="M1366 828Q1426 800 1486 828" fill="none" stroke="#b85d2c" stroke-width="4" stroke-linecap="round" />
+	<rect x="1376" y="892" width="100" height="94" rx="16" fill="#f2a65e" />
+	<path d="M1388 912H1464" fill="none" stroke="#c0662f" stroke-width="4" stroke-linecap="round" />
+	<rect x="1450" y="906" width="8" height="18" rx="2" fill="#7a3f22" />
+	<rect x="1394" y="852" width="12" height="52" rx="3" fill="#7a3f22" />
+	<rect x="1391" y="884" width="18" height="12" rx="3" fill="#e0b050" />
+	<rect x="1446" y="852" width="12" height="52" rx="3" fill="#7a3f22" />
+	<rect x="1443" y="884" width="18" height="12" rx="3" fill="#e0b050" />
+	<rect x="1352" y="990" width="148" height="18" rx="6" fill="#c0662f" />
+</svg>

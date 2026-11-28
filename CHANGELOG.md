@@ -28,6 +28,16 @@
   style, by a script, `art/bedroom/basic.py`, which writes its regions
   too, and painted, realistic and Ghibli. Named in all eight languages,
   the Arabic with its harakat; not said yet.
+- **The kids' room and the classroom** — two new scenes, the kids' room
+  after the bedroom in the list and the classroom after the bathroom. The
+  kids' room is a child's (22 things): the bed, the wardrobe and the
+  dresser, the clothes hung and laid about, the toys on the floor. The
+  classroom (22) is seen from a pupil's desk, the school things spread on
+  it, the blackboard, the map and the clock on the wall behind. Each is
+  drawn in SVG, the basic style, by a script, `art/<scene>/basic.py`,
+  which writes its regions too; their paintings are to come, from the
+  prompts in `art/<scene>/realistic.prompt.md`. Named in all eight
+  languages, the Arabic with its harakat; not said yet.
 - **A scene before its recordings** — `"voiced": false` in a scene's
   file: a thing tapped in it says nothing, `tools/voice.py` passes it by
   unless it is named, and `cargo test` keeps it free of recordings till

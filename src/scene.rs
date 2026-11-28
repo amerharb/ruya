@@ -375,7 +375,9 @@ pub const SOURCES: &[(&str, &str)] = &[
     ("kitchen", include_str!("../scenes/kitchen.json")),
     ("living-room", include_str!("../scenes/living-room.json")),
     ("bedroom", include_str!("../scenes/bedroom.json")),
+    ("kids-room", include_str!("../scenes/kids-room.json")),
     ("bathroom", include_str!("../scenes/bathroom.json")),
+    ("classroom", include_str!("../scenes/classroom.json")),
     ("street", include_str!("../scenes/street.json")),
     ("fruit-stand", include_str!("../scenes/fruit-stand.json")),
     (

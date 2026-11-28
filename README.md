@@ -378,13 +378,13 @@ logged as saying the name as it now is, and none left over.
   a sixteenth to a thirtieth of the bytes, and the same picture to the eye.
 - **Basic** pictures are SVG, drawn by hand in a 1536 × 1024 `viewBox`:
   flat shapes, no text. The fruit and the vegetable stand's, too many heaps
-  to place by hand, the farmyard's and the pasture's, and the bedroom's
-  and the bathroom's are drawn by scripts, `python3 art/<scene>/basic.py`,
-  which write the SVG and the regions in the scene file: a stand's says
-  what is in its crates and how to draw it, the stand around them being
-  `tools/stand.py`'s, and the farm's two and the two rooms draw each thing
-  with the stand's shapes. Change the script and run it again, rather than
-  the SVG.
+  to place by hand, the farmyard's and the pasture's, and the bedroom's,
+  the kids' room's, the bathroom's and the classroom's are drawn by
+  scripts, `python3 art/<scene>/basic.py`, which write the SVG and the
+  regions in the scene file: a stand's says what is in its crates and how
+  to draw it, the stand around them being `tools/stand.py`'s, and the
+  farm's two and the four rooms draw each thing with the stand's shapes.
+  Change the script and run it again, rather than the SVG.
 - **Thumbnails** are made from the picture with
   `cwebp -q 75 -m 6 -resize 96 64 <picture>.png -o public/scenes/<scene>/<style>.thumb.webp`;
   an SVG is first made a PNG, with
@@ -432,9 +432,11 @@ kept beside it in `art/<scene>/`.
 | bedroom | realistic | `art/bedroom/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | `art/bedroom/realistic.prompt.md` |
 | bedroom | basic | `public/scenes/bedroom/basic.svg` | drawn by `art/bedroom/basic.py`, 2026-11-15; four things added 2026-11-16 | — |
 | bedroom | ghibli | `art/bedroom/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | not recorded |
+| kids' room | basic | `public/scenes/kids-room/basic.svg` | drawn by `art/kids-room/basic.py`, 2026-11-15 | — |
 | bathroom | realistic | `art/bathroom/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | `art/bathroom/realistic.prompt.md` |
 | bathroom | basic | `public/scenes/bathroom/basic.svg` | drawn by `art/bathroom/basic.py`, 2026-11-15 | — |
 | bathroom | ghibli | `art/bathroom/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | not recorded |
+| classroom | basic | `public/scenes/classroom/basic.svg` | drawn by `art/classroom/basic.py`, 2026-11-15 | — |
 
 ChatGPT gave the realistic kitchen's things as boxes too, kept in
 `art/kitchen/realistic.boxes.json`. They were approximate — the fork and
@@ -679,6 +681,25 @@ a scene of their own; the dressing table's stool; an alarm clock, a flip
 clock, by the right lamp; and a pair of slippers on the rug, each its
 own region. The rug is not named. The four were drawn into the basic
 style too. As WebP the two are 140 KB and 221 KB.
+
+The kids' room and the classroom were drawn with them, to be painted
+later, their prompts written as the bathroom's was; the classroom's
+first draft had placed the desk's things row by row. The kids' room was
+drawn first as the bedroom, and became the kids' room when the
+grown-ups' one came, at Amer's word. It is a child's: the wardrobe open
+on the left, a dress and a shirt hung in it and an empty hanger beside
+them; the jacket, the hat and the scarf on pegs on the wall; the bed
+side on, its pillow and blanket, a teddy bear sitting on it and the
+pajamas folded at its foot, the nightstand by its head with the alarm
+clock on it; the dresser on the right, the doll sitting on its edge; and
+on the floor the shoes, the socks, the slippers, a ball, a toy car and
+three building blocks, each of a pair or a stack its own region. Its
+alarm clock and slippers have the bedroom's names. The drawn classroom
+is seen from a pupil's desk: the map, the blackboard with chalk on its
+ledge and the clock on the back wall, the teacher's desk with the globe
+on it, a row of desks and chairs, and in front the pupil's own desk, the
+thirteen school things laid apart on it, the backpack beside it. The two
+have 22 things each; their SVGs are 27 KB and 22 KB.
 
 For later scenes, the plan is to paint a flat colour per thing on a mask
 layer, as a PNG — never a lossy format, which smears the colours — and
