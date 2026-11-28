@@ -16,6 +16,10 @@ the plural follows its singular closely, and ffmpeg writes
 `public/scenes/<scene>/voice/<lang>/<thing>.<number>.mp3`, mono, 24 kHz,
 48 kbps. A word said the same in two scenes is recorded once and copied.
 
+A scene added before its recordings says `"voiced": false` in its file,
+and is skipped unless named. Name it in every language with a voice, then
+drop the flag: `cargo test` fails while a scene has both.
+
 What each recording says is logged in `art/<scene>/voice.<lang>.json`, by
 the name it was made for, so `cargo test` catches a name changed since its
 recording; running this again redoes just that one. A new voice redoes
@@ -149,6 +153,11 @@ def main():
     for path in paths:
         scene = json.loads(path.read_text())
         sid = scene["id"]
+        if not scene.get("voiced", True) and not args.scenes:
+            # a scene added before its recordings: recorded only when named,
+            # so a run for another scene's sake does not half record it
+            print(f"  {sid}: \"voiced\": false, skipped; name it to record it")
+            continue
         out = ROOT / "public" / "scenes" / sid / "voice" / lang
         log_path = ROOT / "art" / sid / f"voice.{lang}.json"
         log = json.loads(log_path.read_text()) if log_path.exists() else {"voice": voice, "said": {}}

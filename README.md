@@ -1,10 +1,10 @@
 # Ruya
 
 Ruya — رؤية, "sight" — is a picture dictionary. A big picture of a place, a
-kitchen, a living room, a street, a fruit stand, a vegetable stand, a
-farmyard or a pasture, fills the screen; point at a thing in it and its
-name appears, in the language you picked. Change the language and every
-name changes with it.
+kitchen, a living room, a bedroom, a bathroom, a street, a fruit stand, a
+vegetable stand, a farmyard or a pasture, fills the screen; point at a
+thing in it and its name appears, in the language you picked. Change the
+language and every name changes with it.
 
 It is written in Rust with [Leptos](https://leptos.dev), compiled to
 WebAssembly and built with [Trunk](https://trunk-rs.github.io/trunk). Nothing
@@ -48,11 +48,15 @@ start WebAssembly.
   big label and the tags both show the forms chosen. A dual chosen in
   Arabic waits through a language that has none and shows again on coming
   back. Japanese has no plural, so it shows no dot buttons at all.
-- **Furigana:** in Japanese, the button showing 字 with じ over it puts each
-  kanji's reading over it in small hiragana — ねこ over 猫 — in the label
-  and the tags, so a name can be read aloud by someone who does not know
-  its kanji. Katakana words already spell their sound and get none. The
-  button is there only in Japanese.
+- **Furigana and harakat:** in Japanese, the button showing 字 with じ over
+  it puts each kanji's reading over it in small hiragana — ねこ over 猫 — in
+  the label and the tags, so a name can be read aloud by someone who does
+  not know its kanji. Katakana words already spell their sound and get
+  none. In Arabic the button shows a damma over a kasra, and writes every
+  name with its harakat, in each form shown — نَافِذَة, نَافِذَتَان, نَوَافِذ
+  for نافذة — so it can be sounded out by someone still learning to read.
+  The button is there only in these two, and stays pressed from one to the
+  other.
 - **Voice:** the speaker button, left of the language list, has the names
   said aloud. Pressed, a thing tapped or clicked says its name in each
   form shown, singular then plural; with the keyboard, Enter or the space
@@ -97,6 +101,11 @@ browser's languages it has, else English.
   Japanese have the bare noun.
 - **Lowercase**, except German nouns.
 - **Arabic** is Modern Standard Arabic as printed, without vowel marks.
+  Each name is written again with its harakat, every form of it, in the
+  scene file: every letter's vowel, or its sukun, a word inside a phrase
+  with its case ending (طَاوِلَةُ قَهْوَة, بَيْتٌ رِيفِيّ), and the last letter
+  bare, as the name is said alone (ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات), as Hamed
+  says it. The harakat button shows them (see Using it).
 - **Japanese** is written as it usually is: kanji where the word has them
   in everyday use (窓, 冷蔵庫), hiragana where its kanji are not (りんご, as
   林檎 is rare), katakana for words from abroad (テレビ, フォーク). The
@@ -143,8 +152,9 @@ browser's languages it has, else English.
 - `f` — the forms each name shows, of `one`, `two` and `many`, joined by
   `-`: `?f=one-many` is singular and plural. Written when a form button is
   pressed; absent — or back at the singular alone — the singular alone.
-- `r` — `?r=on` opens with furigana over Japanese kanji. Written when the
-  furigana button is pressed, and taken out again when it is released.
+- `r` — `?r=on` opens with furigana over Japanese kanji, and the Arabic
+  names with their harakat. Written when the readings button is pressed,
+  and taken out again when it is released.
 - `v` — `?v=on` opens with the speaker on, so a thing tapped says its name.
   Written when the speaker button is pressed, and taken out again when it
   is released.
@@ -208,6 +218,12 @@ listen to a new one rather than compare files. A word Edge says wrong
 gets what to say instead in the script's `SAY`, by the word, or by the
 thing and its number (`lamb.two`) where one written word is two.
 
+A scene may come before its recordings: its file says `"voiced": false`,
+a thing tapped in it says nothing, and `tools/voice.py` passes it by
+unless it is named. Once it is recorded in every language with a voice,
+the flag goes; `cargo test` fails while a scene has both the flag and a
+recording.
+
 ## Counting opens
 
 Opened on ruya.info, Ruya tells sada, the collector the sawt apps and
@@ -237,7 +253,9 @@ per style and the regions over it:
 			"name": { "en": "fridge", "ar": "ثلاجة", … },
 			"plural": { "en": "fridges", "ar": "ثلاجات", … },
 			"dual": { "ar": "ثلاجتان" },
-			"reading": { "ja": "冷蔵庫[れいぞうこ]" },
+			"reading": { "ar": "ثَلَّاجَة", "ja": "冷蔵庫[れいぞうこ]" },
+			"dual_reading": { "ar": "ثَلَّاجَتَان" },
+			"plural_reading": { "ar": "ثَلَّاجَات" },
 			"note": "es: nevera, the everyday word in Spain"
 		}
 	},
@@ -263,9 +281,19 @@ per style and the regions over it:
   parse. **`name`** is for one of the thing, **`plural`** for many, a field
   per language that has a plural — all but Japanese — and **`dual`** for
   two, a field per language that has one: Arabic. **`reading`** is the
-  name with its furigana, for a Japanese name with kanji: each run of
-  kanji followed by its reading in hiragana, in brackets — 冷蔵庫[れいぞうこ],
-  肘[ひじ]掛[か]け椅子[いす]. `note`, optional, says why a word was chosen.
+  name for one with its readings: in Japanese its furigana, for a name
+  with kanji, each run of kanji followed by its reading in hiragana, in
+  brackets — 冷蔵庫[れいぞうこ], 肘[ひじ]掛[か]け椅子[いす]; in Arabic the name with
+  its harakat, for every name. **`dual_reading`** and
+  **`plural_reading`** are the Arabic names for two and for many with
+  theirs. `note`, optional, says why a word was chosen.
+- **`voiced`**, left out but for a scene added before its recordings,
+  is `false` until they are made (see Voice).
+- **`beta`**, left out but for a scene still being made, is `true` until
+  it is ready for ruya.info. A release build leaves the scene out — of
+  the list, the edges and the address, where `?p=` naming it opens on the
+  kitchen — unless built with `RUYA_SHOW_BETA=true`; `trunk serve` and
+  `cargo test` keep it. Its pictures are still copied into `dist/`.
 - **`styles`** holds any of `basic`, `realistic` and `ghibli`. A style the
   scene lacks is left out.
 - The **picture** is in the scene's own folder, `public/scenes/<scene>/`,
@@ -299,6 +327,8 @@ per style and the regions over it:
 script, a thing's for one, two or many wherever its language has that
 form and nowhere else; a reading for every Japanese name with kanji, in
 hiragana, over every kanji, and the name again without its brackets;
+every Arabic name's harakat in each of its forms, the name again
+without them, every letter vowelled and the last left bare;
 every region naming a thing, and every thing in some style; every
 region inside the picture and at least 48 units across, so it can be tapped
 on a phone; every label point on its region; a thing lying on another after
@@ -311,26 +341,33 @@ logged as saying the name as it now is, and none left over.
 
 ### Adding a thing, a scene or a language
 
-- **A thing:** add it to `things` with its names, and a region for it to
-  each style it is in; record its names with `python3 tools/voice.py
-  <lang>` for each language; run `cargo test`.
+- **A thing:** add it to `things` with its names, its Arabic ones again
+  with their harakat in `reading`, `dual_reading` and `plural_reading`,
+  and a region for it to each style it is in; record its names with
+  `python3 tools/voice.py <lang>` for each language; run `cargo test`.
 - **A scene:** a folder for it, `public/scenes/<id>/`, holding a picture
   and a thumbnail per style (`basic.svg`, `realistic.webp`,
   `realistic.thumb.webp`, …); its file in `scenes/`, named by its id; and a
   line in `SOURCES` in `src/scene.rs`, which is the order of the list in the
-  bar. Its originals go in `art/<id>/` the same way.
+  bar. Its originals go in `art/<id>/` the same way. Then its names are
+  recorded, `python3 tools/voice.py <lang> <id>` in each language with a
+  voice; or, to add it first, it says `"voiced": false` till they are.
+  One not ready for ruya.info says `"beta": true` till it is.
 - **A style:** a variant in `Style` with its code and its name in each
   language (`src/style.rs`), a field in `Styles` (`src/scene.rs`), then the
   picture and thumbnail, named by the style's code, in each scene's folder
   that has it, and its regions in that scene's file.
 - **A language:** a variant in `Lang` and a field in `Names`, and in
   `Plurals` and `Duals` if it has a plural or a dual (`src/lang.rs`), with
-  `Lang::numbers` saying which; in `Readings` too if its names need
-  readings over them, as Japanese does, with `Lang::readings_name` naming
-  them. The compiler then points at every match to extend, and
-  `cargo test` at every scene still missing a name. Then each sign's words
-  in the language, and its patches, with `python3 tools/signs.py
-  scenes/<scene>.json` (adding the font for a new script to its `FONTS`).
+  `Lang::numbers` saying which; in `Readings` too if its names have
+  readings, as Japanese's furigana and Arabic's harakat, with
+  `Lang::readings_name` naming them, and its button's sign in
+  `ReadingsButton` (`src/picker.rs`); readings for two or many as well,
+  as Arabic's, go in `Thing::reading_for` (`src/scene.rs`). The compiler
+  then points at every match to extend, and `cargo test` at every scene
+  still missing a name. Then each sign's words in the language, and its
+  patches, with `python3 tools/signs.py scenes/<scene>.json` (adding the
+  font for a new script to its `FONTS`).
 - **A voice for a language:** pick one of Edge's voices by ear; put it in
   `VOICES` in `tools/voice.py`, with the language's forms in `NUMBERS`,
   and run `python3 tools/voice.py <lang>`; then put the same voice in
@@ -347,12 +384,13 @@ logged as saying the name as it now is, and none left over.
   a sixteenth to a thirtieth of the bytes, and the same picture to the eye.
 - **Basic** pictures are SVG, drawn by hand in a 1536 × 1024 `viewBox`:
   flat shapes, no text. The fruit and the vegetable stand's, too many heaps
-  to place by hand, and the farmyard's and the pasture's are drawn by
+  to place by hand, the farmyard's and the pasture's, and the bedroom's,
+  the kids' room's, the bathroom's and the classroom's are drawn by
   scripts, `python3 art/<scene>/basic.py`, which write the SVG and the
   regions in the scene file: a stand's says what is in its crates and how
   to draw it, the stand around them being `tools/stand.py`'s, and the
-  farm's two draw each thing with the stand's shapes. Change the script
-  and run it again, rather than the SVG.
+  farm's two and the four rooms draw each thing with the stand's shapes.
+  Change the script and run it again, rather than the SVG.
 - **Thumbnails** are made from the picture with
   `cwebp -q 75 -m 6 -resize 96 64 <picture>.png -o public/scenes/<scene>/<style>.thumb.webp`;
   an SVG is first made a PNG, with
@@ -397,6 +435,14 @@ kept beside it in `art/<scene>/`.
 | pasture | realistic | `art/pasture/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-14 | `art/pasture/realistic.prompt.md` |
 | pasture | basic | `public/scenes/pasture/basic.svg` | drawn by `art/pasture/basic.py`, 2026-11-14 | — |
 | pasture | ghibli | `art/pasture/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-15 | not recorded |
+| bedroom | realistic | `art/bedroom/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | `art/bedroom/realistic.prompt.md` |
+| bedroom | basic | `public/scenes/bedroom/basic.svg` | drawn by `art/bedroom/basic.py`, 2026-11-15; four things added 2026-11-16 | — |
+| bedroom | ghibli | `art/bedroom/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | not recorded |
+| kids' room | basic | `public/scenes/kids-room/basic.svg` | drawn by `art/kids-room/basic.py`, 2026-11-15 | — |
+| bathroom | realistic | `art/bathroom/realistic.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | `art/bathroom/realistic.prompt.md` |
+| bathroom | basic | `public/scenes/bathroom/basic.svg` | drawn by `art/bathroom/basic.py`, 2026-11-15 | — |
+| bathroom | ghibli | `art/bathroom/ghibli.png`, 1536 × 1024 | ChatGPT, supplied 2026-11-16 | not recorded |
+| classroom | basic | `public/scenes/classroom/basic.svg` | drawn by `art/classroom/basic.py`, 2026-11-15 | — |
 
 ChatGPT gave the realistic kitchen's things as boxes too, kept in
 `art/kitchen/realistic.boxes.json`. They were approximate — the fork and
@@ -570,6 +616,97 @@ shifted: the tree is wider and taller, the scarecrow, the bull and the
 horse's tail bigger, so 13 of its regions were drawn again over it and the
 other ten kept. As WebP they are 417 KB and 415 KB.
 
+The bathroom was drawn first and painted later. The drawn bathroom's
+back wall is its tiles, the whole of it the tile's region: the bathtub
+on the left, the hand shower on its bar above it, the curtain drawn back
+to its end, the shampoo, the sponge and the duck on its rim and the bath
+mat before it; in the middle the basin, its faucet and the soap, the
+mirror above it and a shelf with the toothbrush, the toothpaste, the
+comb and the hairbrush; on the right the toilet, its paper on one side
+and the bidet sprayer, the shattaf, on the other, its hose down to a
+valve by the floor, the towel on its rail, the hair dryer, the laundry
+basket and the scale. The sprayer, asked for by Amer, is its 23rd
+thing. Its SVG is 22 KB.
+
+Its realistic prompt, `art/bathroom/realistic.prompt.md`, written
+2026-11-15, names every thing in words and leaves the layout and the
+angle to the picture, as the pasture's did. A first draft placed each
+thing, as the stands' crates were; it was dropped, on Amer's word, for
+making a stiff, lifeless picture.
+
+Its pictures were supplied 2026-11-16: the realistic one from its prompt
+and the Ghibli one, the realistic repainted. It took its own angle, the
+room seen from its open door: the bathtub on the left, the shower on its
+bar above it and the curtain drawn to its foot; the laundry basket, the
+toilet and the bidet sprayer along the back wall; the basin on the right
+under the mirror and a shelf; the bath mat and the scale on the floor.
+It has all 23 things, and some not asked for and not named: the door,
+its edge down the left side, which the tile's region leaves out, the
+shelf, the towel's rail and the curtain's rod. The bath has a mixer
+under the shower, a second faucet, with a `faucet` region of its own, as
+the living room's pillows have theirs. Each region was drawn by eye over
+a grid, the small things on the shelf and the tub's rim widened to 48
+units. The Ghibli bathroom kept every thing where it was; its regions are
+the realistic ones but four drawn again: the curtain, which flares wider
+at its foot, the bathtub, the bath mat and the scale. As WebP they are
+93 KB and 173 KB, the painting being smoother than the farm's.
+
+The bedroom was drawn with the bathroom, to be painted later, its prompt
+written as the bathroom's was. It is a grown-ups', its walls striped:
+the bed, which faces us, its tall headboard, two pillows and the
+comforter, the belt and the tie dropped on it; a nightstand either side,
+a lamp on each, the wallet and the phone on one, the flip alarm clock
+and the glasses on the other; on the left the dressing table, the
+perfume, the jewelry box and the watch on it, the mirror above it with
+the necklace hung from its corner, its stool pulled up to it, and the
+purse on the floor; on the right the walk-in closet, its door open flat
+against the wall, the bathrobe on a hook on the door and the suitcase
+below it; and the slippers in front of the bed. It was drawn first with
+the bathrobe, the tie and the belt on a rail of hooks where the closet
+is; the closet, the stool, the alarm clock and the slippers were drawn
+in after the painted pictures brought them, and the belt and the tie
+went to the comforter, where the pictures have them. The closet's shelf
+of folded clothes, the clothes on its rail and its shoes are drawn but
+have no region. An open laptop lay on the comforter at first and a
+ceiling fan hung over the bed; both were taken out, at Amer's word, the
+laptop to wait for an office or a study. It has 24 things; its SVG is 30
+KB.
+
+The bedroom was painted next, supplied 2026-11-16: the realistic picture
+from its prompt and the Ghibli one, the realistic painted again loosely,
+every thing a little moved and the bed larger, so each of its regions
+was drawn anew. It took its own angle, the bed seen from its foot, the
+belt and the tie lying on the comforter; a nightstand each side, a lamp
+on each, the phone, the glasses, the wallet and the watch on the left
+one, the necklace on the right one and the purse hung from its corner;
+the bathrobe on a hook at the left, the suitcase by the far wall, and
+the dressing table on the right, its mirror over it. It added four
+things not asked for, and Amer made each a thing of the scene: a walk-in
+closet, its door open, the clothes and the shoes in it left unnamed for
+a scene of their own; the dressing table's stool; an alarm clock, a flip
+clock, by the right lamp; and a pair of slippers on the rug, each its
+own region. The rug is not named. The four were drawn into the basic
+style too. As WebP the two are 140 KB and 221 KB.
+
+The kids' room and the classroom were drawn with them, to be painted
+later, their prompts written as the bathroom's was; the classroom's
+first draft had placed the desk's things row by row. The kids' room was
+drawn first as the bedroom, and became the kids' room when the
+grown-ups' one came, at Amer's word. It is a child's: the wardrobe open
+on the left, a dress and a shirt hung in it and an empty hanger beside
+them; the jacket, the hat and the scarf on pegs on the wall; the bed
+side on, its pillow and blanket, a teddy bear sitting on it and the
+pajamas folded at its foot, the nightstand by its head with the alarm
+clock on it; the dresser on the right, the doll sitting on its edge; and
+on the floor the shoes, the socks, the slippers, a ball, a toy car and
+three building blocks, each of a pair or a stack its own region. Its
+alarm clock and slippers have the bedroom's names. The drawn classroom
+is seen from a pupil's desk: the map, the blackboard with chalk on its
+ledge and the clock on the back wall, the teacher's desk with the globe
+on it, a row of desks and chairs, and in front the pupil's own desk, the
+thirteen school things laid apart on it, the backpack beside it. The two
+have 22 things each; their SVGs are 27 KB and 22 KB.
+
 For later scenes, the plan is to paint a flat colour per thing on a mask
 layer, as a PNG — never a lossy format, which smears the colours — and
 trace it into polygons with a script.
@@ -580,10 +717,12 @@ trace it into polygons with a script.
   `wasm32-unknown-unknown` target on first use.
 - Trunk 0.22: `brew install trunk`, or `cargo install trunk --locked`.
 - `trunk serve` — http://127.0.0.1:8090, rebuilding on every change.
+- `RUYA_SHOW_BETA=true trunk build --release` — the same, with the
+  scenes in beta, to try them as ruya.info would serve them.
 - `trunk build --release` — the site in `dist/`: `index.html`, the
   WebAssembly, its loader, the stylesheet and `scenes/`. The release
-  WebAssembly is about 505 KB, 196 KB compressed, the scene files
-  included.
+  WebAssembly is about 620 KB, 224 KB compressed, the scene files
+  included, those in beta too.
 - `cargo test`, `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`
   — run on the host, no browser needed. CI runs them and a release build.
 

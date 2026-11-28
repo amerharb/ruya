@@ -6,153 +6,203 @@
 			"name": { "en": "horse", "ar": "حصان", "de": "das Pferd", "sv": "en häst", "es": "el caballo", "uk": "кінь", "he": "סוס", "ja": "馬" },
 			"plural": { "en": "horses", "ar": "أحصنة", "de": "die Pferde", "sv": "hästar", "es": "los caballos", "uk": "коні", "he": "סוסים" },
 			"dual": { "ar": "حصانان" },
-			"reading": { "ja": "馬[うま]" }
+			"reading": { "ar": "حِصَان", "ja": "馬[うま]" },
+			"dual_reading": { "ar": "حِصَانَان" },
+			"plural_reading": { "ar": "أَحْصِنَة" }
 		},
 		"foal": {
 			"name": { "en": "foal", "ar": "مهر", "de": "das Fohlen", "sv": "ett föl", "es": "el potro", "uk": "лоша", "he": "סייח", "ja": "子馬" },
 			"plural": { "en": "foals", "ar": "أمهار", "de": "die Fohlen", "sv": "föl", "es": "los potros", "uk": "лошата", "he": "סייחים" },
 			"dual": { "ar": "مهران" },
-			"reading": { "ja": "子馬[こうま]" },
+			"reading": { "ar": "مُهْر", "ja": "子馬[こうま]" },
+			"dual_reading": { "ar": "مُهْرَان" },
+			"plural_reading": { "ar": "أَمْهَار" },
 			"note": "a horse's young: es potro, till it loses its milk teeth; ja 子馬, a horse's child"
 		},
 		"donkey": {
 			"name": { "en": "donkey", "ar": "حمار", "de": "der Esel", "sv": "en åsna", "es": "el burro", "uk": "віслюк", "he": "חמור", "ja": "ロバ" },
 			"plural": { "en": "donkeys", "ar": "حمير", "de": "die Esel", "sv": "åsnor", "es": "los burros", "uk": "віслюки", "he": "חמורים" },
 			"dual": { "ar": "حماران" },
+			"reading": { "ar": "حِمَار" },
+			"dual_reading": { "ar": "حِمَارَان" },
+			"plural_reading": { "ar": "حَمِير" },
 			"note": "es burro, asno as often; ja ロバ, written as it usually is"
 		},
 		"donkey-foal": {
 			"name": { "en": "donkey foal", "ar": "جحش", "de": "das Eselfohlen", "sv": "ett åsneföl", "es": "el pollino", "uk": "осля", "he": "עייר", "ja": "子ロバ" },
 			"plural": { "en": "donkey foals", "ar": "جحاش", "de": "die Eselfohlen", "sv": "åsneföl", "es": "los pollinos", "uk": "ослята", "he": "עיירים" },
 			"dual": { "ar": "جحشان" },
-			"reading": { "ja": "子[こ]ロバ" },
+			"reading": { "ar": "جَحْش", "ja": "子[こ]ロバ" },
+			"dual_reading": { "ar": "جَحْشَان" },
+			"plural_reading": { "ar": "جِحَاش" },
 			"note": "a donkey's young: en donkey foal, a foal being a horse's too; es pollino, a young donkey, burrito as often; uk осля, from осел, the donkey's other name; he עייר; ja 子ロバ, a donkey's child"
 		},
 		"cow": {
 			"name": { "en": "cow", "ar": "بقرة", "de": "die Kuh", "sv": "en ko", "es": "la vaca", "uk": "корова", "he": "פרה", "ja": "牛" },
 			"plural": { "en": "cows", "ar": "بقر", "de": "die Kühe", "sv": "kor", "es": "las vacas", "uk": "корови", "he": "פרות" },
 			"dual": { "ar": "بقرتان" },
-			"reading": { "ja": "牛[うし]" },
+			"reading": { "ar": "بَقَرَة", "ja": "牛[うし]" },
+			"dual_reading": { "ar": "بَقَرَتَان" },
+			"plural_reading": { "ar": "بَقَر" },
 			"note": "ar بقر, the collective, for many; ja 牛, cattle, a cow as it is usually called, 雌牛 the cow exactly"
 		},
 		"calf": {
 			"name": { "en": "calf", "ar": "عجل", "de": "das Kalb", "sv": "en kalv", "es": "el ternero", "uk": "теля", "he": "עגל", "ja": "子牛" },
 			"plural": { "en": "calves", "ar": "عجول", "de": "die Kälber", "sv": "kalvar", "es": "los terneros", "uk": "телята", "he": "עגלים" },
 			"dual": { "ar": "عجلان" },
-			"reading": { "ja": "子牛[こうし]" },
+			"reading": { "ar": "عِجْل", "ja": "子牛[こうし]" },
+			"dual_reading": { "ar": "عِجْلَان" },
+			"plural_reading": { "ar": "عُجُول" },
 			"note": "a cow's young; ja 子牛, a cow's child"
 		},
 		"bull": {
 			"name": { "en": "bull", "ar": "ثور", "de": "der Stier", "sv": "en tjur", "es": "el toro", "uk": "бик", "he": "פר", "ja": "雄牛" },
 			"plural": { "en": "bulls", "ar": "ثيران", "de": "die Stiere", "sv": "tjurar", "es": "los toros", "uk": "бики", "he": "פרים" },
 			"dual": { "ar": "ثوران" },
-			"reading": { "ja": "雄牛[おうし]" },
+			"reading": { "ar": "ثَوْر", "ja": "雄牛[おうし]" },
+			"dual_reading": { "ar": "ثَوْرَان" },
+			"plural_reading": { "ar": "ثِيرَان" },
 			"note": "de Stier, Bulle as often; he פר, the bull, a שור an ox as often"
 		},
 		"goat": {
 			"name": { "en": "goat", "ar": "عنزة", "de": "die Ziege", "sv": "en get", "es": "la cabra", "uk": "коза", "he": "עז", "ja": "ヤギ" },
 			"plural": { "en": "goats", "ar": "ماعز", "de": "die Ziegen", "sv": "getter", "es": "las cabras", "uk": "кози", "he": "עיזים" },
 			"dual": { "ar": "عنزتان" },
+			"reading": { "ar": "عَنْزَة" },
+			"dual_reading": { "ar": "عَنْزَتَان" },
+			"plural_reading": { "ar": "مَاعِز" },
 			"note": "ar ماعز, the collective, for many; ja ヤギ, written as it usually is"
 		},
 		"kid": {
 			"name": { "en": "kid", "ar": "جدي", "de": "das Zicklein", "sv": "en killing", "es": "el cabrito", "uk": "козеня", "he": "גדי", "ja": "子ヤギ" },
 			"plural": { "en": "kids", "ar": "جداء", "de": "die Zicklein", "sv": "killingar", "es": "los cabritos", "uk": "козенята", "he": "גדיים" },
 			"dual": { "ar": "جديان" },
-			"reading": { "ja": "子[こ]ヤギ" },
+			"reading": { "ar": "جَدْي", "ja": "子[こ]ヤギ" },
+			"dual_reading": { "ar": "جَدْيَان" },
+			"plural_reading": { "ar": "جِدَاء" },
 			"note": "a goat's young: de Zicklein, Kitz as often; ja 子ヤギ, a goat's child"
 		},
 		"sheep": {
 			"name": { "en": "sheep", "ar": "خروف", "de": "das Schaf", "sv": "ett får", "es": "la oveja", "uk": "вівця", "he": "כבשה", "ja": "羊" },
 			"plural": { "en": "sheep", "ar": "خراف", "de": "die Schafe", "sv": "får", "es": "las ovejas", "uk": "вівці", "he": "כבשות" },
 			"dual": { "ar": "خروفان" },
-			"reading": { "ja": "羊[ひつじ]" },
+			"reading": { "ar": "خَرُوف", "ja": "羊[ひつじ]" },
+			"dual_reading": { "ar": "خَرُوفَان" },
+			"plural_reading": { "ar": "خِرَاف" },
 			"note": "en sheep and sv får, the same for many; ar خروف, as a sheep is usually called, a نعجة the ewe; he כבשה, the ewe, as a sheep is usually called"
 		},
 		"lamb": {
 			"name": { "en": "lamb", "ar": "حمل", "de": "das Lamm", "sv": "ett lamm", "es": "el cordero", "uk": "ягня", "he": "טלה", "ja": "子羊" },
 			"plural": { "en": "lambs", "ar": "حملان", "de": "die Lämmer", "sv": "lamm", "es": "los corderos", "uk": "ягнята", "he": "טלאים" },
 			"dual": { "ar": "حملان" },
-			"reading": { "ja": "子羊[こひつじ]" },
+			"reading": { "ar": "حَمَل", "ja": "子羊[こひつじ]" },
+			"dual_reading": { "ar": "حَمَلَان" },
+			"plural_reading": { "ar": "حُمْلَان" },
 			"note": "a sheep's young; ar حملان for two and for many alike, said حَمَلان and حُمْلان; sv lamm, the same for many"
 		},
 		"pig": {
 			"name": { "en": "pig", "ar": "خنزير", "de": "das Schwein", "sv": "en gris", "es": "el cerdo", "uk": "свиня", "he": "חזיר", "ja": "豚" },
 			"plural": { "en": "pigs", "ar": "خنازير", "de": "die Schweine", "sv": "grisar", "es": "los cerdos", "uk": "свині", "he": "חזירים" },
 			"dual": { "ar": "خنزيران" },
-			"reading": { "ja": "豚[ぶた]" }
+			"reading": { "ar": "خِنْزِير", "ja": "豚[ぶた]" },
+			"dual_reading": { "ar": "خِنْزِيرَان" },
+			"plural_reading": { "ar": "خَنَازِير" }
 		},
 		"piglet": {
 			"name": { "en": "piglet", "ar": "خنزير صغير", "de": "das Ferkel", "sv": "en kulting", "es": "el cerdito", "uk": "порося", "he": "חזרזיר", "ja": "子豚" },
 			"plural": { "en": "piglets", "ar": "خنازير صغيرة", "de": "die Ferkel", "sv": "kultingar", "es": "los cerditos", "uk": "поросята", "he": "חזרזירים" },
 			"dual": { "ar": "خنزيران صغيران" },
-			"reading": { "ja": "子豚[こぶた]" },
+			"reading": { "ar": "خِنْزِيرٌ صَغِير", "ja": "子豚[こぶた]" },
+			"dual_reading": { "ar": "خِنْزِيرَانِ صَغِيرَان" },
+			"plural_reading": { "ar": "خَنَازِيرُ صَغِيرَة" },
 			"note": "a pig's young: ar خنزير صغير, a little pig, خنوص being rare; es cerdito, a little pig, a lechón one still suckling; ja 子豚, a pig's child"
 		},
 		"stable": {
 			"name": { "en": "stable", "ar": "إسطبل", "de": "der Pferdestall", "sv": "ett stall", "es": "la cuadra", "uk": "стайня", "he": "אורווה", "ja": "馬小屋" },
 			"plural": { "en": "stables", "ar": "إسطبلات", "de": "die Pferdeställe", "sv": "stall", "es": "las cuadras", "uk": "стайні", "he": "אורוות" },
 			"dual": { "ar": "إسطبلان" },
-			"reading": { "ja": "馬小屋[うまごや]" },
+			"reading": { "ar": "إِسْطَبْل", "ja": "馬小屋[うまごや]" },
+			"dual_reading": { "ar": "إِسْطَبْلَان" },
+			"plural_reading": { "ar": "إِسْطَبْلَات" },
 			"note": "the horses' house: de Pferdestall, a Stall being any animal's; es cuadra, Spain's word, an establo housing cattle"
 		},
 		"windmill": {
 			"name": { "en": "windmill", "ar": "طاحونة هواء", "de": "die Windmühle", "sv": "en väderkvarn", "es": "el molino de viento", "uk": "вітряк", "he": "טחנת רוח", "ja": "風車" },
 			"plural": { "en": "windmills", "ar": "طواحين هواء", "de": "die Windmühlen", "sv": "väderkvarnar", "es": "los molinos de viento", "uk": "вітряки", "he": "טחנות רוח" },
 			"dual": { "ar": "طاحونتا هواء" },
-			"reading": { "ja": "風車[ふうしゃ]" },
+			"reading": { "ar": "طَاحُونَةُ هَوَاء", "ja": "風車[ふうしゃ]" },
+			"dual_reading": { "ar": "طَاحُونَتَا هَوَاء" },
+			"plural_reading": { "ar": "طَوَاحِينُ هَوَاء" },
 			"note": "ja 風車, a windmill and a pinwheel alike"
 		},
 		"tractor": {
 			"name": { "en": "tractor", "ar": "جرار", "de": "der Traktor", "sv": "en traktor", "es": "el tractor", "uk": "трактор", "he": "טרקטור", "ja": "トラクター" },
 			"plural": { "en": "tractors", "ar": "جرارات", "de": "die Traktoren", "sv": "traktorer", "es": "los tractores", "uk": "трактори", "he": "טרקטורים" },
-			"dual": { "ar": "جراران" }
+			"dual": { "ar": "جراران" },
+			"reading": { "ar": "جَرَّار" },
+			"dual_reading": { "ar": "جَرَّارَان" },
+			"plural_reading": { "ar": "جَرَّارَات" }
 		},
 		"hay-bale": {
 			"name": { "en": "hay bale", "ar": "بالة قش", "de": "der Heuballen", "sv": "en höbal", "es": "la paca de heno", "uk": "тюк сіна", "he": "חבילת חציר", "ja": "干し草の束" },
 			"plural": { "en": "hay bales", "ar": "بالات قش", "de": "die Heuballen", "sv": "höbalar", "es": "las pacas de heno", "uk": "тюки сіна", "he": "חבילות חציר" },
 			"dual": { "ar": "بالتا قش" },
-			"reading": { "ja": "干[ほ]し草[くさ]の束[たば]" },
+			"reading": { "ar": "بَالَةُ قَشّ", "ja": "干[ほ]し草[くさ]の束[たば]" },
+			"dual_reading": { "ar": "بَالَتَا قَشّ" },
+			"plural_reading": { "ar": "بَالَاتُ قَشّ" },
 			"note": "hay pressed into a block and tied; ja 干し草の束, a bundle of hay"
 		},
 		"fence": {
 			"name": { "en": "fence", "ar": "سياج", "de": "der Zaun", "sv": "ett staket", "es": "la valla", "uk": "паркан", "he": "גדר", "ja": "柵" },
 			"plural": { "en": "fences", "ar": "أسيجة", "de": "die Zäune", "sv": "staket", "es": "las vallas", "uk": "паркани", "he": "גדרות" },
 			"dual": { "ar": "سياجان" },
-			"reading": { "ja": "柵[さく]" },
+			"reading": { "ar": "سِيَاج", "ja": "柵[さく]" },
+			"dual_reading": { "ar": "سِيَاجَان" },
+			"plural_reading": { "ar": "أَسْيِجَة" },
 			"note": "the pasture's posts and rails; sv staket, the same for many"
 		},
 		"gate": {
 			"name": { "en": "gate", "ar": "بوابة", "de": "das Tor", "sv": "en grind", "es": "la cancela", "uk": "ворота", "he": "שער", "ja": "門" },
 			"plural": { "en": "gates", "ar": "بوابات", "de": "die Tore", "sv": "grindar", "es": "las cancelas", "uk": "ворота", "he": "שערים" },
 			"dual": { "ar": "بوابتان" },
-			"reading": { "ja": "門[もん]" },
+			"reading": { "ar": "بَوَّابَة", "ja": "門[もん]" },
+			"dual_reading": { "ar": "بَوَّابَتَان" },
+			"plural_reading": { "ar": "بَوَّابَات" },
 			"note": "the gate in the fence: es cancela, a gate in a fence or a wall, a puerta being a door; uk ворота has no singular"
 		},
 		"water-trough": {
 			"name": { "en": "water trough", "ar": "حوض ماء", "de": "der Wassertrog", "sv": "ett vattentråg", "es": "el abrevadero", "uk": "корито", "he": "שוקת", "ja": "水桶" },
 			"plural": { "en": "water troughs", "ar": "أحواض ماء", "de": "die Wassertröge", "sv": "vattentråg", "es": "los abrevaderos", "uk": "корита", "he": "שקתות" },
 			"dual": { "ar": "حوضا ماء" },
-			"reading": { "ja": "水桶[みずおけ]" },
+			"reading": { "ar": "حَوْضُ مَاء", "ja": "水桶[みずおけ]" },
+			"dual_reading": { "ar": "حَوْضَا مَاء" },
+			"plural_reading": { "ar": "أَحْوَاضُ مَاء" },
 			"note": "where the animals drink; ja 水桶, a tub of water"
 		},
 		"scarecrow": {
 			"name": { "en": "scarecrow", "ar": "فزاعة", "de": "die Vogelscheuche", "sv": "en fågelskrämma", "es": "el espantapájaros", "uk": "опудало", "he": "דחליל", "ja": "かかし" },
 			"plural": { "en": "scarecrows", "ar": "فزاعات", "de": "die Vogelscheuchen", "sv": "fågelskrämmor", "es": "los espantapájaros", "uk": "опудала", "he": "דחלילים" },
 			"dual": { "ar": "فزاعتان" },
+			"reading": { "ar": "فَزَّاعَة" },
+			"dual_reading": { "ar": "فَزَّاعَتَان" },
+			"plural_reading": { "ar": "فَزَّاعَات" },
 			"note": "es espantapájaros, the same for many; ja かかし, written as it usually is"
 		},
 		"tree": {
 			"name": { "en": "tree", "ar": "شجرة", "de": "der Baum", "sv": "ett träd", "es": "el árbol", "uk": "дерево", "he": "עץ", "ja": "木" },
 			"plural": { "en": "trees", "ar": "أشجار", "de": "die Bäume", "sv": "träd", "es": "los árboles", "uk": "дерева", "he": "עצים" },
 			"dual": { "ar": "شجرتان" },
-			"reading": { "ja": "木[き]" }
+			"reading": { "ar": "شَجَرَة", "ja": "木[き]" },
+			"dual_reading": { "ar": "شَجَرَتَان" },
+			"plural_reading": { "ar": "أَشْجَار" }
 		},
 		"field": {
 			"name": { "en": "field", "ar": "حقل", "de": "das Feld", "sv": "en åker", "es": "el campo", "uk": "поле", "he": "שדה", "ja": "畑" },
 			"plural": { "en": "fields", "ar": "حقول", "de": "die Felder", "sv": "åkrar", "es": "los campos", "uk": "поля", "he": "שדות" },
 			"dual": { "ar": "حقلان" },
-			"reading": { "ja": "畑[はたけ]" },
+			"reading": { "ar": "حَقْل", "ja": "畑[はたけ]" },
+			"dual_reading": { "ar": "حَقْلَان" },
+			"plural_reading": { "ar": "حُقُول" },
 			"note": "a field of grain: sv åker, a field ploughed and sown; ja 畑, a field of crops"
 		}
 	},

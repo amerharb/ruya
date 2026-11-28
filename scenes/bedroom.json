@@ -1,0 +1,316 @@
+{
+	"id": "bedroom",
+	"name": { "en": "bedroom", "ar": "غرفة نوم", "de": "das Schlafzimmer", "sv": "ett sovrum", "es": "el dormitorio", "uk": "спальня", "he": "חדר שינה", "ja": "寝室" },
+	"voiced": false,
+	"things": {
+		"bed": {
+			"name": { "en": "bed", "ar": "سرير", "de": "das Bett", "sv": "en säng", "es": "la cama", "uk": "ліжко", "he": "מיטה", "ja": "ベッド" },
+			"plural": { "en": "beds", "ar": "أسرة", "de": "die Betten", "sv": "sängar", "es": "las camas", "uk": "ліжка", "he": "מיטות" },
+			"dual": { "ar": "سريران" },
+			"reading": { "ar": "سَرِير" },
+			"dual_reading": { "ar": "سَرِيرَان" },
+			"plural_reading": { "ar": "أَسِرَّة" }
+		},
+		"headboard": {
+			"name": { "en": "headboard", "ar": "ظهر سرير", "de": "das Kopfteil", "sv": "en sänggavel", "es": "el cabecero", "uk": "узголів’я", "he": "ראש מיטה", "ja": "ヘッドボード" },
+			"plural": { "en": "headboards", "ar": "ظهور أسرة", "de": "die Kopfteile", "sv": "sänggavlar", "es": "los cabeceros", "uk": "узголів’я", "he": "ראשי מיטה" },
+			"dual": { "ar": "ظهرا سرير" },
+			"reading": { "ar": "ظَهْرُ سَرِير" },
+			"dual_reading": { "ar": "ظَهْرَا سَرِير" },
+			"plural_reading": { "ar": "ظُهُورُ أَسِرَّة" },
+			"note": "ar ظهر سرير, a bed's back, as the headboard is called; uk узголів’я, the same for one and many"
+		},
+		"comforter": {
+			"name": { "en": "comforter", "ar": "لحاف", "de": "die Bettdecke", "sv": "ett täcke", "es": "el edredón", "uk": "ковдра", "he": "שמיכת פוך", "ja": "掛け布団" },
+			"plural": { "en": "comforters", "ar": "ألحفة", "de": "die Bettdecken", "sv": "täcken", "es": "los edredones", "uk": "ковдри", "he": "שמיכות פוך" },
+			"dual": { "ar": "لحافان" },
+			"reading": { "ar": "لِحَاف", "ja": "掛[か]け布団[ぶとん]" },
+			"dual_reading": { "ar": "لِحَافَان" },
+			"plural_reading": { "ar": "أَلْحِفَة" },
+			"note": "the thick bed cover: American comforter, a duvet; de Bettdecke, sv täcke, es edredón, he שמיכת פוך, a down blanket, ja 掛け布団, against the kids' room's blanket"
+		},
+		"pillow": {
+			"name": { "en": "pillow", "ar": "وسادة", "de": "das Kopfkissen", "sv": "en kudde", "es": "la almohada", "uk": "подушка", "he": "כרית", "ja": "枕" },
+			"plural": { "en": "pillows", "ar": "وسائد", "de": "die Kopfkissen", "sv": "kuddar", "es": "las almohadas", "uk": "подушки", "he": "כריות" },
+			"dual": { "ar": "وسادتان" },
+			"reading": { "ar": "وِسَادَة", "ja": "枕[まくら]" },
+			"dual_reading": { "ar": "وِسَادَتَان" },
+			"plural_reading": { "ar": "وَسَائِد" },
+			"note": "the bed's pillow, as in the kids' room"
+		},
+		"nightstand": {
+			"name": { "en": "nightstand", "ar": "طاولة سرير", "de": "der Nachttisch", "sv": "ett nattduksbord", "es": "la mesilla de noche", "uk": "тумбочка", "he": "שידת לילה", "ja": "ナイトテーブル" },
+			"plural": { "en": "nightstands", "ar": "طاولات سرير", "de": "die Nachttische", "sv": "nattduksbord", "es": "las mesillas de noche", "uk": "тумбочки", "he": "שידות לילה" },
+			"dual": { "ar": "طاولتا سرير" },
+			"reading": { "ar": "طَاوِلَةُ سَرِير" },
+			"dual_reading": { "ar": "طَاوِلَتَا سَرِير" },
+			"plural_reading": { "ar": "طَاوِلَاتُ سَرِير" },
+			"note": "ar طاولة سرير, a bed's table; es mesilla de noche, as Spain says"
+		},
+		"lamp": {
+			"name": { "en": "lamp", "ar": "مصباح", "de": "die Lampe", "sv": "en lampa", "es": "la lámpara", "uk": "лампа", "he": "מנורה", "ja": "ランプ" },
+			"plural": { "en": "lamps", "ar": "مصابيح", "de": "die Lampen", "sv": "lampor", "es": "las lámparas", "uk": "лампи", "he": "מנורות" },
+			"dual": { "ar": "مصباحان" },
+			"reading": { "ar": "مِصْبَاح" },
+			"dual_reading": { "ar": "مِصْبَاحَان" },
+			"plural_reading": { "ar": "مَصَابِيح" }
+		},
+		"phone": {
+			"name": { "en": "phone", "ar": "هاتف", "de": "das Handy", "sv": "en mobil", "es": "el móvil", "uk": "телефон", "he": "טלפון", "ja": "スマホ" },
+			"plural": { "en": "phones", "ar": "هواتف", "de": "die Handys", "sv": "mobiler", "es": "los móviles", "uk": "телефони", "he": "טלפונים" },
+			"dual": { "ar": "هاتفان" },
+			"reading": { "ar": "هَاتِف" },
+			"dual_reading": { "ar": "هَاتِفَان" },
+			"plural_reading": { "ar": "هَوَاتِف" },
+			"note": "a mobile phone, as each language says it: de Handy, sv mobil, es móvil, ja スマホ"
+		},
+		"glasses": {
+			"name": { "en": "glasses", "ar": "نظارة", "de": "die Brille", "sv": "glasögon", "es": "las gafas", "uk": "окуляри", "he": "משקפיים", "ja": "メガネ" },
+			"plural": { "en": "glasses", "ar": "نظارات", "de": "die Brillen", "sv": "glasögon", "es": "las gafas", "uk": "окуляри", "he": "משקפיים" },
+			"dual": { "ar": "نظارتان" },
+			"reading": { "ar": "نَظَّارَة" },
+			"dual_reading": { "ar": "نَظَّارَتَان" },
+			"plural_reading": { "ar": "نَظَّارَات" },
+			"note": "plural only in en, sv, es, uk and he, the same word for one and for many; es gafas, as Spain says"
+		},
+		"dressing-table": {
+			"name": { "en": "dressing table", "ar": "تسريحة", "de": "der Schminktisch", "sv": "ett sminkbord", "es": "el tocador", "uk": "туалетний столик", "he": "שולחן איפור", "ja": "ドレッサー" },
+			"plural": { "en": "dressing tables", "ar": "تسريحات", "de": "die Schminktische", "sv": "sminkbord", "es": "los tocadores", "uk": "туалетні столики", "he": "שולחנות איפור" },
+			"dual": { "ar": "تسريحتان" },
+			"reading": { "ar": "تَسْرِيحَة" },
+			"dual_reading": { "ar": "تَسْرِيحَتَان" },
+			"plural_reading": { "ar": "تَسْرِيحَات" },
+			"note": "a table with a mirror to dress and make up at: ar تسريحة; he שולחן איפור, a make-up table"
+		},
+		"mirror": {
+			"name": { "en": "mirror", "ar": "مرآة", "de": "der Spiegel", "sv": "en spegel", "es": "el espejo", "uk": "дзеркало", "he": "מראה", "ja": "鏡" },
+			"plural": { "en": "mirrors", "ar": "مرايا", "de": "die Spiegel", "sv": "speglar", "es": "los espejos", "uk": "дзеркала", "he": "מראות" },
+			"dual": { "ar": "مرآتان" },
+			"reading": { "ar": "مِرْآة", "ja": "鏡[かがみ]" },
+			"dual_reading": { "ar": "مِرْآتَان" },
+			"plural_reading": { "ar": "مَرَايَا" }
+		},
+		"perfume": {
+			"name": { "en": "perfume", "ar": "عطر", "de": "das Parfüm", "sv": "en parfym", "es": "el perfume", "uk": "парфуми", "he": "בושם", "ja": "香水" },
+			"plural": { "en": "bottles of perfume", "ar": "عطور", "de": "die Parfüms", "sv": "parfymer", "es": "los perfumes", "uk": "парфуми", "he": "בשמים" },
+			"dual": { "ar": "عطران" },
+			"reading": { "ar": "عِطْر", "ja": "香水[こうすい]" },
+			"dual_reading": { "ar": "عِطْرَان" },
+			"plural_reading": { "ar": "عُطُور" },
+			"note": "a bottle of it: en counts the bottles; uk парфуми, plural only"
+		},
+		"jewelry-box": {
+			"name": { "en": "jewelry box", "ar": "صندوق مجوهرات", "de": "das Schmuckkästchen", "sv": "ett smyckeskrin", "es": "el joyero", "uk": "скринька для прикрас", "he": "קופסת תכשיטים", "ja": "宝石箱" },
+			"plural": { "en": "jewelry boxes", "ar": "صناديق مجوهرات", "de": "die Schmuckkästchen", "sv": "smyckeskrin", "es": "los joyeros", "uk": "скриньки для прикрас", "he": "קופסאות תכשיטים" },
+			"dual": { "ar": "صندوقا مجوهرات" },
+			"reading": { "ar": "صُنْدُوقُ مُجَوْهَرَات", "ja": "宝石箱[ほうせきばこ]" },
+			"dual_reading": { "ar": "صُنْدُوقَا مُجَوْهَرَات" },
+			"plural_reading": { "ar": "صَنَادِيقُ مُجَوْهَرَات" },
+			"note": "jewelry, the American spelling"
+		},
+		"necklace": {
+			"name": { "en": "necklace", "ar": "قلادة", "de": "die Halskette", "sv": "ett halsband", "es": "el collar", "uk": "намисто", "he": "שרשרת", "ja": "ネックレス" },
+			"plural": { "en": "necklaces", "ar": "قلائد", "de": "die Halsketten", "sv": "halsband", "es": "los collares", "uk": "намиста", "he": "שרשראות" },
+			"dual": { "ar": "قلادتان" },
+			"reading": { "ar": "قِلَادَة" },
+			"dual_reading": { "ar": "قِلَادَتَان" },
+			"plural_reading": { "ar": "قَلَائِد" }
+		},
+		"watch": {
+			"name": { "en": "watch", "ar": "ساعة يد", "de": "die Armbanduhr", "sv": "en armbandsklocka", "es": "el reloj de pulsera", "uk": "наручний годинник", "he": "שעון יד", "ja": "腕時計" },
+			"plural": { "en": "watches", "ar": "ساعات يد", "de": "die Armbanduhren", "sv": "armbandsklockor", "es": "los relojes de pulsera", "uk": "наручні годинники", "he": "שעוני יד" },
+			"dual": { "ar": "ساعتا يد" },
+			"reading": { "ar": "سَاعَةُ يَد", "ja": "腕時計[うでどけい]" },
+			"dual_reading": { "ar": "سَاعَتَا يَد" },
+			"plural_reading": { "ar": "سَاعَاتُ يَد" },
+			"note": "a wristwatch, named apart from a clock where the language does: ar ساعة يد, a hand clock"
+		},
+		"wallet": {
+			"name": { "en": "wallet", "ar": "محفظة", "de": "die Geldbörse", "sv": "en plånbok", "es": "la cartera", "uk": "гаманець", "he": "ארנק", "ja": "財布" },
+			"plural": { "en": "wallets", "ar": "محافظ", "de": "die Geldbörsen", "sv": "plånböcker", "es": "las carteras", "uk": "гаманці", "he": "ארנקים" },
+			"dual": { "ar": "محفظتان" },
+			"reading": { "ar": "مِحْفَظَة", "ja": "財布[さいふ]" },
+			"dual_reading": { "ar": "مِحْفَظَتَان" },
+			"plural_reading": { "ar": "مَحَافِظ" },
+			"note": "de Geldbörse, Portemonnaie as often"
+		},
+		"purse": {
+			"name": { "en": "purse", "ar": "حقيبة يد", "de": "die Handtasche", "sv": "en handväska", "es": "el bolso", "uk": "сумочка", "he": "תיק יד", "ja": "ハンドバッグ" },
+			"plural": { "en": "purses", "ar": "حقائب يد", "de": "die Handtaschen", "sv": "handväskor", "es": "los bolsos", "uk": "сумочки", "he": "תיקי יד" },
+			"dual": { "ar": "حقيبتا يد" },
+			"reading": { "ar": "حَقِيبَةُ يَد" },
+			"dual_reading": { "ar": "حَقِيبَتَا يَد" },
+			"plural_reading": { "ar": "حَقَائِبُ يَد" },
+			"note": "American purse, a handbag; ar حقيبة يد, a hand bag"
+		},
+		"belt": {
+			"name": { "en": "belt", "ar": "حزام", "de": "der Gürtel", "sv": "ett bälte", "es": "el cinturón", "uk": "ремінь", "he": "חגורה", "ja": "ベルト" },
+			"plural": { "en": "belts", "ar": "أحزمة", "de": "die Gürtel", "sv": "bälten", "es": "los cinturones", "uk": "ремені", "he": "חגורות" },
+			"dual": { "ar": "حزامان" },
+			"reading": { "ar": "حِزَام" },
+			"dual_reading": { "ar": "حِزَامَان" },
+			"plural_reading": { "ar": "أَحْزِمَة" }
+		},
+		"tie": {
+			"name": { "en": "tie", "ar": "ربطة عنق", "de": "die Krawatte", "sv": "en slips", "es": "la corbata", "uk": "краватка", "he": "עניבה", "ja": "ネクタイ" },
+			"plural": { "en": "ties", "ar": "ربطات عنق", "de": "die Krawatten", "sv": "slipsar", "es": "las corbatas", "uk": "краватки", "he": "עניבות" },
+			"dual": { "ar": "ربطتا عنق" },
+			"reading": { "ar": "رَبْطَةُ عُنُق" },
+			"dual_reading": { "ar": "رَبْطَتَا عُنُق" },
+			"plural_reading": { "ar": "رَبَطَاتُ عُنُق" }
+		},
+		"bathrobe": {
+			"name": { "en": "bathrobe", "ar": "رداء حمام", "de": "der Bademantel", "sv": "en morgonrock", "es": "el albornoz", "uk": "халат", "he": "חלוק רחצה", "ja": "バスローブ" },
+			"plural": { "en": "bathrobes", "ar": "أردية حمام", "de": "die Bademäntel", "sv": "morgonrockar", "es": "los albornoces", "uk": "халати", "he": "חלוקי רחצה" },
+			"dual": { "ar": "رداءا حمام" },
+			"reading": { "ar": "رِدَاءُ حَمَّام" },
+			"dual_reading": { "ar": "رِدَاءَا حَمَّام" },
+			"plural_reading": { "ar": "أَرْدِيَةُ حَمَّام" },
+			"note": "ar رداء حمام, روب as often; sv morgonrock, a morning gown, as the robe is called"
+		},
+		"suitcase": {
+			"name": { "en": "suitcase", "ar": "حقيبة سفر", "de": "der Koffer", "sv": "en resväska", "es": "la maleta", "uk": "валіза", "he": "מזוודה", "ja": "スーツケース" },
+			"plural": { "en": "suitcases", "ar": "حقائب سفر", "de": "die Koffer", "sv": "resväskor", "es": "las maletas", "uk": "валізи", "he": "מזוודות" },
+			"dual": { "ar": "حقيبتا سفر" },
+			"reading": { "ar": "حَقِيبَةُ سَفَر" },
+			"dual_reading": { "ar": "حَقِيبَتَا سَفَر" },
+			"plural_reading": { "ar": "حَقَائِبُ سَفَر" }
+		},
+		"walk-in-closet": {
+			"name": { "en": "walk-in closet", "ar": "غرفة ملابس", "de": "der begehbare Kleiderschrank", "sv": "en klädkammare", "es": "el vestidor", "uk": "гардеробна", "he": "חדר ארונות", "ja": "ウォークインクローゼット" },
+			"plural": { "en": "walk-in closets", "ar": "غرف ملابس", "de": "die begehbaren Kleiderschränke", "sv": "klädkammare", "es": "los vestidores", "uk": "гардеробні", "he": "חדרי ארונות" },
+			"dual": { "ar": "غرفتا ملابس" },
+			"reading": { "ar": "غُرْفَةُ مَلَابِس" },
+			"dual_reading": { "ar": "غُرْفَتَا مَلَابِس" },
+			"plural_reading": { "ar": "غُرَفُ مَلَابِس" },
+			"note": "a small room for clothes, walked into, its door open; what is in it is not named here: ar غرفة ملابس, a room for clothes; sv klädkammare, the same for many, a walk-in-closet as often; uk гардеробна, a гардеробна кімната; he חדר ארונות, a room of closets; ja ウォークインクローゼット, as it is sold"
+		},
+		"stool": {
+			"name": { "en": "stool", "ar": "كرسي بلا ظهر", "de": "der Hocker", "sv": "en pall", "es": "el taburete", "uk": "табурет", "he": "שרפרף", "ja": "スツール" },
+			"plural": { "en": "stools", "ar": "كراسي بلا ظهر", "de": "die Hocker", "sv": "pallar", "es": "los taburetes", "uk": "табурети", "he": "שרפרפים" },
+			"dual": { "ar": "كرسيان بلا ظهر" },
+			"reading": { "ar": "كُرْسِيٌّ بِلَا ظَهْر" },
+			"dual_reading": { "ar": "كُرْسِيَّانِ بِلَا ظَهْر" },
+			"plural_reading": { "ar": "كَرَاسِيُّ بِلَا ظَهْر" },
+			"note": "a seat with no back, the dressing table's: ar كرسي بلا ظهر, a chair without a back, مقعد being the street's bench; de Hocker, the same for many"
+		},
+		"alarm-clock": {
+			"name": { "en": "alarm clock", "ar": "منبه", "de": "der Wecker", "sv": "en väckarklocka", "es": "el despertador", "uk": "будильник", "he": "שעון מעורר", "ja": "目覚まし時計" },
+			"plural": { "en": "alarm clocks", "ar": "منبهات", "de": "die Wecker", "sv": "väckarklockor", "es": "los despertadores", "uk": "будильники", "he": "שעונים מעוררים" },
+			"dual": { "ar": "منبهان" },
+			"reading": { "ar": "مُنَبِّه", "ja": "目覚[めざ]まし時計[どけい]" },
+			"dual_reading": { "ar": "مُنَبِّهَان" },
+			"plural_reading": { "ar": "مُنَبِّهَات" }
+		},
+		"slipper": {
+			"name": { "en": "slipper", "ar": "خف", "de": "der Hausschuh", "sv": "en toffel", "es": "la pantufla", "uk": "капець", "he": "נעל בית", "ja": "スリッパ" },
+			"plural": { "en": "slippers", "ar": "أخفاف", "de": "die Hausschuhe", "sv": "tofflor", "es": "las pantuflas", "uk": "капці", "he": "נעלי בית" },
+			"dual": { "ar": "خفان" },
+			"reading": { "ar": "خُفّ" },
+			"dual_reading": { "ar": "خُفَّان" },
+			"plural_reading": { "ar": "أَخْفَاف" },
+			"note": "ar خف, the formal word, شبشب as often; es pantufla, zapatilla as often in Spain, which is a sneaker too"
+		}
+	},
+	"styles": {
+		"basic": {
+			"picture": { "src": "scenes/bedroom/basic.svg", "thumb": "scenes/bedroom/basic.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "walk-in-closet", "d": "M1204 220L1354 206L1530 206L1530 756L1204 756Z", "at": [1442, 460] },
+				{ "thing": "dressing-table", "d": "M20 548L326 548L326 564L303 778L43 778L20 564Z" },
+				{ "thing": "mirror", "d": "M106 214L272 214L272 536L106 536Z" },
+				{ "thing": "necklace", "d": "M216 210L231 203L279 239L285 252L283 286L267 333L256 349L245 333L223 280L217 245Z" },
+				{ "thing": "perfume", "d": "M32 492L42 452L66 452L98 474L101 484L94 518L69 548L39 548L32 541Z" },
+				{ "thing": "jewelry-box", "d": "M108 488L126 478L200 478L218 488L214 541L208 548L118 548L112 541Z" },
+				{ "thing": "watch", "d": "M222 513L268 494L280 494L326 513L326 539L278 551L270 551L222 539Z" },
+				{ "thing": "stool", "d": "M100 668L111 659L141 653L179 652L221 659L232 668L232 804L100 804Z" },
+				{ "thing": "bathrobe", "d": "M1218 604L1226 346L1273 296L1291 296L1338 346L1346 604L1332 704L1232 704Z" },
+				{ "thing": "nightstand", "d": "M332 596L528 596L528 612L520 764L506 780L354 780L340 764L332 612Z" },
+				{ "thing": "lamp", "d": "M332 494L354 408L392 398L396 398L434 408L456 494L416 596L372 596Z" },
+				{ "thing": "wallet", "d": "M352 556L364 544L420 544L436 556L442 566L442 586L436 596L352 596Z" },
+				{ "thing": "phone", "d": "M452 582L458 500L460 498L506 498L508 500L514 582L512 598L454 598Z" },
+				{ "thing": "nightstand", "d": "M992 596L1188 596L1188 612L1180 764L1166 780L1014 780L1000 764L992 612Z" },
+				{ "thing": "lamp", "d": "M1072 494L1094 408L1132 398L1136 398L1174 408L1196 494L1156 596L1112 596Z" },
+				{ "thing": "alarm-clock", "d": "M994 542L1024 536L1052 536L1082 542L1082 590L1072 596L1004 596L994 590Z" },
+				{ "thing": "glasses", "d": "M1080 594L1088 564L1108 550L1162 550L1182 564L1190 594L1187 598L1083 598Z" },
+				{ "thing": "bed", "d": "M540 332L980 332L974 902L954 918L566 918L546 902Z", "at": [760, 878] },
+				{ "thing": "headboard", "d": "M540 360L542 349L557 335L568 332L952 332L963 335L978 349L980 360L980 636L540 636Z" },
+				{ "thing": "pillow", "d": "M566 554L750 554L750 646L566 646Z" },
+				{ "thing": "pillow", "d": "M770 554L954 554L954 646L770 646Z" },
+				{ "thing": "comforter", "d": "M538 762L542 648L978 648L982 762L982 852L938 858L582 858L538 852Z" },
+				{ "thing": "belt", "d": "M582 675L585 672L623 672L694 692L705 698L707 719L701 734L685 754L655 766L638 766L618 759L598 741L582 715Z" },
+				{ "thing": "tie", "d": "M730 696L734 692L745 688L945 704L969 733L965 737L938 755L743 708Z" },
+				{ "thing": "suitcase", "d": "M1208 774L1246 704L1310 704L1348 774L1348 958L1328 975L1228 975L1208 958Z" },
+				{ "thing": "purse", "d": "M224 962L238 876L282 834L300 827L309 829L318 834L362 876L376 962Z" },
+				{ "thing": "slipper", "d": "M598 970L661 940L691 939L716 949L728 962L734 978L734 992L594 992Z" },
+				{ "thing": "slipper", "d": "M748 982L811 952L841 951L866 961L878 974L884 990L884 1004L744 1004Z" }
+			]
+		},
+		"realistic": {
+			"picture": { "src": "scenes/bedroom/realistic.webp", "thumb": "scenes/bedroom/realistic.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "walk-in-closet", "d": "M1132 96L1365 94L1366 470L1352 545L1290 545L1150 507L1132 507Z", "at": [1210, 300] },
+				{ "thing": "bathrobe", "d": "M62 156L88 156L100 190L118 240L125 300L130 360L128 378L112 380L115 470L118 560L100 568L50 568L48 470L45 382L36 380L40 300L50 220L58 190Z" },
+				{ "thing": "mirror", "d": "M1416 207L1530 178L1532 463L1418 422Z" },
+				{ "thing": "bed", "d": "M313 316L792 316L792 420L860 430L960 470L1040 540L1090 620L1062 690L1040 700L432 796L400 796L352 796L320 760L303 640L305 500L313 440Z", "at": [720, 712] },
+				{ "thing": "headboard", "d": "M313 316L792 316L792 440L780 446L330 446L332 500L313 500Z", "at": [550, 330] },
+				{ "thing": "comforter", "d": "M338 438L560 428L800 425L860 432L960 470L1040 540L1090 620L1088 660L1060 664L1000 640L700 680L470 720L370 790L350 800L320 760L303 640L305 560L320 480Z", "at": [640, 600] },
+				{ "thing": "pillow", "d": "M583 352L600 348L775 348L790 360L790 428L770 436L600 440L590 430Z" },
+				{ "thing": "pillow", "d": "M366 358L380 352L560 352L595 360L596 420L585 440L380 448L368 440Z" },
+				{ "thing": "belt", "d": "M622 500L650 486L700 484L722 492L722 520L700 540L660 548L630 546L620 530Z" },
+				{ "thing": "tie", "d": "M768 472L818 472L818 562L768 562Z" },
+				{ "thing": "nightstand", "d": "M130 424L320 424L320 460L312 615L132 615L130 460Z", "at": [225, 520] },
+				{ "thing": "lamp", "d": "M180 294L248 294L258 350L240 356L242 400L232 420L214 428L196 420L186 400L190 356L170 350Z" },
+				{ "thing": "phone", "d": "M130 414L180 414L180 462L130 462Z" },
+				{ "thing": "glasses", "d": "M180 410L230 410L230 458L180 458Z" },
+				{ "thing": "wallet", "d": "M230 410L278 410L278 458L230 458Z" },
+				{ "thing": "watch", "d": "M278 404L326 404L326 456L278 456Z" },
+				{ "thing": "nightstand", "d": "M800 392L812 386L966 386L987 400L987 416L926 424L926 476L910 476L905 455L860 432L800 425Z" },
+				{ "thing": "lamp", "d": "M812 288L872 288L878 350L862 356L864 380L856 394L830 394L822 380L824 356L806 350Z" },
+				{ "thing": "alarm-clock", "d": "M878 350L936 350L936 398L878 398Z" },
+				{ "thing": "necklace", "d": "M856 386L908 386L908 434L856 434Z", "at": [880, 398] },
+				{ "thing": "purse", "d": "M958 392L978 390L985 420L1000 440L1002 490L990 496L950 496L944 480L948 440L958 425Z" },
+				{ "thing": "suitcase", "d": "M1060 374L1106 374L1112 382L1122 390L1122 505L1110 514L1094 514L1060 505L1048 505L1044 495L1045 390L1052 382Z" },
+				{ "thing": "dressing-table", "d": "M1321 462L1340 454L1500 452L1532 488L1532 522L1528 770L1505 772L1500 560L1440 566L1436 778L1410 778L1408 530L1350 512L1346 690L1326 690L1322 500Z", "at": [1470, 500] },
+				{ "thing": "perfume", "d": "M1372 412L1420 412L1420 472L1372 472Z" },
+				{ "thing": "jewelry-box", "d": "M1420 448L1497 448L1497 500L1420 500Z" },
+				{ "thing": "stool", "d": "M1292 575L1310 558L1360 550L1420 552L1455 565L1460 600L1462 725L1450 732L1372 746L1350 746L1310 712L1294 712L1292 612Z", "at": [1375, 590] },
+				{ "thing": "slipper", "d": "M176 700L185 670L210 652L235 645L246 650L244 690L236 722L180 724Z" },
+				{ "thing": "slipper", "d": "M232 722L236 690L248 650L262 643L285 645L296 665L296 710L285 724Z" }
+			]
+		},
+		"ghibli": {
+			"picture": { "src": "scenes/bedroom/ghibli.webp", "thumb": "scenes/bedroom/ghibli.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "walk-in-closet", "d": "M1103 124L1360 92L1374 94L1374 470L1352 560L1295 550L1130 530L1103 528Z", "at": [1190, 300] },
+				{ "thing": "bathrobe", "d": "M55 155L88 155L98 190L115 240L122 300L129 370L128 390L112 392L115 480L118 570L100 584L46 584L44 480L40 400L32 396L36 320L46 230L52 190Z" },
+				{ "thing": "mirror", "d": "M1414 204L1532 176L1534 470L1416 432Z" },
+				{ "thing": "bed", "d": "M298 319L782 319L782 420L870 462L960 500L1040 560L1095 640L1100 694L1069 714L1041 714L428 819L393 822L340 818L300 700L290 620L298 520Z", "at": [729, 734] },
+				{ "thing": "headboard", "d": "M298 319L782 319L782 444L770 450L319 450L319 520L298 520Z", "at": [540, 333] },
+				{ "thing": "comforter", "d": "M319 446L560 438L780 434L870 462L960 500L1040 560L1095 640L1100 694L1060 690L1041 662L700 705L470 742L428 752L400 800L380 820L340 815L300 700L290 620L300 520Z", "at": [640, 620] },
+				{ "thing": "pillow", "d": "M574 356L590 350L770 350L786 362L786 428L770 438L600 440L586 432Z" },
+				{ "thing": "pillow", "d": "M358 362L372 354L560 354L588 362L590 430L578 450L372 456L360 446Z" },
+				{ "thing": "belt", "d": "M608 512L630 500L690 494L714 500L714 530L690 552L660 562L626 560L608 544Z" },
+				{ "thing": "tie", "d": "M758 482L808 482L808 586L758 586Z" },
+				{ "thing": "nightstand", "d": "M126 434L320 434L320 470L310 635L132 635L126 470Z", "at": [222, 520] },
+				{ "thing": "lamp", "d": "M170 294L250 294L260 354L242 360L242 410L232 432L212 438L192 432L184 410L186 360L162 354Z" },
+				{ "thing": "phone", "d": "M126 428L176 428L176 476L126 476Z" },
+				{ "thing": "glasses", "d": "M176 420L228 420L228 468L176 468Z" },
+				{ "thing": "wallet", "d": "M228 420L278 420L278 468L228 468Z" },
+				{ "thing": "watch", "d": "M278 416L326 416L326 464L278 464Z" },
+				{ "thing": "nightstand", "d": "M786 400L800 392L960 392L992 402L990 425L968 432L966 456L924 460L924 486L908 486L900 488L860 470L786 436Z" },
+				{ "thing": "lamp", "d": "M802 288L870 288L876 336L858 342L860 380L850 402L820 402L812 380L816 342L794 336Z" },
+				{ "thing": "alarm-clock", "d": "M874 354L934 354L934 402L874 402Z" },
+				{ "thing": "necklace", "d": "M848 400L902 400L902 448L848 448Z", "at": [874, 410] },
+				{ "thing": "purse", "d": "M968 398L978 398L990 430L1003 460L1008 505L990 512L950 512L944 495L950 450L962 420Z" },
+				{ "thing": "suitcase", "d": "M1056 382L1092 382L1098 392L1108 396L1112 410L1112 520L1104 533L1088 533L1060 522L1046 525L1032 515L1030 410L1036 396L1050 392Z" },
+				{ "thing": "dressing-table", "d": "M1324 470L1340 462L1500 460L1536 500L1536 536L1532 800L1512 802L1508 580L1442 586L1440 810L1416 810L1414 540L1356 520L1354 710L1328 710L1324 510Z", "at": [1470, 510] },
+				{ "thing": "perfume", "d": "M1374 422L1422 422L1422 486L1374 486Z" },
+				{ "thing": "jewelry-box", "d": "M1426 458L1512 458L1512 514L1426 514Z" },
+				{ "thing": "stool", "d": "M1278 598L1295 580L1350 570L1420 572L1455 585L1463 615L1458 650L1472 752L1460 760L1372 770L1350 770L1300 740L1282 738L1290 660L1278 635Z", "at": [1370, 600] },
+				{ "thing": "slipper", "d": "M168 725L175 700L195 682L210 670L232 663L240 668L242 690L230 710L222 744L175 745Z" },
+				{ "thing": "slipper", "d": "M220 745L222 720L232 690L250 672L268 664L282 668L284 700L278 730L262 750L230 750Z" }
+			]
+		}
+	}
+}

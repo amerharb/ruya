@@ -6,148 +6,216 @@
 			"name": { "en": "pumpkin", "ar": "يقطينة", "de": "der Kürbis", "sv": "en pumpa", "es": "la calabaza", "uk": "гарбуз", "he": "דלעת", "ja": "かぼちゃ" },
 			"plural": { "en": "pumpkins", "ar": "يقطين", "de": "die Kürbisse", "sv": "pumpor", "es": "las calabazas", "uk": "гарбузи", "he": "דלועים" },
 			"dual": { "ar": "يقطينتان" },
+			"reading": { "ar": "يَقْطِينَة" },
+			"dual_reading": { "ar": "يَقْطِينَتَان" },
+			"plural_reading": { "ar": "يَقْطِين" },
 			"note": "ar يقطين, as printed, قرع as often; he דלועים, the plural the Academy gives; ja かぼちゃ, as it is usually written"
 		},
 		"cabbage": {
 			"name": { "en": "cabbage", "ar": "ملفوفة", "de": "der Kohlkopf", "sv": "ett kålhuvud", "es": "el repollo", "uk": "капуста", "he": "כרוב", "ja": "キャベツ" },
 			"plural": { "en": "cabbages", "ar": "ملفوف", "de": "die Kohlköpfe", "sv": "kålhuvuden", "es": "los repollos", "uk": "капусти", "he": "כרובים" },
 			"dual": { "ar": "ملفوفتان" },
+			"reading": { "ar": "مَلْفُوفَة" },
+			"dual_reading": { "ar": "مَلْفُوفَتَان" },
+			"plural_reading": { "ar": "مَلْفُوف" },
 			"note": "a head of cabbage: de Kohlkopf and sv kålhuvud, as Kohl and kål are the vegetable; es repollo, the round one; ar ملفوف, as in the Levant and print, كرنب in Egypt"
 		},
 		"eggplant": {
 			"name": { "en": "eggplant", "ar": "باذنجانة", "de": "die Aubergine", "sv": "en aubergine", "es": "la berenjena", "uk": "баклажан", "he": "חציל", "ja": "なす" },
 			"plural": { "en": "eggplants", "ar": "باذنجان", "de": "die Auberginen", "sv": "auberginer", "es": "las berenjenas", "uk": "баклажани", "he": "חצילים" },
 			"dual": { "ar": "باذنجانتان" },
+			"reading": { "ar": "بَاذِنْجَانَة" },
+			"dual_reading": { "ar": "بَاذِنْجَانَتَان" },
+			"plural_reading": { "ar": "بَاذِنْجَان" },
 			"note": "American eggplant, British aubergine; ja なす, as it is usually written"
 		},
 		"cauliflower": {
 			"name": { "en": "cauliflower", "ar": "قرنبيطة", "de": "der Blumenkohl", "sv": "en blomkål", "es": "la coliflor", "uk": "цвітна капуста", "he": "כרובית", "ja": "カリフラワー" },
 			"plural": { "en": "cauliflowers", "ar": "قرنبيط", "de": "die Blumenkohle", "sv": "blomkål", "es": "las coliflores", "uk": "цвітна капуста", "he": "כרוביות" },
 			"dual": { "ar": "قرنبيطتان" },
+			"reading": { "ar": "قَرْنَبِيطَة" },
+			"dual_reading": { "ar": "قَرْنَبِيطَتَان" },
+			"plural_reading": { "ar": "قَرْنَبِيط" },
 			"note": "sv blomkål and uk цвітна капуста are the same for many"
 		},
 		"broccoli": {
 			"name": { "en": "broccoli", "ar": "بروكلي", "de": "der Brokkoli", "sv": "en broccoli", "es": "el brócoli", "uk": "броколі", "he": "ברוקולי", "ja": "ブロッコリー" },
 			"plural": { "en": "broccoli", "ar": "بروكلي", "de": "die Brokkoli", "sv": "broccoli", "es": "los brócolis", "uk": "броколі", "he": "ברוקולי" },
 			"dual": { "ar": "رأسا بروكلي" },
+			"reading": { "ar": "بُرُوكْلِي" },
+			"dual_reading": { "ar": "رَأْسَا بُرُوكْلِي" },
+			"plural_reading": { "ar": "بُرُوكْلِي" },
 			"note": "the same for many but in Spanish; ar counts heads, رأسا بروكلي; de die Brokkolis as right"
 		},
 		"corn": {
 			"name": { "en": "corn", "ar": "كوز ذرة", "de": "der Maiskolben", "sv": "en majskolv", "es": "la mazorca", "uk": "качан кукурудзи", "he": "קלח תירס", "ja": "とうもろこし" },
 			"plural": { "en": "corn", "ar": "أكواز ذرة", "de": "die Maiskolben", "sv": "majskolvar", "es": "las mazorcas", "uk": "качани кукурудзи", "he": "קלחי תירס" },
 			"dual": { "ar": "كوزا ذرة" },
+			"reading": { "ar": "كُوزُ ذُرَة" },
+			"dual_reading": { "ar": "كُوزَا ذُرَة" },
+			"plural_reading": { "ar": "أَكْوَازُ ذُرَة" },
 			"note": "ears of corn: corn is said of one or many, an ear of corn in full; de Maiskolben, sv majskolv, es mazorca, ar كوز, uk качан and he קלח name the cob, the grain being Mais, majs, maíz, ذرة, кукурудза and תירס"
 		},
 		"artichoke": {
 			"name": { "en": "artichoke", "ar": "خرشوفة", "de": "die Artischocke", "sv": "en kronärtskocka", "es": "la alcachofa", "uk": "артишок", "he": "ארטישוק", "ja": "アーティチョーク" },
 			"plural": { "en": "artichokes", "ar": "خرشوف", "de": "die Artischocken", "sv": "kronärtskockor", "es": "las alcachofas", "uk": "артишоки", "he": "ארטישוקים" },
 			"dual": { "ar": "خرشوفتان" },
+			"reading": { "ar": "خُرْشُوفَة" },
+			"dual_reading": { "ar": "خُرْشُوفَتَان" },
+			"plural_reading": { "ar": "خُرْشُوف" },
 			"note": "ar خرشوف, and أرضي شوكي in print as often"
 		},
 		"lettuce": {
 			"name": { "en": "lettuce", "ar": "خسة", "de": "der Kopfsalat", "sv": "ett salladshuvud", "es": "la lechuga", "uk": "салат", "he": "חסה", "ja": "レタス" },
 			"plural": { "en": "lettuces", "ar": "خس", "de": "die Kopfsalate", "sv": "salladshuvuden", "es": "las lechugas", "uk": "салати", "he": "חסות" },
 			"dual": { "ar": "خستان" },
+			"reading": { "ar": "خَسَّة" },
+			"dual_reading": { "ar": "خَسَّتَان" },
+			"plural_reading": { "ar": "خَسّ" },
 			"note": "a head of lettuce: de Kopfsalat and sv salladshuvud, as Salat and sallad are the dish too; uk салат is both"
 		},
 		"tomato": {
 			"name": { "en": "tomato", "ar": "طماطمة", "de": "die Tomate", "sv": "en tomat", "es": "el tomate", "uk": "помідор", "he": "עגבנייה", "ja": "トマト" },
 			"plural": { "en": "tomatoes", "ar": "طماطم", "de": "die Tomaten", "sv": "tomater", "es": "los tomates", "uk": "помідори", "he": "עגבניות" },
 			"dual": { "ar": "طماطمتان" },
+			"reading": { "ar": "طَمَاطِمَة" },
+			"dual_reading": { "ar": "طَمَاطِمَتَان" },
+			"plural_reading": { "ar": "طَمَاطِم" },
 			"note": "ar طماطم, بندورة in the Levant; uk помідор, томат as right"
 		},
 		"cucumber": {
 			"name": { "en": "cucumber", "ar": "خيارة", "de": "die Gurke", "sv": "en gurka", "es": "el pepino", "uk": "огірок", "he": "מלפפון", "ja": "きゅうり" },
 			"plural": { "en": "cucumbers", "ar": "خيار", "de": "die Gurken", "sv": "gurkor", "es": "los pepinos", "uk": "огірки", "he": "מלפפונים" },
 			"dual": { "ar": "خيارتان" },
+			"reading": { "ar": "خِيَارَة" },
+			"dual_reading": { "ar": "خِيَارَتَان" },
+			"plural_reading": { "ar": "خِيَار" },
 			"note": "ja きゅうり, as it is usually written"
 		},
 		"carrot": {
 			"name": { "en": "carrot", "ar": "جزرة", "de": "die Karotte", "sv": "en morot", "es": "la zanahoria", "uk": "морква", "he": "גזר", "ja": "人参" },
 			"plural": { "en": "carrots", "ar": "جزر", "de": "die Karotten", "sv": "morötter", "es": "las zanahorias", "uk": "морква", "he": "גזרים" },
 			"dual": { "ar": "جزرتان" },
-			"reading": { "ja": "人参[にんじん]" },
+			"reading": { "ar": "جَزَرَة", "ja": "人参[にんじん]" },
+			"dual_reading": { "ar": "جَزَرَتَان" },
+			"plural_reading": { "ar": "جَزَر" },
 			"note": "de Karotte, Möhre as often; uk морква, the roots together, for many as for one; ja 人参, にんじん as often"
 		},
 		"potato": {
 			"name": { "en": "potato", "ar": "بطاطس", "de": "die Kartoffel", "sv": "en potatis", "es": "la patata", "uk": "картопля", "he": "תפוח אדמה", "ja": "じゃがいも" },
 			"plural": { "en": "potatoes", "ar": "بطاطس", "de": "die Kartoffeln", "sv": "potatisar", "es": "las patatas", "uk": "картопля", "he": "תפוחי אדמה" },
 			"dual": { "ar": "حبتا بطاطس" },
+			"reading": { "ar": "بَطَاطِس" },
+			"dual_reading": { "ar": "حَبَّتَا بَطَاطِس" },
+			"plural_reading": { "ar": "بَطَاطِس" },
 			"note": "ar بطاطس, as in Egypt, the Gulf and print, بطاطا in the Levant; es patata, as in Spain, papa in Latin America; uk картопля, the potatoes together, one being картоплина"
 		},
 		"bell-pepper": {
 			"name": { "en": "bell pepper", "ar": "فلفل حلو", "de": "die Paprika", "sv": "en paprika", "es": "el pimiento", "uk": "солодкий перець", "he": "פלפל", "ja": "パプリカ" },
 			"plural": { "en": "bell peppers", "ar": "فلفل حلو", "de": "die Paprika", "sv": "paprikor", "es": "los pimientos", "uk": "солодкі перці", "he": "פלפלים" },
 			"dual": { "ar": "حبتا فلفل حلو" },
+			"reading": { "ar": "فُلْفُلٌ حُلْو" },
+			"dual_reading": { "ar": "حَبَّتَا فُلْفُلٍ حُلْو" },
+			"plural_reading": { "ar": "فُلْفُلٌ حُلْو" },
 			"note": "the sweet, blocky one; ar فلفل حلو, فليفلة in the Levant and فلفل رومي in Egypt; de die Paprika for many as for one, Paprikas as often; he פלפל, as the sweet one is called; ja パプリカ, the big red and yellow ones, as ピーマン is the small green one"
 		},
 		"zucchini": {
 			"name": { "en": "zucchini", "ar": "كوسا", "de": "die Zucchini", "sv": "en zucchini", "es": "el calabacín", "uk": "кабачок", "he": "קישוא", "ja": "ズッキーニ" },
 			"plural": { "en": "zucchini", "ar": "كوسا", "de": "die Zucchini", "sv": "zucchinier", "es": "los calabacines", "uk": "кабачки", "he": "קישואים" },
 			"dual": { "ar": "حبتا كوسا" },
+			"reading": { "ar": "كُوسَا" },
+			"dual_reading": { "ar": "حَبَّتَا كُوسَا" },
+			"plural_reading": { "ar": "كُوسَا" },
 			"note": "American zucchini, the same for many, British courgette; ar كوسا, كوسة in Egypt; sv zucchini, squash as often"
 		},
 		"onion": {
 			"name": { "en": "onion", "ar": "بصلة", "de": "die Zwiebel", "sv": "en lök", "es": "la cebolla", "uk": "цибуля", "he": "בצל", "ja": "玉ねぎ" },
 			"plural": { "en": "onions", "ar": "بصل", "de": "die Zwiebeln", "sv": "lökar", "es": "las cebollas", "uk": "цибулі", "he": "בצלים" },
 			"dual": { "ar": "بصلتان" },
-			"reading": { "ja": "玉[たま]ねぎ" },
+			"reading": { "ar": "بَصَلَة", "ja": "玉[たま]ねぎ" },
+			"dual_reading": { "ar": "بَصَلَتَان" },
+			"plural_reading": { "ar": "بَصَل" },
 			"note": "sv lök, gul lök in full; uk цибуля, one bulb a цибулина; ja 玉ねぎ, as it is usually written"
 		},
 		"sweet-potato": {
 			"name": { "en": "sweet potato", "ar": "بطاطا حلوة", "de": "die Süßkartoffel", "sv": "en sötpotatis", "es": "el boniato", "uk": "батат", "he": "בטטה", "ja": "さつまいも" },
 			"plural": { "en": "sweet potatoes", "ar": "بطاطا حلوة", "de": "die Süßkartoffeln", "sv": "sötpotatisar", "es": "los boniatos", "uk": "батати", "he": "בטטות" },
 			"dual": { "ar": "حبتا بطاطا حلوة" },
+			"reading": { "ar": "بَطَاطَا حُلْوَة" },
+			"dual_reading": { "ar": "حَبَّتَا بَطَاطَا حُلْوَة" },
+			"plural_reading": { "ar": "بَطَاطَا حُلْوَة" },
 			"note": "ar بطاطا حلوة, بطاطا alone in Egypt; es boniato, as in Spain, batata as often; ja さつまいも, as it is usually written"
 		},
 		"radish": {
 			"name": { "en": "radish", "ar": "فجلة", "de": "das Radieschen", "sv": "en rädisa", "es": "el rábano", "uk": "редиска", "he": "צנונית", "ja": "ラディッシュ" },
 			"plural": { "en": "radishes", "ar": "فجل", "de": "die Radieschen", "sv": "rädisor", "es": "los rábanos", "uk": "редиски", "he": "צנוניות" },
 			"dual": { "ar": "فجلتان" },
+			"reading": { "ar": "فُجْلَة" },
+			"dual_reading": { "ar": "فُجْلَتَان" },
+			"plural_reading": { "ar": "فُجْل" },
 			"note": "the small red one: de Radieschen, as Rettich is the big one; ja ラディッシュ, 二十日大根 as often"
 		},
 		"pea": {
 			"name": { "en": "pea", "ar": "بازلاء", "de": "die Erbse", "sv": "en ärta", "es": "el guisante", "uk": "горох", "he": "אפונה", "ja": "えんどう豆" },
 			"plural": { "en": "peas", "ar": "بازلاء", "de": "die Erbsen", "sv": "ärtor", "es": "los guisantes", "uk": "горох", "he": "אפונים" },
 			"dual": { "ar": "حبتا بازلاء" },
-			"reading": { "ja": "えんどう豆[まめ]" },
+			"reading": { "ar": "بَازِلَّاء", "ja": "えんどう豆[まめ]" },
+			"dual_reading": { "ar": "حَبَّتَا بَازِلَّاء" },
+			"plural_reading": { "ar": "بَازِلَّاء" },
 			"note": "peas in the pod; ar بازلاء, بسلة in Egypt and بازيلا in the Levant; es guisante, as in Spain, arveja in much of Latin America; uk горох, the peas together; he אפונים, the plural the dictionaries give"
 		},
 		"mushroom": {
 			"name": { "en": "mushroom", "ar": "فطر", "de": "der Pilz", "sv": "en svamp", "es": "el champiñón", "uk": "гриб", "he": "פטרייה", "ja": "きのこ" },
 			"plural": { "en": "mushrooms", "ar": "فطر", "de": "die Pilze", "sv": "svampar", "es": "los champiñones", "uk": "гриби", "he": "פטריות" },
 			"dual": { "ar": "حبتا فطر" },
+			"reading": { "ar": "فُطْر" },
+			"dual_reading": { "ar": "حَبَّتَا فُطْر" },
+			"plural_reading": { "ar": "فُطْر" },
 			"note": "the button mushroom sold in shops: es champiñón, its name in Spain, seta being one from the woods; de Pilz and sv svamp are any mushroom, Champignon and champinjon this one; ar فطر, عيش الغراب in Egypt; ja きのこ, as マッシュルーム is this kind"
 		},
 		"chili-pepper": {
 			"name": { "en": "chili pepper", "ar": "فلفل حار", "de": "die Chilischote", "sv": "en chili", "es": "la guindilla", "uk": "перець чилі", "he": "פלפל חריף", "ja": "唐辛子" },
 			"plural": { "en": "chili peppers", "ar": "فلفل حار", "de": "die Chilischoten", "sv": "chili", "es": "las guindillas", "uk": "перці чилі", "he": "פלפלים חריפים" },
 			"dual": { "ar": "حبتا فلفل حار" },
-			"reading": { "ja": "唐辛子[とうがらし]" },
+			"reading": { "ar": "فُلْفُلٌ حَارّ", "ja": "唐辛子[とうがらし]" },
+			"dual_reading": { "ar": "حَبَّتَا فُلْفُلٍ حَارّ" },
+			"plural_reading": { "ar": "فُلْفُلٌ حَارّ" },
 			"note": "American chili, British chilli; es guindilla, as in Spain, chile in Mexico; sv chili, the same for many"
 		},
 		"asparagus": {
 			"name": { "en": "asparagus", "ar": "هليون", "de": "der Spargel", "sv": "en sparris", "es": "el espárrago", "uk": "спаржа", "he": "אספרגוס", "ja": "アスパラガス" },
 			"plural": { "en": "asparagus", "ar": "هليون", "de": "die Spargel", "sv": "sparrisar", "es": "los espárragos", "uk": "спаржа", "he": "אספרגוסים" },
 			"dual": { "ar": "عودا هليون" },
+			"reading": { "ar": "هِلْيَوْن" },
+			"dual_reading": { "ar": "عُودَا هِلْيَوْن" },
+			"plural_reading": { "ar": "هِلْيَوْن" },
 			"note": "the same for many in English, a spear being one; ar counts the spears, عودا هليون; uk спаржа, the spears together"
 		},
 		"garlic": {
 			"name": { "en": "garlic", "ar": "ثوم", "de": "der Knoblauch", "sv": "en vitlök", "es": "el ajo", "uk": "часник", "he": "שום", "ja": "にんにく" },
 			"plural": { "en": "garlic", "ar": "ثوم", "de": "die Knoblauchknollen", "sv": "vitlökar", "es": "los ajos", "uk": "часник", "he": "שום" },
 			"dual": { "ar": "رأسا ثوم" },
+			"reading": { "ar": "ثُوم" },
+			"dual_reading": { "ar": "رَأْسَا ثُوم" },
+			"plural_reading": { "ar": "ثُوم" },
 			"note": "heads of garlic: garlic is said of one or many, a head of garlic in full; ar counts the heads, رأسا ثوم; de Knoblauch, its bulbs Knoblauchknollen; uk часник and he שום are the same for many; ja にんにく, as it is usually written"
 		},
 		"okra": {
 			"name": { "en": "okra", "ar": "بامية", "de": "die Okra", "sv": "en okra", "es": "la okra", "uk": "бамія", "he": "במיה", "ja": "オクラ" },
 			"plural": { "en": "okra", "ar": "بامية", "de": "die Okras", "sv": "okra", "es": "las okras", "uk": "бамія", "he": "במיה" },
 			"dual": { "ar": "حبتا بامية" },
+			"reading": { "ar": "بَامِيَة" },
+			"dual_reading": { "ar": "حَبَّتَا بَامِيَة" },
+			"plural_reading": { "ar": "بَامِيَة" },
 			"note": "the same for many in English, Swedish, Arabic, Ukrainian and Hebrew; es okra, quingombó as right"
 		},
 		"beet": {
 			"name": { "en": "beet", "ar": "شمندرة", "de": "die Rote Bete", "sv": "en rödbeta", "es": "la remolacha", "uk": "буряк", "he": "סלק", "ja": "ビーツ" },
 			"plural": { "en": "beets", "ar": "شمندر", "de": "die Roten Beten", "sv": "rödbetor", "es": "las remolachas", "uk": "буряки", "he": "סלקים" },
 			"dual": { "ar": "شمندرتان" },
+			"reading": { "ar": "شَمَنْدَرَة" },
+			"dual_reading": { "ar": "شَمَنْدَرَتَان" },
+			"plural_reading": { "ar": "شَمَنْدَر" },
 			"note": "American beet, British beetroot; de Rote Bete, Rote Rübe in the south; ar شمندر, as in the Levant and print, بنجر in Egypt"
 		}
 	},

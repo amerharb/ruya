@@ -6,109 +6,154 @@
 			"name": { "en": "window", "ar": "نافذة", "de": "das Fenster", "sv": "ett fönster", "es": "la ventana", "uk": "вікно", "he": "חלון", "ja": "窓" },
 			"plural": { "en": "windows", "ar": "نوافذ", "de": "die Fenster", "sv": "fönster", "es": "las ventanas", "uk": "вікна", "he": "חלונות" },
 			"dual": { "ar": "نافذتان" },
-			"reading": { "ja": "窓[まど]" }
+			"reading": { "ar": "نَافِذَة", "ja": "窓[まど]" },
+			"dual_reading": { "ar": "نَافِذَتَان" },
+			"plural_reading": { "ar": "نَوَافِذ" }
 		},
 		"cabinet": {
 			"name": { "en": "cabinet", "ar": "خزانة", "de": "der Schrank", "sv": "ett skåp", "es": "el armario", "uk": "шафа", "he": "ארון", "ja": "戸棚" },
 			"plural": { "en": "cabinets", "ar": "خزائن", "de": "die Schränke", "sv": "skåp", "es": "los armarios", "uk": "шафи", "he": "ארונות" },
 			"dual": { "ar": "خزانتان" },
-			"reading": { "ja": "戸棚[とだな]" },
+			"reading": { "ar": "خِزَانَة", "ja": "戸棚[とだな]" },
+			"dual_reading": { "ar": "خِزَانَتَان" },
+			"plural_reading": { "ar": "خَزَائِن" },
 			"note": "a wall cabinet; American cabinet, where British English says cupboard"
 		},
 		"frying-pan": {
 			"name": { "en": "frying pan", "ar": "مقلاة", "de": "die Pfanne", "sv": "en stekpanna", "es": "la sartén", "uk": "сковорода", "he": "מחבת", "ja": "フライパン" },
 			"plural": { "en": "frying pans", "ar": "مقالي", "de": "die Pfannen", "sv": "stekpannor", "es": "las sartenes", "uk": "сковороди", "he": "מחבתות" },
-			"dual": { "ar": "مقلاتان" }
+			"dual": { "ar": "مقلاتان" },
+			"reading": { "ar": "مِقْلَاة" },
+			"dual_reading": { "ar": "مِقْلَاتَان" },
+			"plural_reading": { "ar": "مَقَالِي" }
 		},
 		"clock": {
 			"name": { "en": "clock", "ar": "ساعة", "de": "die Uhr", "sv": "en klocka", "es": "el reloj", "uk": "годинник", "he": "שעון", "ja": "時計" },
 			"plural": { "en": "clocks", "ar": "ساعات", "de": "die Uhren", "sv": "klockor", "es": "los relojes", "uk": "годинники", "he": "שעונים" },
 			"dual": { "ar": "ساعتان" },
-			"reading": { "ja": "時計[とけい]" }
+			"reading": { "ar": "سَاعَة", "ja": "時計[とけい]" },
+			"dual_reading": { "ar": "سَاعَتَان" },
+			"plural_reading": { "ar": "سَاعَات" }
 		},
 		"fridge": {
 			"name": { "en": "fridge", "ar": "ثلاجة", "de": "der Kühlschrank", "sv": "ett kylskåp", "es": "la nevera", "uk": "холодильник", "he": "מקרר", "ja": "冷蔵庫" },
 			"plural": { "en": "fridges", "ar": "ثلاجات", "de": "die Kühlschränke", "sv": "kylskåp", "es": "las neveras", "uk": "холодильники", "he": "מקררים" },
 			"dual": { "ar": "ثلاجتان" },
-			"reading": { "ja": "冷蔵庫[れいぞうこ]" },
+			"reading": { "ar": "ثَلَّاجَة", "ja": "冷蔵庫[れいぞうこ]" },
+			"dual_reading": { "ar": "ثَلَّاجَتَان" },
+			"plural_reading": { "ar": "ثَلَّاجَات" },
 			"note": "es: nevera, the everyday word in Spain; refrigerador is Latin American"
 		},
 		"stove": {
 			"name": { "en": "stove", "ar": "موقد", "de": "der Herd", "sv": "en spis", "es": "la cocina", "uk": "плита", "he": "כיריים", "ja": "コンロ" },
 			"plural": { "en": "stoves", "ar": "مواقد", "de": "die Herde", "sv": "spisar", "es": "las cocinas", "uk": "плити", "he": "כיריים" },
 			"dual": { "ar": "موقدان" },
+			"reading": { "ar": "مَوْقِد" },
+			"dual_reading": { "ar": "مَوْقِدَان" },
+			"plural_reading": { "ar": "مَوَاقِد" },
 			"note": "es: in Spain la cocina is both the room and the cooker, as here; he כיריים is a pair in form, and the same for many"
 		},
 		"sink": {
 			"name": { "en": "sink", "ar": "حوض", "de": "die Spüle", "sv": "en diskho", "es": "el fregadero", "uk": "мийка", "he": "כיור", "ja": "シンク" },
 			"plural": { "en": "sinks", "ar": "أحواض", "de": "die Spülen", "sv": "diskhoar", "es": "los fregaderos", "uk": "мийки", "he": "כיורים" },
 			"dual": { "ar": "حوضان" },
+			"reading": { "ar": "حَوْض" },
+			"dual_reading": { "ar": "حَوْضَان" },
+			"plural_reading": { "ar": "أَحْوَاض" },
 			"note": "ar: حوض, the kitchen sink; مغسلة is more the washbasin"
 		},
 		"faucet": {
 			"name": { "en": "faucet", "ar": "صنبور", "de": "der Wasserhahn", "sv": "en kran", "es": "el grifo", "uk": "кран", "he": "ברז", "ja": "蛇口" },
 			"plural": { "en": "faucets", "ar": "صنابير", "de": "die Wasserhähne", "sv": "kranar", "es": "los grifos", "uk": "крани", "he": "ברזים" },
 			"dual": { "ar": "صنبوران" },
-			"reading": { "ja": "蛇口[じゃぐち]" },
+			"reading": { "ar": "صُنْبُور", "ja": "蛇口[じゃぐち]" },
+			"dual_reading": { "ar": "صُنْبُورَان" },
+			"plural_reading": { "ar": "صَنَابِير" },
 			"note": "American faucet, where British English says tap"
 		},
 		"pot": {
 			"name": { "en": "pot", "ar": "قدر", "de": "der Topf", "sv": "en gryta", "es": "la olla", "uk": "каструля", "he": "סיר", "ja": "鍋" },
 			"plural": { "en": "pots", "ar": "قدور", "de": "die Töpfe", "sv": "grytor", "es": "las ollas", "uk": "каструлі", "he": "סירים" },
 			"dual": { "ar": "قدران" },
-			"reading": { "ja": "鍋[なべ]" },
+			"reading": { "ar": "قِدْر", "ja": "鍋[なべ]" },
+			"dual_reading": { "ar": "قِدْرَان" },
+			"plural_reading": { "ar": "قُدُور" },
 			"note": "two handles, so a pot (gryta, olla), not a saucepan with one long handle (kastrull, cazo); ja 鍋, 両手鍋 in full"
 		},
 		"kettle": {
 			"name": { "en": "kettle", "ar": "غلاية", "de": "der Wasserkocher", "sv": "en vattenkokare", "es": "el hervidor", "uk": "чайник", "he": "קומקום", "ja": "電気ケトル" },
 			"plural": { "en": "kettles", "ar": "غلايات", "de": "die Wasserkocher", "sv": "vattenkokare", "es": "los hervidores", "uk": "чайники", "he": "קומקומים" },
 			"dual": { "ar": "غلايتان" },
-			"reading": { "ja": "電気[でんき]ケトル" },
+			"reading": { "ar": "غَلَّايَة", "ja": "電気[でんき]ケトル" },
+			"dual_reading": { "ar": "غَلَّايَتَان" },
+			"plural_reading": { "ar": "غَلَّايَات" },
 			"note": "electric, on the counter: Wasserkocher, vattenkokare and hervidor are the electric words, as is ja 電気ケトル; やかん goes on the stove"
 		},
 		"table": {
 			"name": { "en": "table", "ar": "طاولة", "de": "der Tisch", "sv": "ett bord", "es": "la mesa", "uk": "стіл", "he": "שולחן", "ja": "テーブル" },
 			"plural": { "en": "tables", "ar": "طاولات", "de": "die Tische", "sv": "bord", "es": "las mesas", "uk": "столи", "he": "שולחנות" },
-			"dual": { "ar": "طاولتان" }
+			"dual": { "ar": "طاولتان" },
+			"reading": { "ar": "طَاوِلَة" },
+			"dual_reading": { "ar": "طَاوِلَتَان" },
+			"plural_reading": { "ar": "طَاوِلَات" }
 		},
 		"chair": {
 			"name": { "en": "chair", "ar": "كرسي", "de": "der Stuhl", "sv": "en stol", "es": "la silla", "uk": "стілець", "he": "כיסא", "ja": "椅子" },
 			"plural": { "en": "chairs", "ar": "كراسي", "de": "die Stühle", "sv": "stolar", "es": "las sillas", "uk": "стільці", "he": "כיסאות" },
 			"dual": { "ar": "كرسيان" },
-			"reading": { "ja": "椅子[いす]" }
+			"reading": { "ar": "كُرْسِيّ", "ja": "椅子[いす]" },
+			"dual_reading": { "ar": "كُرْسِيَّان" },
+			"plural_reading": { "ar": "كَرَاسِيّ" }
 		},
 		"plate": {
 			"name": { "en": "plate", "ar": "صحن", "de": "der Teller", "sv": "en tallrik", "es": "el plato", "uk": "тарілка", "he": "צלחת", "ja": "皿" },
 			"plural": { "en": "plates", "ar": "صحون", "de": "die Teller", "sv": "tallrikar", "es": "los platos", "uk": "тарілки", "he": "צלחות" },
 			"dual": { "ar": "صحنان" },
-			"reading": { "ja": "皿[さら]" }
+			"reading": { "ar": "صَحْن", "ja": "皿[さら]" },
+			"dual_reading": { "ar": "صَحْنَان" },
+			"plural_reading": { "ar": "صُحُون" }
 		},
 		"fork": {
 			"name": { "en": "fork", "ar": "شوكة", "de": "die Gabel", "sv": "en gaffel", "es": "el tenedor", "uk": "виделка", "he": "מזלג", "ja": "フォーク" },
 			"plural": { "en": "forks", "ar": "شوك", "de": "die Gabeln", "sv": "gafflar", "es": "los tenedores", "uk": "виделки", "he": "מזלגות" },
-			"dual": { "ar": "شوكتان" }
+			"dual": { "ar": "شوكتان" },
+			"reading": { "ar": "شَوْكَة" },
+			"dual_reading": { "ar": "شَوْكَتَان" },
+			"plural_reading": { "ar": "شَوْك" }
 		},
 		"spoon": {
 			"name": { "en": "spoon", "ar": "ملعقة", "de": "der Löffel", "sv": "en sked", "es": "la cuchara", "uk": "ложка", "he": "כף", "ja": "スプーン" },
 			"plural": { "en": "spoons", "ar": "ملاعق", "de": "die Löffel", "sv": "skedar", "es": "las cucharas", "uk": "ложки", "he": "כפות" },
-			"dual": { "ar": "ملعقتان" }
+			"dual": { "ar": "ملعقتان" },
+			"reading": { "ar": "مِلْعَقَة" },
+			"dual_reading": { "ar": "مِلْعَقَتَان" },
+			"plural_reading": { "ar": "مَلَاعِق" }
 		},
 		"cup": {
 			"name": { "en": "cup", "ar": "كوب", "de": "die Tasse", "sv": "en kopp", "es": "la taza", "uk": "чашка", "he": "ספל", "ja": "カップ" },
 			"plural": { "en": "cups", "ar": "أكواب", "de": "die Tassen", "sv": "koppar", "es": "las tazas", "uk": "чашки", "he": "ספלים" },
 			"dual": { "ar": "كوبان" },
+			"reading": { "ar": "كُوب" },
+			"dual_reading": { "ar": "كُوبَان" },
+			"plural_reading": { "ar": "أَكْوَاب" },
 			"note": "ar: كوب is the cup with a handle, كأس the glass"
 		},
 		"glass": {
 			"name": { "en": "glass", "ar": "كأس", "de": "das Glas", "sv": "ett glas", "es": "el vaso", "uk": "склянка", "he": "כוס", "ja": "コップ" },
 			"plural": { "en": "glasses", "ar": "كؤوس", "de": "die Gläser", "sv": "glas", "es": "los vasos", "uk": "склянки", "he": "כוסות" },
 			"dual": { "ar": "كأسان" },
+			"reading": { "ar": "كَأْس" },
+			"dual_reading": { "ar": "كَأْسَان" },
+			"plural_reading": { "ar": "كُؤُوس" },
 			"note": "es: vaso is a drinking glass; un cristal is the material; ja コップ, グラス being one for wine or the like"
 		},
 		"bowl": {
 			"name": { "en": "bowl", "ar": "وعاء", "de": "die Schüssel", "sv": "en skål", "es": "el cuenco", "uk": "миска", "he": "קערה", "ja": "ボウル" },
 			"plural": { "en": "bowls", "ar": "أوعية", "de": "die Schüsseln", "sv": "skålar", "es": "los cuencos", "uk": "миски", "he": "קערות" },
 			"dual": { "ar": "وعاءان" },
+			"reading": { "ar": "وِعَاء" },
+			"dual_reading": { "ar": "وِعَاءَان" },
+			"plural_reading": { "ar": "أَوْعِيَة" },
 			"note": "ja ボウル, a bowl from the West; お椀 and 茶碗 are the soup and the rice bowl"
 		}
 	},

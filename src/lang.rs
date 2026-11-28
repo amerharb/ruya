@@ -107,13 +107,15 @@ impl Lang {
         }
     }
 
-    /// What the language calls the readings over its names, in one that has
-    /// them: Japanese's furigana, over its kanji. None where the letters
-    /// already say the sound.
+    /// What the language calls the readings of its names, in one that has
+    /// them, and the readings button's name: Japanese's furigana, over its
+    /// kanji, and Arabic's harakat, the vowels its names are written
+    /// without. None where the letters already say the sound.
     pub fn readings_name(self) -> Option<&'static str> {
         match self {
             Lang::Ja => Some("ふりがな"),
-            Lang::En | Lang::Ar | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
+            Lang::Ar => Some("الحركات"),
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
         }
     }
 
@@ -398,23 +400,37 @@ impl Duals {
     }
 }
 
-/// A name with its readings — see [`crate::reading`] — in a language that
-/// has them: Japanese, wherever its name has kanji. A field for any other
+/// A name with its readings, in a language that has them. Japanese's are
+/// furigana — see [`crate::reading`] — wherever its name has kanji.
+/// Arabic's is every name with its harakat, the vowels and marks the name
+/// is written without, as said alone: ثَلَّاجَة. A field for any other
 /// language fails to parse.
-#[derive(Clone, Debug, Default, Deserialize)]
+#[derive(Clone, Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Readings {
     #[serde(default)]
     pub ja: Option<String>,
+    pub ar: String,
 }
 
 impl Readings {
+    /// The name for one with its readings, in a language that has them.
     pub fn get(&self, lang: Lang) -> Option<&str> {
         match lang {
             Lang::Ja => self.ja.as_deref(),
-            Lang::En | Lang::Ar | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
+            Lang::Ar => Some(&self.ar),
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
         }
     }
+}
+
+/// A name for two or for many of it with its harakat, as `Readings::ar` is
+/// for one: Arabic is the one language with readings in more than one
+/// form. A field for any other language fails to parse.
+#[derive(Clone, Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ArabicReading {
+    pub ar: String,
 }
 
 #[cfg(test)]

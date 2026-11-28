@@ -16,7 +16,7 @@
 //! cannot fail in a browser.
 
 use crate::geometry::{self, Ring};
-use crate::lang::{Duals, Lang, Names, Number, Plurals, Readings};
+use crate::lang::{ArabicReading, Duals, Lang, Names, Number, Plurals, Readings};
 use crate::style::Style;
 use serde::Deserialize;
 use std::collections::BTreeMap;
@@ -27,6 +27,16 @@ use std::sync::LazyLock;
 pub struct Scene {
     pub id: String,
     pub name: Names,
+    /// Whether its names are recorded: a new scene may come before its
+    /// recordings, `"voiced": false` until `tools/voice.py` has said them
+    /// in every language with a voice, and says nothing when tapped till
+    /// then.
+    #[serde(default = "yes")]
+    pub voiced: bool,
+    /// Not on ruya.info yet: a scene still being made says `"beta": true`,
+    /// and a release build leaves it out (see [`show_beta`]).
+    #[serde(default)]
+    pub beta: bool,
     /// Every thing with a name, by id.
     pub things: BTreeMap<String, Thing>,
     /// Words painted in the pictures, by id: a sign's, in every language.
@@ -59,10 +69,13 @@ pub struct Thing {
     pub plural: Plurals,
     /// For two of it, in a language with a dual.
     pub dual: Duals,
-    /// Its name for one with readings over it, where the language has them
-    /// and the name needs them: Japanese with kanji.
-    #[serde(default)]
+    /// Its name for one with readings, where the language has them: in
+    /// Japanese over its kanji, where it has any; in Arabic every name,
+    /// with its harakat.
     pub reading: Readings,
+    /// Its names for two and for many with their harakat, in Arabic.
+    pub dual_reading: ArabicReading,
+    pub plural_reading: ArabicReading,
     /// Why a word was chosen, where that is not obvious. JSON has no comments.
     #[serde(default)]
     #[allow(dead_code)]
@@ -77,6 +90,18 @@ impl Thing {
             Number::Singular => Some(self.name.get(lang)),
             Number::Dual => self.dual.get(lang),
             Number::Plural => self.plural.get(lang),
+        }
+    }
+
+    /// Its name for one, two or many of it with its readings, where the
+    /// language has them: Japanese's for one, over its kanji, and Arabic's
+    /// for each, the name with its harakat.
+    pub fn reading_for(&self, lang: Lang, number: Number) -> Option<&str> {
+        match (lang, number) {
+            (_, Number::Singular) => self.reading.get(lang),
+            (Lang::Ar, Number::Dual) => Some(&self.dual_reading.ar),
+            (Lang::Ar, Number::Plural) => Some(&self.plural_reading.ar),
+            _ => None,
         }
     }
 }
@@ -336,6 +361,10 @@ impl Styles {
     }
 }
 
+fn yes() -> bool {
+    true
+}
+
 fn largest(rings: &[Ring]) -> Option<&[(f64, f64)]> {
     rings
         .iter()
@@ -349,6 +378,10 @@ fn largest(rings: &[Ring]) -> Option<&[(f64, f64)]> {
 pub const SOURCES: &[(&str, &str)] = &[
     ("kitchen", include_str!("../scenes/kitchen.json")),
     ("living-room", include_str!("../scenes/living-room.json")),
+    ("bedroom", include_str!("../scenes/bedroom.json")),
+    ("kids-room", include_str!("../scenes/kids-room.json")),
+    ("bathroom", include_str!("../scenes/bathroom.json")),
+    ("classroom", include_str!("../scenes/classroom.json")),
     ("street", include_str!("../scenes/street.json")),
     ("fruit-stand", include_str!("../scenes/fruit-stand.json")),
     (
@@ -359,15 +392,28 @@ pub const SOURCES: &[(&str, &str)] = &[
     ("pasture", include_str!("../scenes/pasture.json")),
 ];
 
-pub static SCENES: LazyLock<Vec<Scene>> = LazyLock::new(|| {
+/// The scenes Ruya shows: every one embedded, but for those in beta where
+/// they are not shown. Each is out of the picker, the edges and the address
+/// alike; `?p=` naming one opens on the first scene.
+pub static SCENES: LazyLock<Vec<Scene>> = LazyLock::new(|| embedded(show_beta()));
+
+/// Whether scenes in beta are shown: in a debug build, as `trunk serve` and
+/// `cargo test` make, and in a release build made with `RUYA_SHOW_BETA=true`;
+/// not in the release build CI makes for ruya.info.
+pub fn show_beta() -> bool {
+    cfg!(debug_assertions) || option_env!("RUYA_SHOW_BETA") == Some("true")
+}
+
+fn embedded(beta: bool) -> Vec<Scene> {
     SOURCES
         .iter()
         .map(|(id, json)| {
             Scene::parse(json)
                 .unwrap_or_else(|e| panic!("scenes/{id}.json is checked by cargo test: {e}"))
         })
+        .filter(|s| beta || !s.beta)
         .collect()
-});
+}
 
 #[cfg(test)]
 mod tests {
@@ -445,6 +491,20 @@ mod tests {
             assert_eq!(s.step(Step::Next).id, s.next().id);
             assert_eq!(s.step(Step::Previous).id, s.previous().id);
         }
+    }
+
+    #[test]
+    fn a_release_build_leaves_out_the_scenes_in_beta_and_keeps_one() {
+        let release = embedded(false);
+        assert!(
+            !release.is_empty(),
+            "every scene is in beta: ruya.info would have none"
+        );
+        assert!(release.iter().all(|s| !s.beta));
+        let left_out = SOURCES.len() - release.len();
+        let beta = scenes().iter().filter(|(_, s)| s.beta).count();
+        assert_eq!(left_out, beta);
+        assert_eq!(embedded(true).len(), SOURCES.len());
     }
 
     #[test]
@@ -537,7 +597,9 @@ mod tests {
         let hiragana = |c: char| ('\u{3041}'..='\u{309F}').contains(&c);
         for (file, scene) in scenes() {
             for (id, thing) in &scene.things {
-                for lang in Lang::ALL {
+                // Arabic's readings are every name's harakat, not readings
+                // over it: every_arabic_name_has_its_harakat checks them
+                for lang in Lang::ALL.into_iter().filter(|&l| l != Lang::Ar) {
                     let name = thing.name.get(lang);
                     let reading = thing.reading.get(lang);
                     let needs = lang.readings_name().is_some() && name.chars().any(is_kanji);
@@ -567,6 +629,117 @@ mod tests {
                                 "{file}: {id}: {text} has a kanji with no reading"
                             ),
                         }
+                    }
+                }
+            }
+        }
+    }
+
+    /// The harakat that say a letter's vowel, or that it has none: the
+    /// three tanweens, fatha, damma, kasra and sukun.
+    const VOWELS: [char; 7] = [
+        '\u{64B}', '\u{64C}', '\u{64D}', '\u{64E}', '\u{64F}', '\u{650}', '\u{652}',
+    ];
+    /// The haraka that doubles a letter, beside its vowel.
+    const SHADDA: char = '\u{651}';
+
+    /// What is wrong with an Arabic reading of `name`, if anything. It is
+    /// the name with harakat added and nothing else; every letter has its
+    /// vowel, or a sukun, a word inside a phrase its case ending (طَاوِلَةُ
+    /// قَهْوَة); the last letter has none, as the name is said alone, though
+    /// a shadda of the word's own stays (كُرْسِيّ). Alif takes no mark, nor a
+    /// long و after a damma or a long ي after a kasra, nor the ل of ال before
+    /// a letter that takes it into its shadda (الرَّصِيف).
+    fn harakat_problem(reading: &str, name: &str) -> Option<String> {
+        let bare: String = reading
+            .chars()
+            .filter(|c| !VOWELS.contains(c) && *c != SHADDA)
+            .collect();
+        if bare != name {
+            return Some("is not the name with harakat".into());
+        }
+        // each letter, with the marks on it
+        let mut letters: Vec<(char, Vec<char>)> = Vec::new();
+        for c in reading.chars() {
+            if VOWELS.contains(&c) || c == SHADDA {
+                match letters.last_mut() {
+                    Some((l, marks)) if *l != ' ' => marks.push(c),
+                    _ => return Some("has a mark on no letter".into()),
+                }
+            } else {
+                letters.push((c, Vec::new()));
+            }
+        }
+        let vowels = |marks: &[char]| marks.iter().filter(|m| VOWELS.contains(m)).count();
+        let alif = |c: char| "اآى".contains(c);
+        let after = |i: usize, mark: char| i > 0 && letters[i - 1].1.contains(&mark);
+        let last = letters.len() - 1;
+        for (i, (c, marks)) in letters.iter().enumerate() {
+            let c = *c;
+            if c == ' ' {
+                continue;
+            }
+            if vowels(marks) > 1 || marks.iter().filter(|&&m| m == SHADDA).count() > 1 {
+                return Some(format!("has two vowels or two shaddas on {c}"));
+            }
+            if alif(c) && !marks.is_empty() {
+                return Some(format!("marks {c}, which takes none"));
+            }
+            if i == last {
+                if vowels(marks) > 0 {
+                    return Some("ends in a vowel, where the name is said alone".into());
+                }
+                continue;
+            }
+            let long = (c == 'و' && after(i, '\u{64F}')) || (c == 'ي' && after(i, '\u{650}'));
+            let article = c == 'ل'
+                && i > 0
+                && letters[i - 1].0 == 'ا'
+                && (i < 2 || letters[i - 2].0 == ' ')
+                && letters[i + 1].1.contains(&SHADDA);
+            if vowels(marks) == 0 && !alif(c) && !long && !article {
+                return Some(format!("leaves {c} with no vowel"));
+            }
+        }
+        None
+    }
+
+    #[test]
+    fn harakat_are_checked() {
+        for good in ["ثَلَّاجَة", "طَاوِلَةُ قَهْوَة", "كُرْسِيّ", "حَافَّةُ الرَّصِيف", "تُوتُ الْعُلَّيْق"]
+        {
+            let name: String = good
+                .chars()
+                .filter(|c| !VOWELS.contains(c) && *c != SHADDA)
+                .collect();
+            assert_eq!(harakat_problem(good, &name), None, "{good}");
+        }
+        for (bad, name) in [
+            ("ثَلَّاجَةٌ", "ثلاجة"),             // a case ending at the end
+            ("ثَلَّاجَة", "براد"),             // another word
+            ("ثَلَّاجة", "ثلاجة"),             // a letter left bare
+            ("طَاوِلَة قَهْوَة", "طاولة قهوة"), // a word's ending inside a phrase
+            ("ثَلَّاَجَة", "ثلاجة"),             // a mark on alif
+        ] {
+            assert!(harakat_problem(bad, name).is_some(), "{bad}");
+        }
+    }
+
+    #[test]
+    fn every_arabic_name_has_its_harakat() {
+        for (file, scene) in scenes() {
+            for (id, thing) in &scene.things {
+                for (number, reading) in [
+                    (Number::Singular, &thing.reading.ar),
+                    (Number::Dual, &thing.dual_reading.ar),
+                    (Number::Plural, &thing.plural_reading.ar),
+                ] {
+                    let name = thing.name_for(Lang::Ar, number).unwrap();
+                    if let Some(problem) = harakat_problem(reading, name) {
+                        panic!(
+                            "{file}: {id}'s Arabic reading for {}, {reading}, {problem}",
+                            number.code()
+                        );
                     }
                 }
             }
@@ -797,6 +970,23 @@ mod tests {
     #[test]
     fn every_name_is_recorded_in_a_language_with_a_voice() {
         for (file, scene) in scenes() {
+            if !scene.voiced {
+                // none yet, and none at all: once they are made, the flag
+                // goes, so it cannot stay to keep the recordings unsaid
+                for lang in Lang::ALL {
+                    let code = lang.code();
+                    let dir = root().join("public/scenes").join(&scene.id).join("voice");
+                    let log = root()
+                        .join("art")
+                        .join(&scene.id)
+                        .join(format!("voice.{code}.json"));
+                    assert!(
+                        !dir.exists() && !log.exists(),
+                        "{file}: recordings for a scene that says \"voiced\": false — drop the flag once every language is recorded"
+                    );
+                }
+                continue;
+            }
             for lang in Lang::ALL {
                 let code = lang.code();
                 let dir = root()

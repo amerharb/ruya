@@ -1,0 +1,229 @@
+{
+	"id": "classroom",
+	"name": { "en": "classroom", "ar": "غرفة صف", "de": "das Klassenzimmer", "sv": "ett klassrum", "es": "el aula", "uk": "клас", "he": "כיתה", "ja": "教室" },
+	"voiced": false,
+	"beta": true,
+	"things": {
+		"blackboard": {
+			"name": { "en": "blackboard", "ar": "سبورة", "de": "die Tafel", "sv": "en tavla", "es": "la pizarra", "uk": "дошка", "he": "לוח", "ja": "黒板" },
+			"plural": { "en": "blackboards", "ar": "سبورات", "de": "die Tafeln", "sv": "tavlor", "es": "las pizarras", "uk": "дошки", "he": "לוחות" },
+			"dual": { "ar": "سبورتان" },
+			"reading": { "ar": "سَبُّورَة", "ja": "黒板[こくばん]" },
+			"dual_reading": { "ar": "سَبُّورَتَان" },
+			"plural_reading": { "ar": "سَبُّورَات" },
+			"note": "en blackboard, chalkboard as often in America"
+		},
+		"chalk": {
+			"name": { "en": "chalk", "ar": "طبشورة", "de": "die Kreide", "sv": "en krita", "es": "la tiza", "uk": "крейда", "he": "גיר", "ja": "チョーク" },
+			"plural": { "en": "pieces of chalk", "ar": "طباشير", "de": "die Kreidestücke", "sv": "kritor", "es": "las tizas", "uk": "шматки крейди", "he": "גירים" },
+			"dual": { "ar": "طبشورتان" },
+			"reading": { "ar": "طَبْشُورَة" },
+			"dual_reading": { "ar": "طَبْشُورَتَان" },
+			"plural_reading": { "ar": "طَبَاشِير" },
+			"note": "a mass noun in en, de and uk, whose plurals count the pieces; sv krita, which is a crayon too, so the crayon is a vaxkrita"
+		},
+		"map": {
+			"name": { "en": "map", "ar": "خريطة", "de": "die Landkarte", "sv": "en karta", "es": "el mapa", "uk": "карта", "he": "מפה", "ja": "地図" },
+			"plural": { "en": "maps", "ar": "خرائط", "de": "die Landkarten", "sv": "kartor", "es": "los mapas", "uk": "карти", "he": "מפות" },
+			"dual": { "ar": "خريطتان" },
+			"reading": { "ar": "خَرِيطَة", "ja": "地図[ちず]" },
+			"dual_reading": { "ar": "خَرِيطَتَان" },
+			"plural_reading": { "ar": "خَرَائِط" }
+		},
+		"clock": {
+			"name": { "en": "clock", "ar": "ساعة", "de": "die Uhr", "sv": "en klocka", "es": "el reloj", "uk": "годинник", "he": "שעון", "ja": "時計" },
+			"plural": { "en": "clocks", "ar": "ساعات", "de": "die Uhren", "sv": "klockor", "es": "los relojes", "uk": "годинники", "he": "שעונים" },
+			"dual": { "ar": "ساعتان" },
+			"reading": { "ar": "سَاعَة", "ja": "時計[とけい]" },
+			"dual_reading": { "ar": "سَاعَتَان" },
+			"plural_reading": { "ar": "سَاعَات" }
+		},
+		"globe": {
+			"name": { "en": "globe", "ar": "كرة أرضية", "de": "der Globus", "sv": "en jordglob", "es": "el globo terráqueo", "uk": "глобус", "he": "גלובוס", "ja": "地球儀" },
+			"plural": { "en": "globes", "ar": "كرات أرضية", "de": "die Globen", "sv": "jordglober", "es": "los globos terráqueos", "uk": "глобуси", "he": "גלובוסים" },
+			"dual": { "ar": "كرتان أرضيتان" },
+			"reading": { "ar": "كُرَةٌ أَرْضِيَّة", "ja": "地球儀[ちきゅうぎ]" },
+			"dual_reading": { "ar": "كُرَتَانِ أَرْضِيَّتَان" },
+			"plural_reading": { "ar": "كُرَاتٌ أَرْضِيَّة" }
+		},
+		"teachers-desk": {
+			"name": { "en": "teacher's desk", "ar": "مكتب معلم", "de": "das Lehrerpult", "sv": "en kateder", "es": "la mesa del profesor", "uk": "учительський стіл", "he": "שולחן מורה", "ja": "教卓" },
+			"plural": { "en": "teachers' desks", "ar": "مكاتب معلمين", "de": "die Lehrerpulte", "sv": "katedrar", "es": "las mesas de profesor", "uk": "учительські столи", "he": "שולחנות מורים" },
+			"dual": { "ar": "مكتبا معلم" },
+			"reading": { "ar": "مَكْتَبُ مُعَلِّم", "ja": "教卓[きょうたく]" },
+			"dual_reading": { "ar": "مَكْتَبَا مُعَلِّم" },
+			"plural_reading": { "ar": "مَكَاتِبُ مُعَلِّمِين" },
+			"note": "sv kateder, the teacher's desk; ja 教卓, a teaching table"
+		},
+		"desk": {
+			"name": { "en": "desk", "ar": "مقعد دراسي", "de": "der Schultisch", "sv": "en skolbänk", "es": "el pupitre", "uk": "парта", "he": "שולחן", "ja": "机" },
+			"plural": { "en": "desks", "ar": "مقاعد دراسية", "de": "die Schultische", "sv": "skolbänkar", "es": "los pupitres", "uk": "парти", "he": "שולחנות" },
+			"dual": { "ar": "مقعدان دراسيان" },
+			"reading": { "ar": "مَقْعَدٌ دِرَاسِيّ", "ja": "机[つくえ]" },
+			"dual_reading": { "ar": "مَقْعَدَانِ دِرَاسِيَّان" },
+			"plural_reading": { "ar": "مَقَاعِدُ دِرَاسِيَّة" },
+			"note": "a pupil's desk: ar مقعد دراسي, a school seat, as the desk is called; de Schultisch, Schulbank as often; es pupitre; uk парта"
+		},
+		"chair": {
+			"name": { "en": "chair", "ar": "كرسي", "de": "der Stuhl", "sv": "en stol", "es": "la silla", "uk": "стілець", "he": "כיסא", "ja": "椅子" },
+			"plural": { "en": "chairs", "ar": "كراسي", "de": "die Stühle", "sv": "stolar", "es": "las sillas", "uk": "стільці", "he": "כיסאות" },
+			"dual": { "ar": "كرسيان" },
+			"reading": { "ar": "كُرْسِيّ", "ja": "椅子[いす]" },
+			"dual_reading": { "ar": "كُرْسِيَّان" },
+			"plural_reading": { "ar": "كَرَاسِيّ" }
+		},
+		"backpack": {
+			"name": { "en": "backpack", "ar": "حقيبة ظهر", "de": "der Rucksack", "sv": "en ryggsäck", "es": "la mochila", "uk": "рюкзак", "he": "תיק גב", "ja": "リュック" },
+			"plural": { "en": "backpacks", "ar": "حقائب ظهر", "de": "die Rucksäcke", "sv": "ryggsäckar", "es": "las mochilas", "uk": "рюкзаки", "he": "תיקי גב" },
+			"dual": { "ar": "حقيبتا ظهر" },
+			"reading": { "ar": "حَقِيبَةُ ظَهْر" },
+			"dual_reading": { "ar": "حَقِيبَتَا ظَهْر" },
+			"plural_reading": { "ar": "حَقَائِبُ ظَهْر" },
+			"note": "ja リュック, as a backpack is called; ランドセル is the Japanese school satchel"
+		},
+		"book": {
+			"name": { "en": "book", "ar": "كتاب", "de": "das Buch", "sv": "en bok", "es": "el libro", "uk": "книга", "he": "ספר", "ja": "本" },
+			"plural": { "en": "books", "ar": "كتب", "de": "die Bücher", "sv": "böcker", "es": "los libros", "uk": "книги", "he": "ספרים" },
+			"dual": { "ar": "كتابان" },
+			"reading": { "ar": "كِتَاب", "ja": "本[ほん]" },
+			"dual_reading": { "ar": "كِتَابَان" },
+			"plural_reading": { "ar": "كُتُب" }
+		},
+		"notebook": {
+			"name": { "en": "notebook", "ar": "دفتر", "de": "das Heft", "sv": "en skrivbok", "es": "el cuaderno", "uk": "зошит", "he": "מחברת", "ja": "ノート" },
+			"plural": { "en": "notebooks", "ar": "دفاتر", "de": "die Hefte", "sv": "skrivböcker", "es": "los cuadernos", "uk": "зошити", "he": "מחברות" },
+			"dual": { "ar": "دفتران" },
+			"reading": { "ar": "دَفْتَر" },
+			"dual_reading": { "ar": "دَفْتَرَان" },
+			"plural_reading": { "ar": "دَفَاتِر" },
+			"note": "a school exercise book: de Heft, sv skrivbok"
+		},
+		"pencil-case": {
+			"name": { "en": "pencil case", "ar": "مقلمة", "de": "das Federmäppchen", "sv": "ett pennfodral", "es": "el estuche", "uk": "пенал", "he": "קלמר", "ja": "筆箱" },
+			"plural": { "en": "pencil cases", "ar": "مقالم", "de": "die Federmäppchen", "sv": "pennfodral", "es": "los estuches", "uk": "пенали", "he": "קלמרים" },
+			"dual": { "ar": "مقلمتان" },
+			"reading": { "ar": "مِقْلَمَة", "ja": "筆箱[ふでばこ]" },
+			"dual_reading": { "ar": "مِقْلَمَتَان" },
+			"plural_reading": { "ar": "مَقَالِم" }
+		},
+		"pencil": {
+			"name": { "en": "pencil", "ar": "قلم رصاص", "de": "der Bleistift", "sv": "en blyertspenna", "es": "el lápiz", "uk": "олівець", "he": "עיפרון", "ja": "鉛筆" },
+			"plural": { "en": "pencils", "ar": "أقلام رصاص", "de": "die Bleistifte", "sv": "blyertspennor", "es": "los lápices", "uk": "олівці", "he": "עפרונות" },
+			"dual": { "ar": "قلما رصاص" },
+			"reading": { "ar": "قَلَمُ رَصَاص", "ja": "鉛筆[えんぴつ]" },
+			"dual_reading": { "ar": "قَلَمَا رَصَاص" },
+			"plural_reading": { "ar": "أَقْلَامُ رَصَاص" }
+		},
+		"pen": {
+			"name": { "en": "pen", "ar": "قلم حبر", "de": "der Kugelschreiber", "sv": "en kulspetspenna", "es": "el bolígrafo", "uk": "ручка", "he": "עט", "ja": "ペン" },
+			"plural": { "en": "pens", "ar": "أقلام حبر", "de": "die Kugelschreiber", "sv": "kulspetspennor", "es": "los bolígrafos", "uk": "ручки", "he": "עטים" },
+			"dual": { "ar": "قلما حبر" },
+			"reading": { "ar": "قَلَمُ حِبْر" },
+			"dual_reading": { "ar": "قَلَمَا حِبْر" },
+			"plural_reading": { "ar": "أَقْلَامُ حِبْر" },
+			"note": "a ballpoint pen: de Kugelschreiber, Kuli for short; sv kulspetspenna; es bolígrafo, boli for short"
+		},
+		"crayon": {
+			"name": { "en": "crayon", "ar": "قلم تلوين", "de": "der Wachsmalstift", "sv": "en vaxkrita", "es": "la cera", "uk": "восковий олівець", "he": "צבע שעווה", "ja": "クレヨン" },
+			"plural": { "en": "crayons", "ar": "أقلام تلوين", "de": "die Wachsmalstifte", "sv": "vaxkritor", "es": "las ceras", "uk": "воскові олівці", "he": "צבעי שעווה" },
+			"dual": { "ar": "قلما تلوين" },
+			"reading": { "ar": "قَلَمُ تَلْوِين" },
+			"dual_reading": { "ar": "قَلَمَا تَلْوِين" },
+			"plural_reading": { "ar": "أَقْلَامُ تَلْوِين" },
+			"note": "a wax crayon: es cera, as Spain calls one; uk восковий олівець and he צבע שעווה, a wax pencil and a wax colour"
+		},
+		"ruler": {
+			"name": { "en": "ruler", "ar": "مسطرة", "de": "das Lineal", "sv": "en linjal", "es": "la regla", "uk": "лінійка", "he": "סרגל", "ja": "定規" },
+			"plural": { "en": "rulers", "ar": "مساطر", "de": "die Lineale", "sv": "linjaler", "es": "las reglas", "uk": "лінійки", "he": "סרגלים" },
+			"dual": { "ar": "مسطرتان" },
+			"reading": { "ar": "مِسْطَرَة", "ja": "定規[じょうぎ]" },
+			"dual_reading": { "ar": "مِسْطَرَتَان" },
+			"plural_reading": { "ar": "مَسَاطِر" }
+		},
+		"eraser": {
+			"name": { "en": "eraser", "ar": "ممحاة", "de": "der Radiergummi", "sv": "ett suddgummi", "es": "la goma de borrar", "uk": "гумка", "he": "מחק", "ja": "消しゴム" },
+			"plural": { "en": "erasers", "ar": "مماحي", "de": "die Radiergummis", "sv": "suddgummin", "es": "las gomas de borrar", "uk": "гумки", "he": "מחקים" },
+			"dual": { "ar": "ممحاتان" },
+			"reading": { "ar": "مِمْحَاة", "ja": "消[け]しゴム" },
+			"dual_reading": { "ar": "مِمْحَاتَان" },
+			"plural_reading": { "ar": "مَمَاحِي" }
+		},
+		"pencil-sharpener": {
+			"name": { "en": "pencil sharpener", "ar": "مبراة", "de": "der Anspitzer", "sv": "en pennvässare", "es": "el sacapuntas", "uk": "точилка", "he": "מחדד", "ja": "鉛筆削り" },
+			"plural": { "en": "pencil sharpeners", "ar": "مباري", "de": "die Anspitzer", "sv": "pennvässare", "es": "los sacapuntas", "uk": "точилки", "he": "מחדדים" },
+			"dual": { "ar": "مبراتان" },
+			"reading": { "ar": "مِبْرَاة", "ja": "鉛筆削[えんぴつけず]り" },
+			"dual_reading": { "ar": "مِبْرَاتَان" },
+			"plural_reading": { "ar": "مَبَارِي" },
+			"note": "uk точилка, чинка as often"
+		},
+		"scissors": {
+			"name": { "en": "scissors", "ar": "مقص", "de": "die Schere", "sv": "en sax", "es": "las tijeras", "uk": "ножиці", "he": "מספריים", "ja": "はさみ" },
+			"plural": { "en": "scissors", "ar": "مقصات", "de": "die Scheren", "sv": "saxar", "es": "las tijeras", "uk": "ножиці", "he": "מספריים" },
+			"dual": { "ar": "مقصان" },
+			"reading": { "ar": "مِقَصّ" },
+			"dual_reading": { "ar": "مِقَصَّان" },
+			"plural_reading": { "ar": "مِقَصَّات" },
+			"note": "plural only in en, es, uk and he, the same word for one and for many"
+		},
+		"stapler": {
+			"name": { "en": "stapler", "ar": "دباسة", "de": "der Tacker", "sv": "en häftapparat", "es": "la grapadora", "uk": "степлер", "he": "שדכן", "ja": "ホッチキス" },
+			"plural": { "en": "staplers", "ar": "دباسات", "de": "die Tacker", "sv": "häftapparater", "es": "las grapadoras", "uk": "степлери", "he": "שדכנים" },
+			"dual": { "ar": "دباستان" },
+			"reading": { "ar": "دَبَّاسَة" },
+			"dual_reading": { "ar": "دَبَّاسَتَان" },
+			"plural_reading": { "ar": "دَبَّاسَات" },
+			"note": "de Tacker, Hefter as often; ja ホッチキス, the word said for one"
+		},
+		"paintbrush": {
+			"name": { "en": "paintbrush", "ar": "فرشاة رسم", "de": "der Pinsel", "sv": "en pensel", "es": "el pincel", "uk": "пензлик", "he": "מכחול", "ja": "筆" },
+			"plural": { "en": "paintbrushes", "ar": "فرش رسم", "de": "die Pinsel", "sv": "penslar", "es": "los pinceles", "uk": "пензлики", "he": "מכחולים" },
+			"dual": { "ar": "فرشاتا رسم" },
+			"reading": { "ar": "فُرْشَاةُ رَسْم", "ja": "筆[ふで]" },
+			"dual_reading": { "ar": "فُرْشَاتَا رَسْم" },
+			"plural_reading": { "ar": "فُرَشُ رَسْم" }
+		},
+		"calculator": {
+			"name": { "en": "calculator", "ar": "آلة حاسبة", "de": "der Taschenrechner", "sv": "en miniräknare", "es": "la calculadora", "uk": "калькулятор", "he": "מחשבון", "ja": "電卓" },
+			"plural": { "en": "calculators", "ar": "آلات حاسبة", "de": "die Taschenrechner", "sv": "miniräknare", "es": "las calculadoras", "uk": "калькулятори", "he": "מחשבונים" },
+			"dual": { "ar": "آلتان حاسبتان" },
+			"reading": { "ar": "آلَةٌ حَاسِبَة", "ja": "電卓[でんたく]" },
+			"dual_reading": { "ar": "آلَتَانِ حَاسِبَتَان" },
+			"plural_reading": { "ar": "آلَاتٌ حَاسِبَة" }
+		}
+	},
+	"styles": {
+		"basic": {
+			"picture": { "src": "scenes/classroom/basic.svg", "thumb": "scenes/classroom/basic.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "map", "d": "M84 142L224 103L228 103L368 142L368 334L84 334Z" },
+				{ "thing": "clock", "d": "M725 57L737 33L752 24L779 21L803 33L812 48L815 75L803 99L788 108L761 111L737 99L725 75Z" },
+				{ "thing": "blackboard", "d": "M416 380L430 124L1110 124L1124 380L1124 392L416 392Z" },
+				{ "thing": "chalk", "d": "M470 370L476 350L519 344L591 345L613 349L619 369L611 399L477 400Z" },
+				{ "thing": "teachers-desk", "d": "M1144 418L1160 404L1470 404L1486 418L1486 432L1472 556L1158 556L1144 432Z" },
+				{ "thing": "globe", "d": "M1192 336L1195 319L1212 285L1244 282L1262 290L1282 310L1290 329L1290 350L1270 406L1260 412L1229 414L1212 412L1202 406Z" },
+				{ "thing": "desk", "d": "M76 564L84 548L376 548L384 564L384 574L374 688L86 688L76 574Z" },
+				{ "thing": "chair", "d": "M154 662L156 598L304 598L306 662L306 670L296 726L164 726L154 670Z" },
+				{ "thing": "desk", "d": "M466 564L474 548L766 548L774 564L774 574L764 688L476 688L466 574Z" },
+				{ "thing": "chair", "d": "M544 662L546 598L694 598L696 662L696 670L686 726L554 726L544 670Z" },
+				{ "thing": "desk", "d": "M856 564L864 548L1156 548L1164 564L1164 574L1154 688L866 688L856 574Z" },
+				{ "thing": "chair", "d": "M934 662L936 598L1084 598L1086 662L1086 670L1076 726L944 726L934 670Z" },
+				{ "thing": "desk", "d": "M60 1008L140 730L1250 730L1320 1008L1320 1024L60 1024Z" },
+				{ "thing": "pencil-case", "d": "M166 765L365 747L370 807L171 825Z" },
+				{ "thing": "book", "d": "M156 965L165 845L354 859L360 863L351 987L160 973Z" },
+				{ "thing": "ruler", "d": "M419 771L422 737L701 757L701 769L698 803L419 783Z" },
+				{ "thing": "notebook", "d": "M395 825L695 815L701 987L401 997Z" },
+				{ "thing": "crayon", "d": "M719 759L801 745L815 747L833 763L826 792L814 799L731 814L721 781Z" },
+				{ "thing": "calculator", "d": "M711 972L726 833L829 844L814 983Z" },
+				{ "thing": "pencil", "d": "M843 786L861 782L1011 751L1038 752L1038 764L1014 776L846 812L843 798Z" },
+				{ "thing": "pen", "d": "M855 815L864 812L921 824L996 845L1024 858L1024 870L993 871L974 868L860 844L852 841Z" },
+				{ "thing": "eraser", "d": "M851 920L917 909L923 909L928 951L923 953L893 957L857 961Z" },
+				{ "thing": "pencil-sharpener", "d": "M955 964L959 904L1015 908L1011 968Z" },
+				{ "thing": "scissors", "d": "M1049 777L1059 773L1199 748L1208 790L1202 795L1072 834L1056 833L1047 824L1040 792Z" },
+				{ "thing": "stapler", "d": "M1040 909L1044 877L1193 887L1191 917L1189 933L1040 923Z" },
+				{ "thing": "paintbrush", "d": "M1198 981L1218 793L1231 775L1243 775L1250 796L1218 983L1215 987L1200 987Z" },
+				{ "thing": "backpack", "d": "M1352 836L1355 816L1370 794L1416 766L1426 762L1436 766L1482 794L1497 816L1500 836L1500 1008L1352 1008Z" }
+			]
+		}
+	}
+}

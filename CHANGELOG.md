@@ -2,6 +2,52 @@
 
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.6.0] 2026-11-28
+
+### Added
+- **The harakat, in Arabic** — a button showing a damma over a kasra,
+  after the form buttons, writes every Arabic name with its vowels, in the
+  label and the tags and in each form shown: ثَلَّاجَة, ثَلَّاجَتَان, ثَلَّاجَات.
+  It is Japanese's furigana button in Arabic, and the two share `?r=on`.
+  Every letter is vowelled, a word inside a phrase with its case ending
+  (طَاوِلَةُ قَهْوَة), and the last letter is left bare, as the name is said
+  alone. Every thing in every scene has them, in its scene file, checked
+  by `cargo test`: each is its name with harakat added, nothing else, and
+  no letter is left without its vowel.
+- **The bathroom** — a new scene, after the living room in the list,
+  with 23 things: its tub and shower, its basin, its toilet with the bidet
+  sprayer, the shattaf, beside it, and what is used at each. Drawn in SVG,
+  the basic style, by a script, `art/bathroom/basic.py`, which writes its
+  regions too, and painted, realistic and Ghibli, seen from its open door.
+  Named in all eight languages, the Arabic with its harakat; not said yet.
+- **The bedroom** — a new scene, a grown-ups', before the bathroom in the
+  list, with 24 things: the bed with its headboard, pillows and
+  comforter, the nightstand and the flip alarm clock on it, the dressing
+  table, its stool and what lies on it, the clothes, the bags and the
+  slippers, and a walk-in closet, its door open. Drawn in SVG, the basic
+  style, by a script, `art/bedroom/basic.py`, which writes its regions
+  too, and painted, realistic and Ghibli. Named in all eight languages,
+  the Arabic with its harakat; not said yet.
+- **The kids' room and the classroom, in beta** — two new scenes, not on
+  ruya.info yet: shown by `trunk serve`, the kids' room after the bedroom
+  in the list and the classroom after the bathroom. The kids' room is a
+  child's (22 things): the bed, the wardrobe and the dresser, the clothes
+  hung and laid about, the toys on the floor. The classroom (22) is seen
+  from a pupil's desk, the school things spread on it, the blackboard, the
+  map and the clock on the wall behind. Each is drawn in SVG, the basic
+  style, by a script, `art/<scene>/basic.py`, which writes its regions
+  too; their paintings are to come, from the prompts in
+  `art/<scene>/realistic.prompt.md`. Named in all eight languages, the
+  Arabic with its harakat; not said yet.
+- **A scene in beta** — `"beta": true` in a scene's file keeps it off
+  ruya.info: a release build leaves it out of the list, the edges and the
+  address, unless built with `RUYA_SHOW_BETA=true`. `trunk serve` and
+  `cargo test` keep it.
+- **A scene before its recordings** — `"voiced": false` in a scene's
+  file: a thing tapped in it says nothing, `tools/voice.py` passes it by
+  unless it is named, and `cargo test` keeps it free of recordings till
+  the flag goes.
+
 ## [0.5.0] 2026-11-15
 
 ### Added

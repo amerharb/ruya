@@ -1,0 +1,230 @@
+{
+	"id": "kids-room",
+	"name": { "en": "kids' room", "ar": "غرفة أطفال", "de": "das Kinderzimmer", "sv": "ett barnrum", "es": "la habitación infantil", "uk": "дитяча кімната", "he": "חדר ילדים", "ja": "子ども部屋" },
+	"voiced": false,
+	"beta": true,
+	"things": {
+		"bed": {
+			"name": { "en": "bed", "ar": "سرير", "de": "das Bett", "sv": "en säng", "es": "la cama", "uk": "ліжко", "he": "מיטה", "ja": "ベッド" },
+			"plural": { "en": "beds", "ar": "أسرة", "de": "die Betten", "sv": "sängar", "es": "las camas", "uk": "ліжка", "he": "מיטות" },
+			"dual": { "ar": "سريران" },
+			"reading": { "ar": "سَرِير" },
+			"dual_reading": { "ar": "سَرِيرَان" },
+			"plural_reading": { "ar": "أَسِرَّة" }
+		},
+		"blanket": {
+			"name": { "en": "blanket", "ar": "بطانية", "de": "die Decke", "sv": "en filt", "es": "la manta", "uk": "ковдра", "he": "שמיכה", "ja": "毛布" },
+			"plural": { "en": "blankets", "ar": "بطانيات", "de": "die Decken", "sv": "filtar", "es": "las mantas", "uk": "ковдри", "he": "שמיכות" },
+			"dual": { "ar": "بطانيتان" },
+			"reading": { "ar": "بَطَّانِيَّة", "ja": "毛布[もうふ]" },
+			"dual_reading": { "ar": "بَطَّانِيَّتَان" },
+			"plural_reading": { "ar": "بَطَّانِيَّات" }
+		},
+		"pillow": {
+			"name": { "en": "pillow", "ar": "وسادة", "de": "das Kopfkissen", "sv": "en kudde", "es": "la almohada", "uk": "подушка", "he": "כרית", "ja": "枕" },
+			"plural": { "en": "pillows", "ar": "وسائد", "de": "die Kopfkissen", "sv": "kuddar", "es": "las almohadas", "uk": "подушки", "he": "כריות" },
+			"dual": { "ar": "وسادتان" },
+			"reading": { "ar": "وِسَادَة", "ja": "枕[まくら]" },
+			"dual_reading": { "ar": "وِسَادَتَان" },
+			"plural_reading": { "ar": "وَسَائِد" },
+			"note": "the bed's pillow, not the living room's cushion: de Kopfkissen, es almohada, ja 枕"
+		},
+		"nightstand": {
+			"name": { "en": "nightstand", "ar": "طاولة سرير", "de": "der Nachttisch", "sv": "ett nattduksbord", "es": "la mesilla de noche", "uk": "тумбочка", "he": "שידת לילה", "ja": "ナイトテーブル" },
+			"plural": { "en": "nightstands", "ar": "طاولات سرير", "de": "die Nachttische", "sv": "nattduksbord", "es": "las mesillas de noche", "uk": "тумбочки", "he": "שידות לילה" },
+			"dual": { "ar": "طاولتا سرير" },
+			"reading": { "ar": "طَاوِلَةُ سَرِير" },
+			"dual_reading": { "ar": "طَاوِلَتَا سَرِير" },
+			"plural_reading": { "ar": "طَاوِلَاتُ سَرِير" },
+			"note": "ar طاولة سرير, a bed's table; es mesilla de noche, as Spain says"
+		},
+		"alarm-clock": {
+			"name": { "en": "alarm clock", "ar": "منبه", "de": "der Wecker", "sv": "en väckarklocka", "es": "el despertador", "uk": "будильник", "he": "שעון מעורר", "ja": "目覚まし時計" },
+			"plural": { "en": "alarm clocks", "ar": "منبهات", "de": "die Wecker", "sv": "väckarklockor", "es": "los despertadores", "uk": "будильники", "he": "שעונים מעוררים" },
+			"dual": { "ar": "منبهان" },
+			"reading": { "ar": "مُنَبِّه", "ja": "目覚[めざ]まし時計[どけい]" },
+			"dual_reading": { "ar": "مُنَبِّهَان" },
+			"plural_reading": { "ar": "مُنَبِّهَات" }
+		},
+		"wardrobe": {
+			"name": { "en": "wardrobe", "ar": "خزانة ملابس", "de": "der Kleiderschrank", "sv": "en garderob", "es": "el armario", "uk": "гардероб", "he": "ארון בגדים", "ja": "クローゼット" },
+			"plural": { "en": "wardrobes", "ar": "خزائن ملابس", "de": "die Kleiderschränke", "sv": "garderober", "es": "los armarios", "uk": "гардероби", "he": "ארונות בגדים" },
+			"dual": { "ar": "خزانتا ملابس" },
+			"reading": { "ar": "خِزَانَةُ مَلَابِس" },
+			"dual_reading": { "ar": "خِزَانَتَا مَلَابِس" },
+			"plural_reading": { "ar": "خَزَائِنُ مَلَابِس" },
+			"note": "a free-standing one, as American English calls it too; ja クローゼット, the word used now"
+		},
+		"hanger": {
+			"name": { "en": "hanger", "ar": "علاقة ملابس", "de": "der Kleiderbügel", "sv": "en galge", "es": "la percha", "uk": "вішалка", "he": "קולב", "ja": "ハンガー" },
+			"plural": { "en": "hangers", "ar": "علاقات ملابس", "de": "die Kleiderbügel", "sv": "galgar", "es": "las perchas", "uk": "вішалки", "he": "קולבים" },
+			"dual": { "ar": "علاقتا ملابس" },
+			"reading": { "ar": "عِلَّاقَةُ مَلَابِس" },
+			"dual_reading": { "ar": "عِلَّاقَتَا مَلَابِس" },
+			"plural_reading": { "ar": "عِلَّاقَاتُ مَلَابِس" },
+			"note": "a clothes hanger: ar علاقة ملابس, شماعة as often; uk вішалка, плічка as often"
+		},
+		"dresser": {
+			"name": { "en": "dresser", "ar": "خزانة أدراج", "de": "die Kommode", "sv": "en byrå", "es": "la cómoda", "uk": "комод", "he": "שידה", "ja": "たんす" },
+			"plural": { "en": "dressers", "ar": "خزائن أدراج", "de": "die Kommoden", "sv": "byråar", "es": "las cómodas", "uk": "комоди", "he": "שידות" },
+			"dual": { "ar": "خزانتا أدراج" },
+			"reading": { "ar": "خِزَانَةُ أَدْرَاج" },
+			"dual_reading": { "ar": "خِزَانَتَا أَدْرَاج" },
+			"plural_reading": { "ar": "خَزَائِنُ أَدْرَاج" },
+			"note": "a chest of drawers, an American dresser; ar خزانة أدراج, a cupboard of drawers"
+		},
+		"slipper": {
+			"name": { "en": "slipper", "ar": "خف", "de": "der Hausschuh", "sv": "en toffel", "es": "la pantufla", "uk": "капець", "he": "נעל בית", "ja": "スリッパ" },
+			"plural": { "en": "slippers", "ar": "أخفاف", "de": "die Hausschuhe", "sv": "tofflor", "es": "las pantuflas", "uk": "капці", "he": "נעלי בית" },
+			"dual": { "ar": "خفان" },
+			"reading": { "ar": "خُفّ" },
+			"dual_reading": { "ar": "خُفَّان" },
+			"plural_reading": { "ar": "أَخْفَاف" },
+			"note": "ar خف, the formal word, شبشب as often; es pantufla, zapatilla as often in Spain, which is a sneaker too"
+		},
+		"pajamas": {
+			"name": { "en": "pajamas", "ar": "بيجامة", "de": "der Schlafanzug", "sv": "en pyjamas", "es": "el pijama", "uk": "піжама", "he": "פיג׳מה", "ja": "パジャマ" },
+			"plural": { "en": "pajamas", "ar": "بيجامات", "de": "die Schlafanzüge", "sv": "pyjamasar", "es": "los pijamas", "uk": "піжами", "he": "פיג׳מות" },
+			"dual": { "ar": "بيجامتان" },
+			"reading": { "ar": "بِيجَامَة" },
+			"dual_reading": { "ar": "بِيجَامَتَان" },
+			"plural_reading": { "ar": "بِيجَامَات" },
+			"note": "en pajamas, plural only, the American spelling; ar بيجامة, the word said everywhere, منامة the formal one"
+		},
+		"shirt": {
+			"name": { "en": "shirt", "ar": "قميص", "de": "das Hemd", "sv": "en skjorta", "es": "la camisa", "uk": "сорочка", "he": "חולצה", "ja": "シャツ" },
+			"plural": { "en": "shirts", "ar": "قمصان", "de": "die Hemden", "sv": "skjortor", "es": "las camisas", "uk": "сорочки", "he": "חולצות" },
+			"dual": { "ar": "قميصان" },
+			"reading": { "ar": "قَمِيص" },
+			"dual_reading": { "ar": "قَمِيصَان" },
+			"plural_reading": { "ar": "قُمْصَان" }
+		},
+		"dress": {
+			"name": { "en": "dress", "ar": "فستان", "de": "das Kleid", "sv": "en klänning", "es": "el vestido", "uk": "сукня", "he": "שמלה", "ja": "ワンピース" },
+			"plural": { "en": "dresses", "ar": "فساتين", "de": "die Kleider", "sv": "klänningar", "es": "los vestidos", "uk": "сукні", "he": "שמלות" },
+			"dual": { "ar": "فستانان" },
+			"reading": { "ar": "فُسْتَان" },
+			"dual_reading": { "ar": "فُسْتَانَان" },
+			"plural_reading": { "ar": "فَسَاتِين" },
+			"note": "ja ワンピース, a dress as it is called; ドレス is a gown"
+		},
+		"jacket": {
+			"name": { "en": "jacket", "ar": "سترة", "de": "die Jacke", "sv": "en jacka", "es": "la chaqueta", "uk": "куртка", "he": "מעיל", "ja": "ジャケット" },
+			"plural": { "en": "jackets", "ar": "سترات", "de": "die Jacken", "sv": "jackor", "es": "las chaquetas", "uk": "куртки", "he": "מעילים" },
+			"dual": { "ar": "سترتان" },
+			"reading": { "ar": "سُتْرَة" },
+			"dual_reading": { "ar": "سُتْرَتَان" },
+			"plural_reading": { "ar": "سُتُرَات" },
+			"note": "ar سترة, جاكيت as often"
+		},
+		"hat": {
+			"name": { "en": "hat", "ar": "قبعة", "de": "der Hut", "sv": "en hatt", "es": "el sombrero", "uk": "капелюх", "he": "כובע", "ja": "帽子" },
+			"plural": { "en": "hats", "ar": "قبعات", "de": "die Hüte", "sv": "hattar", "es": "los sombreros", "uk": "капелюхи", "he": "כובעים" },
+			"dual": { "ar": "قبعتان" },
+			"reading": { "ar": "قُبَّعَة", "ja": "帽子[ぼうし]" },
+			"dual_reading": { "ar": "قُبَّعَتَان" },
+			"plural_reading": { "ar": "قُبَّعَات" }
+		},
+		"scarf": {
+			"name": { "en": "scarf", "ar": "وشاح", "de": "der Schal", "sv": "en halsduk", "es": "la bufanda", "uk": "шарф", "he": "צעיף", "ja": "マフラー" },
+			"plural": { "en": "scarves", "ar": "أوشحة", "de": "die Schals", "sv": "halsdukar", "es": "las bufandas", "uk": "шарфи", "he": "צעיפים" },
+			"dual": { "ar": "وشاحان" },
+			"reading": { "ar": "وِشَاح" },
+			"dual_reading": { "ar": "وِشَاحَان" },
+			"plural_reading": { "ar": "أَوْشِحَة" },
+			"note": "a winter scarf: es bufanda; ja マフラー, as a winter scarf is called"
+		},
+		"sock": {
+			"name": { "en": "sock", "ar": "جورب", "de": "die Socke", "sv": "en strumpa", "es": "el calcetín", "uk": "шкарпетка", "he": "גרב", "ja": "靴下" },
+			"plural": { "en": "socks", "ar": "جوارب", "de": "die Socken", "sv": "strumpor", "es": "los calcetines", "uk": "шкарпетки", "he": "גרביים" },
+			"dual": { "ar": "جوربان" },
+			"reading": { "ar": "جَوْرَب", "ja": "靴下[くつした]" },
+			"dual_reading": { "ar": "جَوْرَبَان" },
+			"plural_reading": { "ar": "جَوَارِب" }
+		},
+		"shoe": {
+			"name": { "en": "shoe", "ar": "حذاء", "de": "der Schuh", "sv": "en sko", "es": "el zapato", "uk": "черевик", "he": "נעל", "ja": "靴" },
+			"plural": { "en": "shoes", "ar": "أحذية", "de": "die Schuhe", "sv": "skor", "es": "los zapatos", "uk": "черевики", "he": "נעליים" },
+			"dual": { "ar": "حذاءان" },
+			"reading": { "ar": "حِذَاء", "ja": "靴[くつ]" },
+			"dual_reading": { "ar": "حِذَاءَان" },
+			"plural_reading": { "ar": "أَحْذِيَة" }
+		},
+		"teddy-bear": {
+			"name": { "en": "teddy bear", "ar": "دبدوب", "de": "der Teddybär", "sv": "en nalle", "es": "el osito de peluche", "uk": "плюшевий ведмедик", "he": "דובון", "ja": "テディベア" },
+			"plural": { "en": "teddy bears", "ar": "دباديب", "de": "die Teddybären", "sv": "nallar", "es": "los ositos de peluche", "uk": "плюшеві ведмедики", "he": "דובונים" },
+			"dual": { "ar": "دبدوبان" },
+			"reading": { "ar": "دَبْدُوب" },
+			"dual_reading": { "ar": "دَبْدُوبَان" },
+			"plural_reading": { "ar": "دَبَادِيب" },
+			"note": "ar دبدوب, the word said everywhere, دمية دب the formal one; sv nalle"
+		},
+		"doll": {
+			"name": { "en": "doll", "ar": "دمية", "de": "die Puppe", "sv": "en docka", "es": "la muñeca", "uk": "лялька", "he": "בובה", "ja": "人形" },
+			"plural": { "en": "dolls", "ar": "دمى", "de": "die Puppen", "sv": "dockor", "es": "las muñecas", "uk": "ляльки", "he": "בובות" },
+			"dual": { "ar": "دميتان" },
+			"reading": { "ar": "دُمْيَة", "ja": "人形[にんぎょう]" },
+			"dual_reading": { "ar": "دُمْيَتَان" },
+			"plural_reading": { "ar": "دُمَى" }
+		},
+		"ball": {
+			"name": { "en": "ball", "ar": "كرة", "de": "der Ball", "sv": "en boll", "es": "la pelota", "uk": "м’яч", "he": "כדור", "ja": "ボール" },
+			"plural": { "en": "balls", "ar": "كرات", "de": "die Bälle", "sv": "bollar", "es": "las pelotas", "uk": "м’ячі", "he": "כדורים" },
+			"dual": { "ar": "كرتان" },
+			"reading": { "ar": "كُرَة" },
+			"dual_reading": { "ar": "كُرَتَان" },
+			"plural_reading": { "ar": "كُرَات" }
+		},
+		"toy-car": {
+			"name": { "en": "toy car", "ar": "سيارة لعبة", "de": "das Spielzeugauto", "sv": "en leksaksbil", "es": "el coche de juguete", "uk": "іграшкова машинка", "he": "מכונית צעצוע", "ja": "おもちゃの車" },
+			"plural": { "en": "toy cars", "ar": "سيارات لعبة", "de": "die Spielzeugautos", "sv": "leksaksbilar", "es": "los coches de juguete", "uk": "іграшкові машинки", "he": "מכוניות צעצוע" },
+			"dual": { "ar": "سيارتا لعبة" },
+			"reading": { "ar": "سَيَّارَةُ لُعْبَة", "ja": "おもちゃの車[くるま]" },
+			"dual_reading": { "ar": "سَيَّارَتَا لُعْبَة" },
+			"plural_reading": { "ar": "سَيَّارَاتُ لُعْبَة" }
+		},
+		"building-block": {
+			"name": { "en": "building block", "ar": "مكعب", "de": "der Bauklotz", "sv": "en byggkloss", "es": "el bloque de construcción", "uk": "кубик", "he": "קובייה", "ja": "積み木" },
+			"plural": { "en": "building blocks", "ar": "مكعبات", "de": "die Bauklötze", "sv": "byggklossar", "es": "los bloques de construcción", "uk": "кубики", "he": "קוביות" },
+			"dual": { "ar": "مكعبان" },
+			"reading": { "ar": "مُكَعَّب", "ja": "積[つ]み木[き]" },
+			"dual_reading": { "ar": "مُكَعَّبَان" },
+			"plural_reading": { "ar": "مُكَعَّبَات" },
+			"note": "ar مكعب, a cube, as children's blocks are called; uk кубик, he קובייה, a little cube too"
+		}
+	},
+	"styles": {
+		"basic": {
+			"picture": { "src": "scenes/kids-room/basic.svg", "thumb": "scenes/kids-room/basic.thumb.webp", "width": 1536, "height": 1024 },
+			"regions": [
+				{ "thing": "wardrobe", "d": "M8 112L40 106L460 106L492 112L492 782L8 782Z" },
+				{ "thing": "dress", "d": "M70 500L72 276L80 246L128 176L148 176L180 246L188 276L190 500Z" },
+				{ "thing": "shirt", "d": "M194 392L196 262L256 176L276 176L320 262L322 392L304 404L278 412L238 412L212 404Z" },
+				{ "thing": "hanger", "d": "M328 246L376 176L382 170L402 170L408 176L440 246L430 256L338 256Z" },
+				{ "thing": "jacket", "d": "M758 420L770 258L816 222L856 222L902 258L914 420L886 440L786 440Z" },
+				{ "thing": "hat", "d": "M933 261L968 214L1000 205L1032 214L1067 261L1067 267L1038 275L987 277L962 275L933 267Z" },
+				{ "thing": "scarf", "d": "M1084 202L1094 192L1154 192L1164 202L1164 398L1120 448L1094 448L1084 438Z" },
+				{ "thing": "nightstand", "d": "M510 600L670 600L670 616L660 770L652 792L528 792L520 770L510 616Z" },
+				{ "thing": "alarm-clock", "d": "M543 505L552 497L581 484L599 484L628 497L637 505L639 519L626 598L622 602L558 602L554 598L541 519Z" },
+				{ "thing": "bed", "d": "M672 444L728 444L1224 520L1224 792L672 792Z" },
+				{ "thing": "pillow", "d": "M734 554L862 554L862 612L734 612Z" },
+				{ "thing": "blanket", "d": "M840 742L842 600L852 594L1180 594L1188 602L1188 742L1157 748L869 748Z" },
+				{ "thing": "teddy-bear", "d": "M900 561L915 459L927 447L993 447L1005 459L1020 561L1018 573L1002 599L989 606L931 606L918 599L902 573Z" },
+				{ "thing": "pajamas", "d": "M1050 566L1058 528L1164 528L1172 566L1172 598L1050 598Z" },
+				{ "thing": "dresser", "d": "M1254 514L1516 514L1516 532L1504 770L1494 792L1276 792L1266 770L1254 532Z" },
+				{ "thing": "doll", "d": "M1336 522L1343 428L1348 412L1364 390L1374 383L1398 383L1408 390L1424 412L1429 428L1436 522L1414 561L1405 565L1367 565L1358 561Z" },
+				{ "thing": "shoe", "d": "M196 930L200 884L234 884L316 916L328 930L328 944L196 944Z" },
+				{ "thing": "shoe", "d": "M56 948L60 902L94 902L176 934L188 948L188 962L56 962Z" },
+				{ "thing": "sock", "d": "M370 864L416 864L464 928L464 970L372 970L370 880Z" },
+				{ "thing": "sock", "d": "M446 884L492 884L540 948L540 990L448 990L446 900Z" },
+				{ "thing": "slipper", "d": "M560 886L564 864L655 836L666 838L687 866L696 886L696 900L560 900Z" },
+				{ "thing": "slipper", "d": "M708 898L712 876L803 848L814 850L835 878L844 898L844 912L708 912Z" },
+				{ "thing": "ball", "d": "M885 917L893 897L909 881L929 873L951 873L971 881L987 897L995 917L995 939L987 959L971 975L951 983L929 983L909 975L893 959L885 939Z" },
+				{ "thing": "toy-car", "d": "M1052 920L1108 884L1120 880L1176 880L1190 884L1232 920L1232 962L1196 984L1088 984L1052 962Z" },
+				{ "thing": "building-block", "d": "M1286 912L1300 898L1372 898L1372 970L1358 984L1286 984Z" },
+				{ "thing": "building-block", "d": "M1366 912L1380 898L1452 898L1452 970L1438 984L1366 984Z" },
+				{ "thing": "building-block", "d": "M1326 834L1340 820L1412 820L1412 892L1398 906L1326 906Z" }
+			]
+		}
+	}
+}
