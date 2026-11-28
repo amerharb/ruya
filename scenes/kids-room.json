@@ -2,6 +2,7 @@
 	"id": "kids-room",
 	"name": { "en": "kids' room", "ar": "غرفة أطفال", "de": "das Kinderzimmer", "sv": "ett barnrum", "es": "la habitación infantil", "uk": "дитяча кімната", "he": "חדר ילדים", "ja": "子ども部屋" },
 	"voiced": false,
+	"beta": true,
 	"things": {
 		"bed": {
 			"name": { "en": "bed", "ar": "سرير", "de": "das Bett", "sv": "en säng", "es": "la cama", "uk": "ліжко", "he": "מיטה", "ja": "ベッド" },

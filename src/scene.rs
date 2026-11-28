@@ -33,6 +33,10 @@ pub struct Scene {
     /// then.
     #[serde(default = "yes")]
     pub voiced: bool,
+    /// Not on ruya.info yet: a scene still being made says `"beta": true`,
+    /// and a release build leaves it out (see [`show_beta`]).
+    #[serde(default)]
+    pub beta: bool,
     /// Every thing with a name, by id.
     pub things: BTreeMap<String, Thing>,
     /// Words painted in the pictures, by id: a sign's, in every language.
@@ -388,15 +392,28 @@ pub const SOURCES: &[(&str, &str)] = &[
     ("pasture", include_str!("../scenes/pasture.json")),
 ];
 
-pub static SCENES: LazyLock<Vec<Scene>> = LazyLock::new(|| {
+/// The scenes Ruya shows: every one embedded, but for those in beta where
+/// they are not shown. Each is out of the picker, the edges and the address
+/// alike; `?p=` naming one opens on the first scene.
+pub static SCENES: LazyLock<Vec<Scene>> = LazyLock::new(|| embedded(show_beta()));
+
+/// Whether scenes in beta are shown: in a debug build, as `trunk serve` and
+/// `cargo test` make, and in a release build made with `RUYA_SHOW_BETA=true`;
+/// not in the release build CI makes for ruya.info.
+pub fn show_beta() -> bool {
+    cfg!(debug_assertions) || option_env!("RUYA_SHOW_BETA") == Some("true")
+}
+
+fn embedded(beta: bool) -> Vec<Scene> {
     SOURCES
         .iter()
         .map(|(id, json)| {
             Scene::parse(json)
                 .unwrap_or_else(|e| panic!("scenes/{id}.json is checked by cargo test: {e}"))
         })
+        .filter(|s| beta || !s.beta)
         .collect()
-});
+}
 
 #[cfg(test)]
 mod tests {
@@ -474,6 +491,20 @@ mod tests {
             assert_eq!(s.step(Step::Next).id, s.next().id);
             assert_eq!(s.step(Step::Previous).id, s.previous().id);
         }
+    }
+
+    #[test]
+    fn a_release_build_leaves_out_the_scenes_in_beta_and_keeps_one() {
+        let release = embedded(false);
+        assert!(
+            !release.is_empty(),
+            "every scene is in beta: ruya.info would have none"
+        );
+        assert!(release.iter().all(|s| !s.beta));
+        let left_out = SOURCES.len() - release.len();
+        let beta = scenes().iter().filter(|(_, s)| s.beta).count();
+        assert_eq!(left_out, beta);
+        assert_eq!(embedded(true).len(), SOURCES.len());
     }
 
     #[test]

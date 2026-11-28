@@ -2,6 +2,7 @@
 	"id": "classroom",
 	"name": { "en": "classroom", "ar": "غرفة صف", "de": "das Klassenzimmer", "sv": "ett klassrum", "es": "el aula", "uk": "клас", "he": "כיתה", "ja": "教室" },
 	"voiced": false,
+	"beta": true,
 	"things": {
 		"blackboard": {
 			"name": { "en": "blackboard", "ar": "سبورة", "de": "die Tafel", "sv": "en tavla", "es": "la pizarra", "uk": "дошка", "he": "לוח", "ja": "黒板" },

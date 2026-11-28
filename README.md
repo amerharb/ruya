@@ -289,6 +289,11 @@ per style and the regions over it:
   theirs. `note`, optional, says why a word was chosen.
 - **`voiced`**, left out but for a scene added before its recordings,
   is `false` until they are made (see Voice).
+- **`beta`**, left out but for a scene still being made, is `true` until
+  it is ready for ruya.info. A release build leaves the scene out — of
+  the list, the edges and the address, where `?p=` naming it opens on the
+  kitchen — unless built with `RUYA_SHOW_BETA=true`; `trunk serve` and
+  `cargo test` keep it. Its pictures are still copied into `dist/`.
 - **`styles`** holds any of `basic`, `realistic` and `ghibli`. A style the
   scene lacks is left out.
 - The **picture** is in the scene's own folder, `public/scenes/<scene>/`,
@@ -347,6 +352,7 @@ logged as saying the name as it now is, and none left over.
   bar. Its originals go in `art/<id>/` the same way. Then its names are
   recorded, `python3 tools/voice.py <lang> <id>` in each language with a
   voice; or, to add it first, it says `"voiced": false` till they are.
+  One not ready for ruya.info says `"beta": true` till it is.
 - **A style:** a variant in `Style` with its code and its name in each
   language (`src/style.rs`), a field in `Styles` (`src/scene.rs`), then the
   picture and thumbnail, named by the style's code, in each scene's folder
@@ -711,6 +717,8 @@ trace it into polygons with a script.
   `wasm32-unknown-unknown` target on first use.
 - Trunk 0.22: `brew install trunk`, or `cargo install trunk --locked`.
 - `trunk serve` — http://127.0.0.1:8090, rebuilding on every change.
+- `RUYA_SHOW_BETA=true trunk build --release` — the same, with the
+  scenes in beta, to try them as ruya.info would serve them.
 - `trunk build --release` — the site in `dist/`: `index.html`, the
   WebAssembly, its loader, the stylesheet and `scenes/`. The release
   WebAssembly is about 505 KB, 196 KB compressed, the scene files
