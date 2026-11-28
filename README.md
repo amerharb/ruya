@@ -1,10 +1,10 @@
 # Ruya
 
 Ruya — رؤية, "sight" — is a picture dictionary. A big picture of a place, a
-kitchen, a living room, a street, a fruit stand, a vegetable stand, a
-farmyard or a pasture, fills the screen; point at a thing in it and its
-name appears, in the language you picked. Change the language and every
-name changes with it.
+kitchen, a living room, a bedroom, a bathroom, a street, a fruit stand, a
+vegetable stand, a farmyard or a pasture, fills the screen; point at a
+thing in it and its name appears, in the language you picked. Change the
+language and every name changes with it.
 
 It is written in Rust with [Leptos](https://leptos.dev), compiled to
 WebAssembly and built with [Trunk](https://trunk-rs.github.io/trunk). Nothing
@@ -721,8 +721,8 @@ trace it into polygons with a script.
   scenes in beta, to try them as ruya.info would serve them.
 - `trunk build --release` — the site in `dist/`: `index.html`, the
   WebAssembly, its loader, the stylesheet and `scenes/`. The release
-  WebAssembly is about 505 KB, 196 KB compressed, the scene files
-  included.
+  WebAssembly is about 620 KB, 224 KB compressed, the scene files
+  included, those in beta too.
 - `cargo test`, `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`
   — run on the host, no browser needed. CI runs them and a release build.
 
