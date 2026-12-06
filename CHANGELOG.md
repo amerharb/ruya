@@ -4,6 +4,13 @@
 
 ## [0.7.0] (unreleased)
 
+### Changed
+- **The realistic pictures in beta** — ruya.info shows each scene as the
+  drawing and the Ghibli painting only, and opens in the Ghibli one;
+  `?s=realistic` is ignored there, as an unknown style is. `trunk serve`
+  still shows the realistic pictures, and a release build made with
+  `RUYA_SHOW_BETA=true` does too. A style is marked so in `Style::beta`.
+
 ## [0.6.0] 2026-11-28
 
 ### Added

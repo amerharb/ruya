@@ -5,8 +5,11 @@
 //!
 //! Adding one: a variant here, a field in `scene::Styles`, and an arm in each
 //! match. A scene need not have every style; the switch shows those it has.
+//! A style may be in beta, as a scene may: shown by `trunk serve`, not on
+//! ruya.info (see [`show_beta`]).
 
 use crate::lang::Lang;
+use crate::scene::show_beta;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum Style {
@@ -19,8 +22,25 @@ impl Style {
     /// In the order the switch shows them.
     pub const ALL: [Style; 3] = [Style::Basic, Style::Realistic, Style::Ghibli];
 
-    /// What a scene opens in when nothing was chosen.
-    pub const DEFAULT: Style = Style::Realistic;
+    /// What a scene opens in when nothing was chosen; never one in beta.
+    pub const DEFAULT: Style = Style::Ghibli;
+
+    /// Still being made, and so not on ruya.info: the realistic pictures,
+    /// for now.
+    pub fn beta(self) -> bool {
+        matches!(self, Style::Realistic)
+    }
+
+    /// Whether this build shows the style: every one, but for those in beta
+    /// where those are not shown.
+    pub fn shown(self) -> bool {
+        self.shown_with(show_beta())
+    }
+
+    /// As [`Style::shown`], in a build that shows what is in beta or not.
+    pub fn shown_with(self, beta: bool) -> bool {
+        beta || !self.beta()
+    }
 
     /// The `?s=` value.
     pub fn code(self) -> &'static str {
@@ -31,8 +51,13 @@ impl Style {
         }
     }
 
+    /// The style a `?s=` value names, if this build shows it: one in beta,
+    /// asked for on ruya.info, is ignored as an unknown one is.
     pub fn from_code(code: &str) -> Option<Style> {
-        Style::ALL.into_iter().find(|s| s.code() == code.trim())
+        Style::ALL
+            .into_iter()
+            .filter(|s| s.shown())
+            .find(|s| s.code() == code.trim())
     }
 
     /// The word for "style", the switch's accessible name.
@@ -93,6 +118,14 @@ mod tests {
         }
         assert_eq!(Style::from_code("photo"), None);
         assert!(Style::ALL.contains(&Style::DEFAULT));
+    }
+
+    #[test]
+    fn ruya_opens_in_a_style_that_is_not_in_beta() {
+        assert!(!Style::DEFAULT.beta());
+        assert!(Style::DEFAULT.shown_with(false));
+        assert!(Style::Realistic.shown_with(true));
+        assert!(!Style::Realistic.shown_with(false));
     }
 
     #[test]

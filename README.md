@@ -72,9 +72,14 @@ A scene can be shown in more than one style, each its own picture of the
 same place:
 
 - **Basic** — a flat drawing in a few colours, with less to look at.
-- **Realistic** — a painted picture, made in ChatGPT. The default.
+- **Realistic** — a painted picture, made in ChatGPT. In beta: shown by
+  `trunk serve`, not on ruya.info.
 - **Ghibli** — the realistic picture painted again in the manner of Studio
-  Ghibli's films, warm and hand-drawn, made in ChatGPT.
+  Ghibli's films, warm and hand-drawn, made in ChatGPT. The default.
+
+A style in beta, as a scene in beta is, is left out of a release build
+unless it is made with `RUYA_SHOW_BETA=true`: out of the bar, and `?s=`
+naming it is ignored. `Style::beta` (`src/style.rs`) says which are.
 
 The bar shows a thumbnail of each, the one shown ringed; a scene in one
 style only shows none. Each style has its own regions, since the fridge
@@ -145,7 +150,7 @@ browser's languages it has, else English.
 - `p` — the place, the scene's id, e.g. `?p=living-room`. Written when one
   is picked; absent, or unknown, is the kitchen. (`p`, as `s` was taken.)
 - `s` — the style, `basic`, `realistic` or `ghibli`, e.g. `?s=basic`.
-  Written when one is picked; absent, or unknown, is realistic. A scene without the
+  Written when one is picked; absent, or unknown, is Ghibli. A scene without the
   style asked for opens in its first.
 - `n` — `?n=all` opens with every name showing. Written when the all-names
   button is pressed, and taken out again when it is released.
@@ -718,7 +723,8 @@ trace it into polygons with a script.
 - Trunk 0.22: `brew install trunk`, or `cargo install trunk --locked`.
 - `trunk serve` — http://127.0.0.1:8090, rebuilding on every change.
 - `RUYA_SHOW_BETA=true trunk build --release` — the same, with the
-  scenes in beta, to try them as ruya.info would serve them.
+  scenes and the styles in beta, to try them as ruya.info would serve
+  them.
 - `trunk build --release` — the site in `dist/`: `index.html`, the
   WebAssembly, its loader, the stylesheet and `scenes/`. The release
   WebAssembly is about 620 KB, 224 KB compressed, the scene files

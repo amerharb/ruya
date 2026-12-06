@@ -243,18 +243,21 @@ impl Scene {
         Ok(scene)
     }
 
-    /// The styles this scene has, in the switch's order.
+    /// The styles this scene has that this build shows, in the switch's
+    /// order.
     pub fn renderings(&self) -> impl Iterator<Item = (Style, &Rendering)> {
         Style::ALL
             .into_iter()
+            .filter(|s| s.shown())
             .filter_map(|s| self.styles.get(s).map(|r| (s, r)))
     }
 
     /// The scene in the style asked for, or in its first style when it does
-    /// not have that one.
+    /// not have that one or this build does not show it.
     pub fn rendering_or_first(&self, style: Style) -> (Style, &Rendering) {
         self.styles
             .get(style)
+            .filter(|_| style.shown())
             .map(|r| (style, r))
             .or_else(|| self.renderings().next())
             .expect("every scene has a style — checked by cargo test")
@@ -511,6 +514,18 @@ mod tests {
     fn every_scene_has_a_style() {
         for (file, scene) in scenes() {
             assert!(scene.renderings().next().is_some(), "{file}: no style");
+        }
+    }
+
+    #[test]
+    fn every_scene_on_ruya_info_has_a_style_not_in_beta() {
+        for (file, scene) in scenes().iter().filter(|(_, s)| !s.beta) {
+            assert!(
+                Style::ALL
+                    .into_iter()
+                    .any(|s| s.shown_with(false) && scene.styles.get(s).is_some()),
+                "{file}: every style it has is in beta, so ruya.info would show none"
+            );
         }
     }
 
