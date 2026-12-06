@@ -2,6 +2,8 @@
 
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.7.0] (unreleased)
+
 ## [0.6.0] 2026-11-28
 
 ### Added
