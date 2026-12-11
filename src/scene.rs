@@ -27,12 +27,14 @@ use std::sync::LazyLock;
 pub struct Scene {
     pub id: String,
     pub name: Names,
-    /// Whether its names are recorded: a new scene may come before its
-    /// recordings, `"voiced": false` until `tools/voice.py` has said them
-    /// in every language with a voice, and says nothing when tapped till
-    /// then.
-    #[serde(default = "yes")]
-    pub voiced: bool,
+    /// The languages its names are recorded in, while not yet every one
+    /// with a voice: a new scene may come before its recordings,
+    /// `"voiced": []`, and gains each language's code as `tools/voice.py`
+    /// says its names in it; the list goes once every language is there.
+    /// Left out, it is every one. A thing tapped says nothing in a
+    /// language the list leaves out (see [`Scene::voiced_in`]).
+    #[serde(default, deserialize_with = "langs")]
+    voiced: Option<Vec<Lang>>,
     /// Not on ruya.info yet: a scene still being made says `"beta": true`,
     /// and a release build leaves it out (see [`show_beta`]).
     #[serde(default)]
@@ -281,6 +283,12 @@ impl Scene {
         )
     }
 
+    /// Whether a thing's name is said in `lang`: a language Ruya has a
+    /// voice for, and one the scene's names are recorded in.
+    pub fn voiced_in(&self, lang: Lang) -> bool {
+        lang.voice_name().is_some() && self.voiced.as_ref().is_none_or(|v| v.contains(&lang))
+    }
+
     pub fn find(id: &str) -> Option<&'static Scene> {
         SCENES.iter().find(|s| s.id == id.trim())
     }
@@ -364,8 +372,18 @@ impl Styles {
     }
 }
 
-fn yes() -> bool {
-    true
+/// A list of language codes, as `"voiced"` has them.
+fn langs<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Option<Vec<Lang>>, D::Error> {
+    Vec::<String>::deserialize(d)?
+        .iter()
+        .map(|code| {
+            Lang::ALL
+                .into_iter()
+                .find(|l| l.code() == code)
+                .ok_or_else(|| serde::de::Error::custom(format!("no language \"{code}\"")))
+        })
+        .collect::<Result<_, _>>()
+        .map(Some)
 }
 
 fn largest(rings: &[Ring]) -> Option<&[(f64, f64)]> {
@@ -481,6 +499,32 @@ mod tests {
         for (id, json) in SOURCES {
             assert_eq!(&Scene::parse(json).unwrap().id, id);
         }
+    }
+
+    #[test]
+    fn a_scene_says_its_names_in_the_languages_it_is_voiced_in() {
+        let kitchen = include_str!("../scenes/kitchen.json");
+        let voiced = |list: &str| {
+            Scene::parse(&kitchen.replacen(
+                "\"id\": \"kitchen\",",
+                &format!("\"id\": \"kitchen\", \"voiced\": {list},"),
+                1,
+            ))
+        };
+        let all = Scene::parse(kitchen).unwrap();
+        let spanish = voiced("[\"es\"]").unwrap();
+        let none = voiced("[]").unwrap();
+        for lang in Lang::ALL {
+            assert!(all.voiced_in(lang));
+            assert_eq!(spanish.voiced_in(lang), lang == Lang::Es);
+            assert!(!none.voiced_in(lang));
+        }
+        assert!(
+            voiced("[\"xx\"]")
+                .unwrap_err()
+                .contains("no language \"xx\"")
+        );
+        assert!(voiced("false").is_err());
     }
 
     #[test]
@@ -985,22 +1029,28 @@ mod tests {
     #[test]
     fn every_name_is_recorded_in_a_language_with_a_voice() {
         for (file, scene) in scenes() {
-            if !scene.voiced {
-                // none yet, and none at all: once they are made, the flag
-                // goes, so it cannot stay to keep the recordings unsaid
-                for lang in Lang::ALL {
-                    let code = lang.code();
-                    let dir = root().join("public/scenes").join(&scene.id).join("voice");
-                    let log = root()
-                        .join("art")
-                        .join(&scene.id)
-                        .join(format!("voice.{code}.json"));
+            if let Some(voiced) = &scene.voiced {
+                // the languages still to come are what the list is for:
+                // once none are, it goes
+                for lang in voiced {
                     assert!(
-                        !dir.exists() && !log.exists(),
-                        "{file}: recordings for a scene that says \"voiced\": false — drop the flag once every language is recorded"
+                        lang.voice_name().is_some(),
+                        "{file}: \"voiced\" names {}, which has no voice",
+                        lang.code()
                     );
                 }
-                continue;
+                let once: HashSet<_> = voiced.iter().collect();
+                assert_eq!(
+                    once.len(),
+                    voiced.len(),
+                    "{file}: \"voiced\" names a language twice"
+                );
+                assert!(
+                    Lang::ALL
+                        .iter()
+                        .any(|l| l.voice_name().is_some() && !voiced.contains(l)),
+                    "{file}: \"voiced\" names every language with a voice — drop it"
+                );
             }
             for lang in Lang::ALL {
                 let code = lang.code();
@@ -1009,6 +1059,10 @@ mod tests {
                     .join(&scene.id)
                     .join("voice")
                     .join(code);
+                let log = root()
+                    .join("art")
+                    .join(&scene.id)
+                    .join(format!("voice.{code}.json"));
                 if lang.voice_name().is_none() {
                     assert!(
                         !dir.exists(),
@@ -1016,10 +1070,15 @@ mod tests {
                     );
                     continue;
                 }
-                let log = root()
-                    .join("art")
-                    .join(&scene.id)
-                    .join(format!("voice.{code}.json"));
+                if !scene.voiced_in(lang) {
+                    // none yet, and none at all: a language's code goes in
+                    // the list with its recordings, so none are kept unsaid
+                    assert!(
+                        !dir.exists() && !log.exists(),
+                        "{file}: recordings in {code}, which \"voiced\" leaves out — add \"{code}\" once they are all made"
+                    );
+                    continue;
+                }
                 let json = std::fs::read_to_string(&log).unwrap_or_else(|_| {
                     panic!("{file}: no {} — run tools/voice.py {code}", log.display())
                 });

@@ -10,8 +10,17 @@
   OpenAI's image API rather than by hand in ChatGPT. Each comes back as a
   draft to be looked at, and only the one chosen is kept; drafts are never
   committed. The key is read from `OPENAI_API_KEY` or the macOS keychain.
+- **The bathroom and the bedroom said in Spanish** — their 47 things, each
+  for one and for many, 94 recordings by Elvira, as the other scenes'
+  Spanish. Their other languages are to come.
 
 ### Changed
+- **`voiced` lists languages** — a scene before its recordings lists the
+  languages it has them in, `"voiced": ["es"]`, rather than saying
+  `false` until every one is made, so it speaks in those already
+  recorded. The kids' room and the classroom say `[]`. `cargo test` fails
+  on recordings in a language left out, and on a list naming every
+  language, which goes instead.
 - **The realistic pictures in beta** — ruya.info shows each scene as the
   drawing and the Ghibli painting only, and opens in the Ghibli one;
   `?s=realistic` is ignored there, as an unknown style is. `trunk serve`

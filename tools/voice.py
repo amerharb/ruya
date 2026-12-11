@@ -16,9 +16,11 @@ the plural follows its singular closely, and ffmpeg writes
 `public/scenes/<scene>/voice/<lang>/<thing>.<number>.mp3`, mono, 24 kHz,
 48 kbps. A word said the same in two scenes is recorded once and copied.
 
-A scene added before its recordings says `"voiced": false` in its file,
-and is skipped unless named. Name it in every language with a voice, then
-drop the flag: `cargo test` fails while a scene has both.
+A scene added before its recordings lists in its file the languages it
+has them in, `"voiced": []` at first, and is skipped in any other unless
+named. Name it to record it in one, listen, then add the language's code;
+once every language with a voice is there, the list goes. `cargo test`
+fails on recordings in a language the list leaves out.
 
 What each recording says is logged in `art/<scene>/voice.<lang>.json`, by
 the name it was made for, so `cargo test` catches a name changed since its
@@ -153,10 +155,11 @@ def main():
     for path in paths:
         scene = json.loads(path.read_text())
         sid = scene["id"]
-        if not scene.get("voiced", True) and not args.scenes:
-            # a scene added before its recordings: recorded only when named,
-            # so a run for another scene's sake does not half record it
-            print(f"  {sid}: \"voiced\": false, skipped; name it to record it")
+        listed = lang in scene.get("voiced", [lang])
+        if not listed and not args.scenes:
+            # a scene not recorded in this language yet: recorded only when
+            # named, so a run for another scene's sake does not half record it
+            print(f"  {sid}: not voiced in {lang}, skipped; name it to record it")
             continue
         out = ROOT / "public" / "scenes" / sid / "voice" / lang
         log_path = ROOT / "art" / sid / f"voice.{lang}.json"
@@ -195,6 +198,8 @@ def main():
             log_path.parent.mkdir(parents=True, exist_ok=True)
             log = {"voice": voice, "said": said}
             log_path.write_text(json.dumps(log, ensure_ascii=False, indent="\t") + "\n")
+            if not listed:
+                print(f"  {sid}: once they are heard, add \"{lang}\" to its \"voiced\"")
 
     print(f"{lang}, {voice}: {count} recording{'s' * (count != 1)} "
           f"{'to make' if args.dry else 'made'}")

@@ -223,11 +223,13 @@ listen to a new one rather than compare files. A word Edge says wrong
 gets what to say instead in the script's `SAY`, by the word, or by the
 thing and its number (`lamb.two`) where one written word is two.
 
-A scene may come before its recordings: its file says `"voiced": false`,
-a thing tapped in it says nothing, and `tools/voice.py` passes it by
-unless it is named. Once it is recorded in every language with a voice,
-the flag goes; `cargo test` fails while a scene has both the flag and a
-recording.
+A scene may come before its recordings: its file lists the languages it
+has them in, `"voiced": []` at first and `["es"]` once its Spanish is
+made. In any other a thing tapped says nothing, and `tools/voice.py`
+passes the scene by unless it is named. Each language goes in the list
+once its recordings are made and heard, and the list goes once every
+language with a voice is in it; `cargo test` fails on a recording in a
+language the list leaves out, and on a list naming them all.
 
 ## Counting opens
 
@@ -293,7 +295,8 @@ per style and the regions over it:
   **`plural_reading`** are the Arabic names for two and for many with
   theirs. `note`, optional, says why a word was chosen.
 - **`voiced`**, left out but for a scene added before its recordings,
-  is `false` until they are made (see Voice).
+  lists the languages they are made in, by code, until every one is
+  (see Voice).
 - **`beta`**, left out but for a scene still being made, is `true` until
   it is ready for ruya.info. A release build leaves the scene out — of
   the list, the edges and the address, where `?p=` naming it opens on the
@@ -356,7 +359,7 @@ logged as saying the name as it now is, and none left over.
   line in `SOURCES` in `src/scene.rs`, which is the order of the list in the
   bar. Its originals go in `art/<id>/` the same way. Then its names are
   recorded, `python3 tools/voice.py <lang> <id>` in each language with a
-  voice; or, to add it first, it says `"voiced": false` till they are.
+  voice; or, to add it first, it says `"voiced": []` till they are.
   One not ready for ruya.info says `"beta": true` till it is.
 - **A style:** a variant in `Style` with its code and its name in each
   language (`src/style.rs`), a field in `Styles` (`src/scene.rs`), then the

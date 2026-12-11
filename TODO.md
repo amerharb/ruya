@@ -15,11 +15,12 @@ What is still to be added, the first the most wanted.
    but not yet for feedback, so sada learns it first, in a version of its
    own. Sent only from ruya.info, or where `sada-url` points, as the opens
    are (`src/sada.rs`).
-2. **The four new rooms said aloud** — the bedroom, the kids' room, the
-   bathroom and the classroom say `"voiced": false`: 91 things, each said
-   in its forms in all eight languages, about 1,450 recordings with
-   `tools/voice.py`, each heard before it is kept. The flag goes once a
-   scene's are all made.
+2. **The four new rooms said aloud** — 91 things, each said in its forms
+   in all eight languages, 1,456 recordings with `tools/voice.py`, each
+   heard before it is kept. 94 are made: the bathroom and the bedroom in
+   Spanish, `"voiced": ["es"]`; the kids' room and the classroom say `[]`.
+   Each language's code goes in a scene's list once it is recorded, and
+   the list goes once all are.
 3. **The kids' room and the classroom painted** — realistic and Ghibli,
    from the prompts in `art/<scene>/realistic.prompt.md`, with
    `tools/paint.py`, their regions drawn over each; then `"beta": true`
