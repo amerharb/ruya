@@ -382,7 +382,12 @@ logged as saying the name as it now is, and none left over.
 
 ## Pictures and licences
 
-- **Realistic** and **Ghibli** pictures are made in ChatGPT. Each one's
+- **Realistic** and **Ghibli** pictures are made in ChatGPT, or by
+  `python3 tools/paint.py <scene> <style>` with OpenAI's image API: the
+  realistic from its prompt, the Ghibli by painting the realistic again,
+  each as a draft, `art/<scene>/<style>.draft-<k>.png`, to be looked at
+  before the one chosen is renamed to stay. Its key is `OPENAI_API_KEY`
+  or the keychain's `openai-api-key`, never in the repository. Each one's
   original is kept as it came in `art/<scene>/`, named by its style, and
   the WebP the app shows is made from it with
   `cwebp -q 80 -m 6 -metadata none art/<scene>/<style>.png -o public/scenes/<scene>/<style>.webp`:

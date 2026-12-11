@@ -21,5 +21,6 @@ What is still to be added, the first the most wanted.
    `tools/voice.py`, each heard before it is kept. The flag goes once a
    scene's are all made.
 3. **The kids' room and the classroom painted** — realistic and Ghibli,
-   from the prompts in `art/<scene>/realistic.prompt.md`, their regions
-   drawn over each; then `"beta": true` goes and they reach ruya.info.
+   from the prompts in `art/<scene>/realistic.prompt.md`, with
+   `tools/paint.py`, their regions drawn over each; then `"beta": true`
+   goes and they reach ruya.info.

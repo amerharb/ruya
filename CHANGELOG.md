@@ -4,6 +4,13 @@
 
 ## [0.7.0] (unreleased)
 
+### Added
+- **`tools/paint.py`** — a scene's realistic picture painted from its
+  prompt, and its Ghibli one by painting the realistic again, with
+  OpenAI's image API rather than by hand in ChatGPT. Each comes back as a
+  draft to be looked at, and only the one chosen is kept; drafts are never
+  committed. The key is read from `OPENAI_API_KEY` or the macOS keychain.
+
 ### Changed
 - **The realistic pictures in beta** — ruya.info shows each scene as the
   drawing and the Ghibli painting only, and opens in the Ghibli one;
