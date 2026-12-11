@@ -17,8 +17,9 @@ What is still to be added, the first the most wanted.
    are (`src/sada.rs`).
 2. **The four new rooms said aloud** — 91 things, each said in its forms
    in all eight languages, 1,456 recordings with `tools/voice.py`, each
-   heard before it is kept. 94 are made: the bathroom and the bedroom in
-   Spanish, `"voiced": ["es"]`; the kids' room and the classroom say `[]`.
+   heard before it is kept. 235 are made: the bathroom and the bedroom in
+   Arabic and Spanish, `"voiced": ["ar", "es"]`; the kids' room and the
+   classroom say `[]`.
    Each language's code goes in a scene's list once it is recorded, and
    the list goes once all are.
 3. **The kids' room and the classroom painted** — realistic and Ghibli,

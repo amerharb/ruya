@@ -10,9 +10,11 @@
   OpenAI's image API rather than by hand in ChatGPT. Each comes back as a
   draft to be looked at, and only the one chosen is kept; drafts are never
   committed. The key is read from `OPENAI_API_KEY` or the macOS keychain.
-- **The bathroom and the bedroom said in Spanish** — their 47 things, each
-  for one and for many, 94 recordings by Elvira, as the other scenes'
-  Spanish. Their other languages are to come.
+- **The bathroom and the bedroom said in Spanish and Arabic** — their 47
+  things, in Spanish for one and for many, 94 recordings by Elvira, and in
+  Arabic for one, two and many, 141 by Hamed, as the other scenes'. The
+  Arabic words Hamed misread bare, 20 of them, are said from their
+  harakat. Their other languages are to come.
 
 ### Changed
 - **`voiced` lists languages** — a scene before its recordings lists the
