@@ -1,18 +1,18 @@
 {
 	"id": "bedroom",
-	"name": { "en": "bedroom", "ar": "غرفة نوم", "de": "das Schlafzimmer", "sv": "ett sovrum", "es": "el dormitorio", "uk": "спальня", "he": "חדר שינה", "ja": "寝室" },
+	"name": { "en": "bedroom", "ar": "غرفة نوم", "de": "das Schlafzimmer", "sv": "ett sovrum", "es": "el dormitorio", "uk": "спальня", "he": "חדר שינה", "ja": "寝室", "pt": "o quarto" },
 	"things": {
 		"bed": {
-			"name": { "en": "bed", "ar": "سرير", "de": "das Bett", "sv": "en säng", "es": "la cama", "uk": "ліжко", "he": "מיטה", "ja": "ベッド" },
-			"plural": { "en": "beds", "ar": "أسرة", "de": "die Betten", "sv": "sängar", "es": "las camas", "uk": "ліжка", "he": "מיטות" },
+			"name": { "en": "bed", "ar": "سرير", "de": "das Bett", "sv": "en säng", "es": "la cama", "uk": "ліжко", "he": "מיטה", "ja": "ベッド", "pt": "a cama" },
+			"plural": { "en": "beds", "ar": "أسرة", "de": "die Betten", "sv": "sängar", "es": "las camas", "uk": "ліжка", "he": "מיטות", "pt": "as camas" },
 			"dual": { "ar": "سريران" },
 			"reading": { "ar": "سَرِير" },
 			"dual_reading": { "ar": "سَرِيرَان" },
 			"plural_reading": { "ar": "أَسِرَّة" }
 		},
 		"headboard": {
-			"name": { "en": "headboard", "ar": "ظهر سرير", "de": "das Kopfteil", "sv": "en sänggavel", "es": "el cabecero", "uk": "узголів’я", "he": "ראש מיטה", "ja": "ヘッドボード" },
-			"plural": { "en": "headboards", "ar": "ظهور أسرة", "de": "die Kopfteile", "sv": "sänggavlar", "es": "los cabeceros", "uk": "узголів’я", "he": "ראשי מיטה" },
+			"name": { "en": "headboard", "ar": "ظهر سرير", "de": "das Kopfteil", "sv": "en sänggavel", "es": "el cabecero", "uk": "узголів’я", "he": "ראש מיטה", "ja": "ヘッドボード", "pt": "a cabeceira" },
+			"plural": { "en": "headboards", "ar": "ظهور أسرة", "de": "die Kopfteile", "sv": "sänggavlar", "es": "los cabeceros", "uk": "узголів’я", "he": "ראשי מיטה", "pt": "as cabeceiras" },
 			"dual": { "ar": "ظهرا سرير" },
 			"reading": { "ar": "ظَهْرُ سَرِير" },
 			"dual_reading": { "ar": "ظَهْرَا سَرِير" },
@@ -20,8 +20,8 @@
 			"note": "ar ظهر سرير, a bed's back, as the headboard is called; uk узголів’я, the same for one and many"
 		},
 		"comforter": {
-			"name": { "en": "comforter", "ar": "لحاف", "de": "die Bettdecke", "sv": "ett täcke", "es": "el edredón", "uk": "ковдра", "he": "שמיכת פוך", "ja": "掛け布団" },
-			"plural": { "en": "comforters", "ar": "ألحفة", "de": "die Bettdecken", "sv": "täcken", "es": "los edredones", "uk": "ковдри", "he": "שמיכות פוך" },
+			"name": { "en": "comforter", "ar": "لحاف", "de": "die Bettdecke", "sv": "ett täcke", "es": "el edredón", "uk": "ковдра", "he": "שמיכת פוך", "ja": "掛け布団", "pt": "o edredão" },
+			"plural": { "en": "comforters", "ar": "ألحفة", "de": "die Bettdecken", "sv": "täcken", "es": "los edredones", "uk": "ковдри", "he": "שמיכות פוך", "pt": "os edredões" },
 			"dual": { "ar": "لحافان" },
 			"reading": { "ar": "لِحَاف", "ja": "掛[か]け布団[ぶとん]" },
 			"dual_reading": { "ar": "لِحَافَان" },
@@ -29,8 +29,8 @@
 			"note": "the thick bed cover: American comforter, a duvet; de Bettdecke, sv täcke, es edredón, he שמיכת פוך, a down blanket, ja 掛け布団, against the kids' room's blanket"
 		},
 		"pillow": {
-			"name": { "en": "pillow", "ar": "وسادة", "de": "das Kopfkissen", "sv": "en kudde", "es": "la almohada", "uk": "подушка", "he": "כרית", "ja": "枕" },
-			"plural": { "en": "pillows", "ar": "وسائد", "de": "die Kopfkissen", "sv": "kuddar", "es": "las almohadas", "uk": "подушки", "he": "כריות" },
+			"name": { "en": "pillow", "ar": "وسادة", "de": "das Kopfkissen", "sv": "en kudde", "es": "la almohada", "uk": "подушка", "he": "כרית", "ja": "枕", "pt": "a almofada" },
+			"plural": { "en": "pillows", "ar": "وسائد", "de": "die Kopfkissen", "sv": "kuddar", "es": "las almohadas", "uk": "подушки", "he": "כריות", "pt": "as almofadas" },
 			"dual": { "ar": "وسادتان" },
 			"reading": { "ar": "وِسَادَة", "ja": "枕[まくら]" },
 			"dual_reading": { "ar": "وِسَادَتَان" },
@@ -38,8 +38,8 @@
 			"note": "the bed's pillow, as in the kids' room"
 		},
 		"nightstand": {
-			"name": { "en": "nightstand", "ar": "طاولة سرير", "de": "der Nachttisch", "sv": "ett nattduksbord", "es": "la mesilla de noche", "uk": "тумбочка", "he": "שידת לילה", "ja": "ナイトテーブル" },
-			"plural": { "en": "nightstands", "ar": "طاولات سرير", "de": "die Nachttische", "sv": "nattduksbord", "es": "las mesillas de noche", "uk": "тумбочки", "he": "שידות לילה" },
+			"name": { "en": "nightstand", "ar": "طاولة سرير", "de": "der Nachttisch", "sv": "ett nattduksbord", "es": "la mesilla de noche", "uk": "тумбочка", "he": "שידת לילה", "ja": "ナイトテーブル", "pt": "a mesa de cabeceira" },
+			"plural": { "en": "nightstands", "ar": "طاولات سرير", "de": "die Nachttische", "sv": "nattduksbord", "es": "las mesillas de noche", "uk": "тумбочки", "he": "שידות לילה", "pt": "as mesas de cabeceira" },
 			"dual": { "ar": "طاولتا سرير" },
 			"reading": { "ar": "طَاوِلَةُ سَرِير" },
 			"dual_reading": { "ar": "طَاوِلَتَا سَرِير" },
@@ -47,25 +47,25 @@
 			"note": "ar طاولة سرير, a bed's table; es mesilla de noche, as Spain says"
 		},
 		"lamp": {
-			"name": { "en": "lamp", "ar": "مصباح", "de": "die Lampe", "sv": "en lampa", "es": "la lámpara", "uk": "лампа", "he": "מנורה", "ja": "ランプ" },
-			"plural": { "en": "lamps", "ar": "مصابيح", "de": "die Lampen", "sv": "lampor", "es": "las lámparas", "uk": "лампи", "he": "מנורות" },
+			"name": { "en": "lamp", "ar": "مصباح", "de": "die Lampe", "sv": "en lampa", "es": "la lámpara", "uk": "лампа", "he": "מנורה", "ja": "ランプ", "pt": "o candeeiro" },
+			"plural": { "en": "lamps", "ar": "مصابيح", "de": "die Lampen", "sv": "lampor", "es": "las lámparas", "uk": "лампи", "he": "מנורות", "pt": "os candeeiros" },
 			"dual": { "ar": "مصباحان" },
 			"reading": { "ar": "مِصْبَاح" },
 			"dual_reading": { "ar": "مِصْبَاحَان" },
 			"plural_reading": { "ar": "مَصَابِيح" }
 		},
 		"phone": {
-			"name": { "en": "phone", "ar": "هاتف", "de": "das Handy", "sv": "en mobil", "es": "el móvil", "uk": "телефон", "he": "טלפון", "ja": "スマホ" },
-			"plural": { "en": "phones", "ar": "هواتف", "de": "die Handys", "sv": "mobiler", "es": "los móviles", "uk": "телефони", "he": "טלפונים" },
+			"name": { "en": "phone", "ar": "هاتف", "de": "das Handy", "sv": "en mobil", "es": "el móvil", "uk": "телефон", "he": "טלפון", "ja": "スマホ", "pt": "o telemóvel" },
+			"plural": { "en": "phones", "ar": "هواتف", "de": "die Handys", "sv": "mobiler", "es": "los móviles", "uk": "телефони", "he": "טלפונים", "pt": "os telemóveis" },
 			"dual": { "ar": "هاتفان" },
 			"reading": { "ar": "هَاتِف" },
 			"dual_reading": { "ar": "هَاتِفَان" },
 			"plural_reading": { "ar": "هَوَاتِف" },
-			"note": "a mobile phone, as each language says it: de Handy, sv mobil, es móvil, ja スマホ"
+			"note": "a mobile phone, as each language says it: de Handy, sv mobil, es móvil, ja スマホ; pt telemóvel, as Portugal says, celular in Brazil"
 		},
 		"glasses": {
-			"name": { "en": "glasses", "ar": "نظارة", "de": "die Brille", "sv": "glasögon", "es": "las gafas", "uk": "окуляри", "he": "משקפיים", "ja": "メガネ" },
-			"plural": { "en": "glasses", "ar": "نظارات", "de": "die Brillen", "sv": "glasögon", "es": "las gafas", "uk": "окуляри", "he": "משקפיים" },
+			"name": { "en": "glasses", "ar": "نظارة", "de": "die Brille", "sv": "glasögon", "es": "las gafas", "uk": "окуляри", "he": "משקפיים", "ja": "メガネ", "pt": "os óculos" },
+			"plural": { "en": "glasses", "ar": "نظارات", "de": "die Brillen", "sv": "glasögon", "es": "las gafas", "uk": "окуляри", "he": "משקפיים", "pt": "os óculos" },
 			"dual": { "ar": "نظارتان" },
 			"reading": { "ar": "نَظَّارَة" },
 			"dual_reading": { "ar": "نَظَّارَتَان" },
@@ -73,25 +73,25 @@
 			"note": "plural only in en, sv, es, uk and he, the same word for one and for many; es gafas, as Spain says"
 		},
 		"dressing-table": {
-			"name": { "en": "dressing table", "ar": "تسريحة", "de": "der Schminktisch", "sv": "ett sminkbord", "es": "el tocador", "uk": "туалетний столик", "he": "שולחן איפור", "ja": "ドレッサー" },
-			"plural": { "en": "dressing tables", "ar": "تسريحات", "de": "die Schminktische", "sv": "sminkbord", "es": "los tocadores", "uk": "туалетні столики", "he": "שולחנות איפור" },
+			"name": { "en": "dressing table", "ar": "تسريحة", "de": "der Schminktisch", "sv": "ett sminkbord", "es": "el tocador", "uk": "туалетний столик", "he": "שולחן איפור", "ja": "ドレッサー", "pt": "o toucador" },
+			"plural": { "en": "dressing tables", "ar": "تسريحات", "de": "die Schminktische", "sv": "sminkbord", "es": "los tocadores", "uk": "туалетні столики", "he": "שולחנות איפור", "pt": "os toucadores" },
 			"dual": { "ar": "تسريحتان" },
 			"reading": { "ar": "تَسْرِيحَة" },
 			"dual_reading": { "ar": "تَسْرِيحَتَان" },
 			"plural_reading": { "ar": "تَسْرِيحَات" },
-			"note": "a table with a mirror to dress and make up at: ar تسريحة; he שולחן איפור, a make-up table"
+			"note": "a table with a mirror to dress and make up at: ar تسريحة; he שולחן איפור, a make-up table; pt toucador, as Portugal says, penteadeira in Brazil"
 		},
 		"mirror": {
-			"name": { "en": "mirror", "ar": "مرآة", "de": "der Spiegel", "sv": "en spegel", "es": "el espejo", "uk": "дзеркало", "he": "מראה", "ja": "鏡" },
-			"plural": { "en": "mirrors", "ar": "مرايا", "de": "die Spiegel", "sv": "speglar", "es": "los espejos", "uk": "дзеркала", "he": "מראות" },
+			"name": { "en": "mirror", "ar": "مرآة", "de": "der Spiegel", "sv": "en spegel", "es": "el espejo", "uk": "дзеркало", "he": "מראה", "ja": "鏡", "pt": "o espelho" },
+			"plural": { "en": "mirrors", "ar": "مرايا", "de": "die Spiegel", "sv": "speglar", "es": "los espejos", "uk": "дзеркала", "he": "מראות", "pt": "os espelhos" },
 			"dual": { "ar": "مرآتان" },
 			"reading": { "ar": "مِرْآة", "ja": "鏡[かがみ]" },
 			"dual_reading": { "ar": "مِرْآتَان" },
 			"plural_reading": { "ar": "مَرَايَا" }
 		},
 		"perfume": {
-			"name": { "en": "perfume", "ar": "عطر", "de": "das Parfüm", "sv": "en parfym", "es": "el perfume", "uk": "парфуми", "he": "בושם", "ja": "香水" },
-			"plural": { "en": "bottles of perfume", "ar": "عطور", "de": "die Parfüms", "sv": "parfymer", "es": "los perfumes", "uk": "парфуми", "he": "בשמים" },
+			"name": { "en": "perfume", "ar": "عطر", "de": "das Parfüm", "sv": "en parfym", "es": "el perfume", "uk": "парфуми", "he": "בושם", "ja": "香水", "pt": "o perfume" },
+			"plural": { "en": "bottles of perfume", "ar": "عطور", "de": "die Parfüms", "sv": "parfymer", "es": "los perfumes", "uk": "парфуми", "he": "בשמים", "pt": "os perfumes" },
 			"dual": { "ar": "عطران" },
 			"reading": { "ar": "عِطْر", "ja": "香水[こうすい]" },
 			"dual_reading": { "ar": "عِطْرَان" },
@@ -99,8 +99,8 @@
 			"note": "a bottle of it: en counts the bottles; uk парфуми, plural only"
 		},
 		"jewelry-box": {
-			"name": { "en": "jewelry box", "ar": "صندوق مجوهرات", "de": "das Schmuckkästchen", "sv": "ett smyckeskrin", "es": "el joyero", "uk": "скринька для прикрас", "he": "קופסת תכשיטים", "ja": "宝石箱" },
-			"plural": { "en": "jewelry boxes", "ar": "صناديق مجوهرات", "de": "die Schmuckkästchen", "sv": "smyckeskrin", "es": "los joyeros", "uk": "скриньки для прикрас", "he": "קופסאות תכשיטים" },
+			"name": { "en": "jewelry box", "ar": "صندوق مجوهرات", "de": "das Schmuckkästchen", "sv": "ett smyckeskrin", "es": "el joyero", "uk": "скринька для прикрас", "he": "קופסת תכשיטים", "ja": "宝石箱", "pt": "a caixa de joias" },
+			"plural": { "en": "jewelry boxes", "ar": "صناديق مجوهرات", "de": "die Schmuckkästchen", "sv": "smyckeskrin", "es": "los joyeros", "uk": "скриньки для прикрас", "he": "קופסאות תכשיטים", "pt": "as caixas de joias" },
 			"dual": { "ar": "صندوقا مجوهرات" },
 			"reading": { "ar": "صُنْدُوقُ مُجَوْهَرَات", "ja": "宝石箱[ほうせきばこ]" },
 			"dual_reading": { "ar": "صُنْدُوقَا مُجَوْهَرَات" },
@@ -108,16 +108,16 @@
 			"note": "jewelry, the American spelling"
 		},
 		"necklace": {
-			"name": { "en": "necklace", "ar": "قلادة", "de": "die Halskette", "sv": "ett halsband", "es": "el collar", "uk": "намисто", "he": "שרשרת", "ja": "ネックレス" },
-			"plural": { "en": "necklaces", "ar": "قلائد", "de": "die Halsketten", "sv": "halsband", "es": "los collares", "uk": "намиста", "he": "שרשראות" },
+			"name": { "en": "necklace", "ar": "قلادة", "de": "die Halskette", "sv": "ett halsband", "es": "el collar", "uk": "намисто", "he": "שרשרת", "ja": "ネックレス", "pt": "o colar" },
+			"plural": { "en": "necklaces", "ar": "قلائد", "de": "die Halsketten", "sv": "halsband", "es": "los collares", "uk": "намиста", "he": "שרשראות", "pt": "os colares" },
 			"dual": { "ar": "قلادتان" },
 			"reading": { "ar": "قِلَادَة" },
 			"dual_reading": { "ar": "قِلَادَتَان" },
 			"plural_reading": { "ar": "قَلَائِد" }
 		},
 		"watch": {
-			"name": { "en": "watch", "ar": "ساعة يد", "de": "die Armbanduhr", "sv": "en armbandsklocka", "es": "el reloj de pulsera", "uk": "наручний годинник", "he": "שעון יד", "ja": "腕時計" },
-			"plural": { "en": "watches", "ar": "ساعات يد", "de": "die Armbanduhren", "sv": "armbandsklockor", "es": "los relojes de pulsera", "uk": "наручні годинники", "he": "שעוני יד" },
+			"name": { "en": "watch", "ar": "ساعة يد", "de": "die Armbanduhr", "sv": "en armbandsklocka", "es": "el reloj de pulsera", "uk": "наручний годинник", "he": "שעון יד", "ja": "腕時計", "pt": "o relógio de pulso" },
+			"plural": { "en": "watches", "ar": "ساعات يد", "de": "die Armbanduhren", "sv": "armbandsklockor", "es": "los relojes de pulsera", "uk": "наручні годинники", "he": "שעוני יד", "pt": "os relógios de pulso" },
 			"dual": { "ar": "ساعتا يد" },
 			"reading": { "ar": "سَاعَةُ يَد", "ja": "腕時計[うでどけい]" },
 			"dual_reading": { "ar": "سَاعَتَا يَد" },
@@ -125,8 +125,8 @@
 			"note": "a wristwatch, named apart from a clock where the language does: ar ساعة يد, a hand clock"
 		},
 		"wallet": {
-			"name": { "en": "wallet", "ar": "محفظة", "de": "die Geldbörse", "sv": "en plånbok", "es": "la cartera", "uk": "гаманець", "he": "ארנק", "ja": "財布" },
-			"plural": { "en": "wallets", "ar": "محافظ", "de": "die Geldbörsen", "sv": "plånböcker", "es": "las carteras", "uk": "гаманці", "he": "ארנקים" },
+			"name": { "en": "wallet", "ar": "محفظة", "de": "die Geldbörse", "sv": "en plånbok", "es": "la cartera", "uk": "гаманець", "he": "ארנק", "ja": "財布", "pt": "a carteira" },
+			"plural": { "en": "wallets", "ar": "محافظ", "de": "die Geldbörsen", "sv": "plånböcker", "es": "las carteras", "uk": "гаманці", "he": "ארנקים", "pt": "as carteiras" },
 			"dual": { "ar": "محفظتان" },
 			"reading": { "ar": "مِحْفَظَة", "ja": "財布[さいふ]" },
 			"dual_reading": { "ar": "مِحْفَظَتَان" },
@@ -134,33 +134,33 @@
 			"note": "de Geldbörse, Portemonnaie as often"
 		},
 		"purse": {
-			"name": { "en": "purse", "ar": "حقيبة يد", "de": "die Handtasche", "sv": "en handväska", "es": "el bolso", "uk": "сумочка", "he": "תיק יד", "ja": "ハンドバッグ" },
-			"plural": { "en": "purses", "ar": "حقائب يد", "de": "die Handtaschen", "sv": "handväskor", "es": "los bolsos", "uk": "сумочки", "he": "תיקי יד" },
+			"name": { "en": "purse", "ar": "حقيبة يد", "de": "die Handtasche", "sv": "en handväska", "es": "el bolso", "uk": "сумочка", "he": "תיק יד", "ja": "ハンドバッグ", "pt": "a mala de mão" },
+			"plural": { "en": "purses", "ar": "حقائب يد", "de": "die Handtaschen", "sv": "handväskor", "es": "los bolsos", "uk": "сумочки", "he": "תיקי יד", "pt": "as malas de mão" },
 			"dual": { "ar": "حقيبتا يد" },
 			"reading": { "ar": "حَقِيبَةُ يَد" },
 			"dual_reading": { "ar": "حَقِيبَتَا يَد" },
 			"plural_reading": { "ar": "حَقَائِبُ يَد" },
-			"note": "American purse, a handbag; ar حقيبة يد, a hand bag"
+			"note": "American purse, a handbag; ar حقيبة يد, a hand bag; pt mala de mão, as Portugal says, bolsa in Brazil, the suitcase being a mala de viagem"
 		},
 		"belt": {
-			"name": { "en": "belt", "ar": "حزام", "de": "der Gürtel", "sv": "ett bälte", "es": "el cinturón", "uk": "ремінь", "he": "חגורה", "ja": "ベルト" },
-			"plural": { "en": "belts", "ar": "أحزمة", "de": "die Gürtel", "sv": "bälten", "es": "los cinturones", "uk": "ремені", "he": "חגורות" },
+			"name": { "en": "belt", "ar": "حزام", "de": "der Gürtel", "sv": "ett bälte", "es": "el cinturón", "uk": "ремінь", "he": "חגורה", "ja": "ベルト", "pt": "o cinto" },
+			"plural": { "en": "belts", "ar": "أحزمة", "de": "die Gürtel", "sv": "bälten", "es": "los cinturones", "uk": "ремені", "he": "חגורות", "pt": "os cintos" },
 			"dual": { "ar": "حزامان" },
 			"reading": { "ar": "حِزَام" },
 			"dual_reading": { "ar": "حِزَامَان" },
 			"plural_reading": { "ar": "أَحْزِمَة" }
 		},
 		"tie": {
-			"name": { "en": "tie", "ar": "ربطة عنق", "de": "die Krawatte", "sv": "en slips", "es": "la corbata", "uk": "краватка", "he": "עניבה", "ja": "ネクタイ" },
-			"plural": { "en": "ties", "ar": "ربطات عنق", "de": "die Krawatten", "sv": "slipsar", "es": "las corbatas", "uk": "краватки", "he": "עניבות" },
+			"name": { "en": "tie", "ar": "ربطة عنق", "de": "die Krawatte", "sv": "en slips", "es": "la corbata", "uk": "краватка", "he": "עניבה", "ja": "ネクタイ", "pt": "a gravata" },
+			"plural": { "en": "ties", "ar": "ربطات عنق", "de": "die Krawatten", "sv": "slipsar", "es": "las corbatas", "uk": "краватки", "he": "עניבות", "pt": "as gravatas" },
 			"dual": { "ar": "ربطتا عنق" },
 			"reading": { "ar": "رَبْطَةُ عُنُق" },
 			"dual_reading": { "ar": "رَبْطَتَا عُنُق" },
 			"plural_reading": { "ar": "رَبَطَاتُ عُنُق" }
 		},
 		"bathrobe": {
-			"name": { "en": "bathrobe", "ar": "رداء حمام", "de": "der Bademantel", "sv": "en morgonrock", "es": "el albornoz", "uk": "халат", "he": "חלוק רחצה", "ja": "バスローブ" },
-			"plural": { "en": "bathrobes", "ar": "أردية حمام", "de": "die Bademäntel", "sv": "morgonrockar", "es": "los albornoces", "uk": "халати", "he": "חלוקי רחצה" },
+			"name": { "en": "bathrobe", "ar": "رداء حمام", "de": "der Bademantel", "sv": "en morgonrock", "es": "el albornoz", "uk": "халат", "he": "חלוק רחצה", "ja": "バスローブ", "pt": "o roupão" },
+			"plural": { "en": "bathrobes", "ar": "أردية حمام", "de": "die Bademäntel", "sv": "morgonrockar", "es": "los albornoces", "uk": "халати", "he": "חלוקי רחצה", "pt": "os roupões" },
 			"dual": { "ar": "رداءا حمام" },
 			"reading": { "ar": "رِدَاءُ حَمَّام" },
 			"dual_reading": { "ar": "رِدَاءَا حَمَّام" },
@@ -168,42 +168,42 @@
 			"note": "ar رداء حمام, روب as often; sv morgonrock, a morning gown, as the robe is called"
 		},
 		"suitcase": {
-			"name": { "en": "suitcase", "ar": "حقيبة سفر", "de": "der Koffer", "sv": "en resväska", "es": "la maleta", "uk": "валіза", "he": "מזוודה", "ja": "スーツケース" },
-			"plural": { "en": "suitcases", "ar": "حقائب سفر", "de": "die Koffer", "sv": "resväskor", "es": "las maletas", "uk": "валізи", "he": "מזוודות" },
+			"name": { "en": "suitcase", "ar": "حقيبة سفر", "de": "der Koffer", "sv": "en resväska", "es": "la maleta", "uk": "валіза", "he": "מזוודה", "ja": "スーツケース", "pt": "a mala de viagem" },
+			"plural": { "en": "suitcases", "ar": "حقائب سفر", "de": "die Koffer", "sv": "resväskor", "es": "las maletas", "uk": "валізи", "he": "מזוודות", "pt": "as malas de viagem" },
 			"dual": { "ar": "حقيبتا سفر" },
 			"reading": { "ar": "حَقِيبَةُ سَفَر" },
 			"dual_reading": { "ar": "حَقِيبَتَا سَفَر" },
 			"plural_reading": { "ar": "حَقَائِبُ سَفَر" }
 		},
 		"walk-in-closet": {
-			"name": { "en": "walk-in closet", "ar": "غرفة ملابس", "de": "der begehbare Kleiderschrank", "sv": "en klädkammare", "es": "el vestidor", "uk": "гардеробна", "he": "חדר ארונות", "ja": "ウォークインクローゼット" },
-			"plural": { "en": "walk-in closets", "ar": "غرف ملابس", "de": "die begehbaren Kleiderschränke", "sv": "klädkammare", "es": "los vestidores", "uk": "гардеробні", "he": "חדרי ארונות" },
+			"name": { "en": "walk-in closet", "ar": "غرفة ملابس", "de": "der begehbare Kleiderschrank", "sv": "en klädkammare", "es": "el vestidor", "uk": "гардеробна", "he": "חדר ארונות", "ja": "ウォークインクローゼット", "pt": "o quarto de vestir" },
+			"plural": { "en": "walk-in closets", "ar": "غرف ملابس", "de": "die begehbaren Kleiderschränke", "sv": "klädkammare", "es": "los vestidores", "uk": "гардеробні", "he": "חדרי ארונות", "pt": "os quartos de vestir" },
 			"dual": { "ar": "غرفتا ملابس" },
 			"reading": { "ar": "غُرْفَةُ مَلَابِس" },
 			"dual_reading": { "ar": "غُرْفَتَا مَلَابِس" },
 			"plural_reading": { "ar": "غُرَفُ مَلَابِس" },
-			"note": "a small room for clothes, walked into, its door open; what is in it is not named here: ar غرفة ملابس, a room for clothes; sv klädkammare, the same for many, a walk-in-closet as often; uk гардеробна, a гардеробна кімната; he חדר ארונות, a room of closets; ja ウォークインクローゼット, as it is sold"
+			"note": "a small room for clothes, walked into, its door open; what is in it is not named here: ar غرفة ملابس, a room for clothes; sv klädkammare, the same for many, a walk-in-closet as often; uk гардеробна, a гардеробна кімната; he חדר ארונות, a room of closets; ja ウォークインクローゼット, as it is sold; pt quarto de vestir, closet as often"
 		},
 		"stool": {
-			"name": { "en": "stool", "ar": "كرسي بلا ظهر", "de": "der Hocker", "sv": "en pall", "es": "el taburete", "uk": "табурет", "he": "שרפרף", "ja": "スツール" },
-			"plural": { "en": "stools", "ar": "كراسي بلا ظهر", "de": "die Hocker", "sv": "pallar", "es": "los taburetes", "uk": "табурети", "he": "שרפרפים" },
+			"name": { "en": "stool", "ar": "كرسي بلا ظهر", "de": "der Hocker", "sv": "en pall", "es": "el taburete", "uk": "табурет", "he": "שרפרף", "ja": "スツール", "pt": "o banco" },
+			"plural": { "en": "stools", "ar": "كراسي بلا ظهر", "de": "die Hocker", "sv": "pallar", "es": "los taburetes", "uk": "табурети", "he": "שרפרפים", "pt": "os bancos" },
 			"dual": { "ar": "كرسيان بلا ظهر" },
 			"reading": { "ar": "كُرْسِيٌّ بِلَا ظَهْر" },
 			"dual_reading": { "ar": "كُرْسِيَّانِ بِلَا ظَهْر" },
 			"plural_reading": { "ar": "كَرَاسِيُّ بِلَا ظَهْر" },
-			"note": "a seat with no back, the dressing table's: ar كرسي بلا ظهر, a chair without a back, مقعد being the street's bench; de Hocker, the same for many"
+			"note": "a seat with no back, the dressing table's: ar كرسي بلا ظهر, a chair without a back, مقعد being the street's bench; de Hocker, the same for many; pt banco, a seat with no back, mocho as often"
 		},
 		"alarm-clock": {
-			"name": { "en": "alarm clock", "ar": "منبه", "de": "der Wecker", "sv": "en väckarklocka", "es": "el despertador", "uk": "будильник", "he": "שעון מעורר", "ja": "目覚まし時計" },
-			"plural": { "en": "alarm clocks", "ar": "منبهات", "de": "die Wecker", "sv": "väckarklockor", "es": "los despertadores", "uk": "будильники", "he": "שעונים מעוררים" },
+			"name": { "en": "alarm clock", "ar": "منبه", "de": "der Wecker", "sv": "en väckarklocka", "es": "el despertador", "uk": "будильник", "he": "שעון מעורר", "ja": "目覚まし時計", "pt": "o despertador" },
+			"plural": { "en": "alarm clocks", "ar": "منبهات", "de": "die Wecker", "sv": "väckarklockor", "es": "los despertadores", "uk": "будильники", "he": "שעונים מעוררים", "pt": "os despertadores" },
 			"dual": { "ar": "منبهان" },
 			"reading": { "ar": "مُنَبِّه", "ja": "目覚[めざ]まし時計[どけい]" },
 			"dual_reading": { "ar": "مُنَبِّهَان" },
 			"plural_reading": { "ar": "مُنَبِّهَات" }
 		},
 		"slipper": {
-			"name": { "en": "slipper", "ar": "خف", "de": "der Hausschuh", "sv": "en toffel", "es": "la pantufla", "uk": "капець", "he": "נעל בית", "ja": "スリッパ" },
-			"plural": { "en": "slippers", "ar": "أخفاف", "de": "die Hausschuhe", "sv": "tofflor", "es": "las pantuflas", "uk": "капці", "he": "נעלי בית" },
+			"name": { "en": "slipper", "ar": "خف", "de": "der Hausschuh", "sv": "en toffel", "es": "la pantufla", "uk": "капець", "he": "נעל בית", "ja": "スリッパ", "pt": "o chinelo" },
+			"plural": { "en": "slippers", "ar": "أخفاف", "de": "die Hausschuhe", "sv": "tofflor", "es": "las pantuflas", "uk": "капці", "he": "נעלי בית", "pt": "os chinelos" },
 			"dual": { "ar": "خفان" },
 			"reading": { "ar": "خُفّ" },
 			"dual_reading": { "ar": "خُفَّان" },

@@ -16,11 +16,11 @@ What is still to be added, the first the most wanted.
    own. Sent only from ruya.info, or where `sada-url` points, as the opens
    are (`src/sada.rs`).
 2. **The kids' room and the classroom said aloud** — 44 things, each said
-   in its forms in all eight languages, 704 recordings with
+   in its forms in all nine languages, 792 recordings with
    `tools/voice.py`; the Arabic heard before it is kept. Both say
    `"voiced": []`: each language's code goes in a scene's list once it is
    recorded, and the list goes once all are. The bathroom and the bedroom
-   are said in all eight.
+   are said in all nine.
 3. **The kids' room and the classroom painted** — realistic and Ghibli,
    from the prompts in `art/<scene>/realistic.prompt.md`, with
    `tools/paint.py`, their regions drawn over each; then `"beta": true`

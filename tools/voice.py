@@ -60,6 +60,7 @@ VOICES = {
     "uk": "uk-UA-PolinaNeural",
     "he": "he-IL-HilaNeural",
     "ja": "ja-JP-KeitaNeural",
+    "pt": "pt-PT-DuarteNeural",
 }
 
 # what to say instead, where a voice reads the written name wrong: by the
@@ -108,6 +109,7 @@ SAY = {
     "uk": {},
     "he": {},
     "ja": {},
+    "pt": {},
 }
 
 # the numbers a language has, as `Lang::numbers` in src/lang.rs, by the code
@@ -121,6 +123,7 @@ NUMBERS = {
     "uk": ["one", "many"],
     "he": ["one", "many"],
     "ja": ["one"],
+    "pt": ["one", "many"],
 }
 FIELDS = {"one": "name", "two": "dual", "many": "plural"}
 

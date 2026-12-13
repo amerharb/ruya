@@ -2,6 +2,17 @@
 
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.8.0] 2026-12-13
+
+### Added
+- **Portuguese** — the ninth language, Português in the picker, as
+  Portugal speaks it: every scene and thing named with its article, as
+  Spanish has (o frigorífico, os frigoríficos), Portugal's word where
+  Brazil's differs (autocarro, telemóvel, frigorífico), the Brazilian one
+  given in the thing's note. The bus is bound for Estação Central. Every
+  name is said by Duarte, `pt-PT-DuarteNeural`, but in the kids' room and
+  the classroom, said in no language yet.
+
 ## [0.7.0] 2026-12-13
 
 ### Added

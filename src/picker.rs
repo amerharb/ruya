@@ -274,6 +274,7 @@ fn all_names(lang: Lang) -> &'static str {
         Lang::Uk => "Усі назви",
         Lang::He => "כל השמות",
         Lang::Ja => "すべての名前",
+        Lang::Pt => "Todos os nomes",
     }
 }
 
