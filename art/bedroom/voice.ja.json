@@ -1,0 +1,29 @@
+{
+	"voice": "ja-JP-KeitaNeural",
+	"said": {
+		"alarm-clock.one": "目覚まし時計",
+		"bathrobe.one": "バスローブ",
+		"bed.one": "ベッド",
+		"belt.one": "ベルト",
+		"comforter.one": "掛け布団",
+		"dressing-table.one": "ドレッサー",
+		"glasses.one": "メガネ",
+		"headboard.one": "ヘッドボード",
+		"jewelry-box.one": "宝石箱",
+		"lamp.one": "ランプ",
+		"mirror.one": "鏡",
+		"necklace.one": "ネックレス",
+		"nightstand.one": "ナイトテーブル",
+		"perfume.one": "香水",
+		"phone.one": "スマホ",
+		"pillow.one": "枕",
+		"purse.one": "ハンドバッグ",
+		"slipper.one": "スリッパ",
+		"stool.one": "スツール",
+		"suitcase.one": "スーツケース",
+		"tie.one": "ネクタイ",
+		"walk-in-closet.one": "ウォークインクローゼット",
+		"wallet.one": "財布",
+		"watch.one": "腕時計"
+	}
+}

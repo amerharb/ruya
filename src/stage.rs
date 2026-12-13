@@ -113,10 +113,10 @@ pub fn Stage(
 
     // With the speaker on, in a language Ruya has a voice for, a thing's
     // name said in each form shown, as its label shows them; nothing in a
-    // scene whose names are not recorded yet
+    // scene whose names are not recorded in it yet
     let say = move |i: usize| {
         let l = lang.get_untracked();
-        if !voice.get_untracked() || l.voice_name().is_none() || !scene.voiced {
+        if !voice.get_untracked() || !scene.voiced_in(l) {
             return;
         }
         let id = &rendering.regions[i].thing;

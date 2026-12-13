@@ -1,7 +1,6 @@
 {
 	"id": "bathroom",
 	"name": { "en": "bathroom", "ar": "حمام", "de": "das Badezimmer", "sv": "ett badrum", "es": "el cuarto de baño", "uk": "ванна кімната", "he": "חדר אמבטיה", "ja": "浴室" },
-	"voiced": false,
 	"things": {
 		"bathtub": {
 			"name": { "en": "bathtub", "ar": "حوض استحمام", "de": "die Badewanne", "sv": "ett badkar", "es": "la bañera", "uk": "ванна", "he": "אמבטיה", "ja": "浴槽" },

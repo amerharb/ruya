@@ -72,9 +72,14 @@ A scene can be shown in more than one style, each its own picture of the
 same place:
 
 - **Basic** — a flat drawing in a few colours, with less to look at.
-- **Realistic** — a painted picture, made in ChatGPT. The default.
+- **Realistic** — a painted picture, made in ChatGPT. In beta: shown by
+  `trunk serve`, not on ruya.info.
 - **Ghibli** — the realistic picture painted again in the manner of Studio
-  Ghibli's films, warm and hand-drawn, made in ChatGPT.
+  Ghibli's films, warm and hand-drawn, made in ChatGPT. The default.
+
+A style in beta, as a scene in beta is, is left out of a release build
+unless it is made with `RUYA_SHOW_BETA=true`: out of the bar, and `?s=`
+naming it is ignored. `Style::beta` (`src/style.rs`) says which are.
 
 The bar shows a thumbnail of each, the one shown ringed; a scene in one
 style only shows none. Each style has its own regions, since the fridge
@@ -145,7 +150,7 @@ browser's languages it has, else English.
 - `p` — the place, the scene's id, e.g. `?p=living-room`. Written when one
   is picked; absent, or unknown, is the kitchen. (`p`, as `s` was taken.)
 - `s` — the style, `basic`, `realistic` or `ghibli`, e.g. `?s=basic`.
-  Written when one is picked; absent, or unknown, is realistic. A scene without the
+  Written when one is picked; absent, or unknown, is Ghibli. A scene without the
   style asked for opens in its first.
 - `n` — `?n=all` opens with every name showing. Written when the all-names
   button is pressed, and taken out again when it is released.
@@ -218,11 +223,13 @@ listen to a new one rather than compare files. A word Edge says wrong
 gets what to say instead in the script's `SAY`, by the word, or by the
 thing and its number (`lamb.two`) where one written word is two.
 
-A scene may come before its recordings: its file says `"voiced": false`,
-a thing tapped in it says nothing, and `tools/voice.py` passes it by
-unless it is named. Once it is recorded in every language with a voice,
-the flag goes; `cargo test` fails while a scene has both the flag and a
-recording.
+A scene may come before its recordings: its file lists the languages it
+has them in, `"voiced": []` at first and `["es"]` once its Spanish is
+made. In any other a thing tapped says nothing, and `tools/voice.py`
+passes the scene by unless it is named. Each language goes in the list
+once its recordings are made and heard, and the list goes once every
+language with a voice is in it; `cargo test` fails on a recording in a
+language the list leaves out, and on a list naming them all.
 
 ## Counting opens
 
@@ -288,7 +295,8 @@ per style and the regions over it:
   **`plural_reading`** are the Arabic names for two and for many with
   theirs. `note`, optional, says why a word was chosen.
 - **`voiced`**, left out but for a scene added before its recordings,
-  is `false` until they are made (see Voice).
+  lists the languages they are made in, by code, until every one is
+  (see Voice).
 - **`beta`**, left out but for a scene still being made, is `true` until
   it is ready for ruya.info. A release build leaves the scene out — of
   the list, the edges and the address, where `?p=` naming it opens on the
@@ -351,7 +359,7 @@ logged as saying the name as it now is, and none left over.
   line in `SOURCES` in `src/scene.rs`, which is the order of the list in the
   bar. Its originals go in `art/<id>/` the same way. Then its names are
   recorded, `python3 tools/voice.py <lang> <id>` in each language with a
-  voice; or, to add it first, it says `"voiced": false` till they are.
+  voice; or, to add it first, it says `"voiced": []` till they are.
   One not ready for ruya.info says `"beta": true` till it is.
 - **A style:** a variant in `Style` with its code and its name in each
   language (`src/style.rs`), a field in `Styles` (`src/scene.rs`), then the
@@ -377,7 +385,12 @@ logged as saying the name as it now is, and none left over.
 
 ## Pictures and licences
 
-- **Realistic** and **Ghibli** pictures are made in ChatGPT. Each one's
+- **Realistic** and **Ghibli** pictures are made in ChatGPT, or by
+  `python3 tools/paint.py <scene> <style>` with OpenAI's image API: the
+  realistic from its prompt, the Ghibli by painting the realistic again,
+  each as a draft, `art/<scene>/<style>.draft-<k>.png`, to be looked at
+  before the one chosen is renamed to stay. Its key is `OPENAI_API_KEY`
+  or the keychain's `openai-api-key`, never in the repository. Each one's
   original is kept as it came in `art/<scene>/`, named by its style, and
   the WebP the app shows is made from it with
   `cwebp -q 80 -m 6 -metadata none art/<scene>/<style>.png -o public/scenes/<scene>/<style>.webp`:
@@ -718,10 +731,11 @@ trace it into polygons with a script.
 - Trunk 0.22: `brew install trunk`, or `cargo install trunk --locked`.
 - `trunk serve` — http://127.0.0.1:8090, rebuilding on every change.
 - `RUYA_SHOW_BETA=true trunk build --release` — the same, with the
-  scenes in beta, to try them as ruya.info would serve them.
+  scenes and the styles in beta, to try them as ruya.info would serve
+  them.
 - `trunk build --release` — the site in `dist/`: `index.html`, the
   WebAssembly, its loader, the stylesheet and `scenes/`. The release
-  WebAssembly is about 620 KB, 224 KB compressed, the scene files
+  WebAssembly is about 622 KB, 225 KB compressed, the scene files
   included, those in beta too.
 - `cargo test`, `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`
   — run on the host, no browser needed. CI runs them and a release build.

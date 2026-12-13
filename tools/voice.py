@@ -16,14 +16,18 @@ the plural follows its singular closely, and ffmpeg writes
 `public/scenes/<scene>/voice/<lang>/<thing>.<number>.mp3`, mono, 24 kHz,
 48 kbps. A word said the same in two scenes is recorded once and copied.
 
-A scene added before its recordings says `"voiced": false` in its file,
-and is skipped unless named. Name it in every language with a voice, then
-drop the flag: `cargo test` fails while a scene has both.
+A scene added before its recordings lists in its file the languages it
+has them in, `"voiced": []` at first, and is skipped in any other unless
+named. Name it to record it in one, listen, then add the language's code;
+once every language with a voice is there, the list goes. `cargo test`
+fails on recordings in a language the list leaves out.
 
 What each recording says is logged in `art/<scene>/voice.<lang>.json`, by
 the name it was made for, so `cargo test` catches a name changed since its
-recording; running this again redoes just that one. A new voice redoes
-them all, and goes in `Lang::voice` (src/lang.rs) too.
+recording; running this again redoes just that one. It is logged as it is
+made, so a run Edge cuts short, by giving no sound, goes on from there
+when run again. A new voice redoes them all, and goes in `Lang::voice`
+(src/lang.rs) too.
 
 A browser keeps each recording it has said, by its address, its voice and
 its name (src/cache.rs), and never asks for it again. A recording made
@@ -76,6 +80,28 @@ SAY = {
         "حمل": "حَمَل",
         "lamb.two": "حَمَلان",
         "lamb.many": "حُمْلان",
+        # misread without vowels, so said as the scene's readings have them:
+        # the bathroom's and the bedroom's, heard on 2026-12-11
+        "حوضا استحمام": "حَوْضَا اسْتِحْمَام",
+        "شطافتان": "شَطَّافَتَان",
+        "مشطان": "مُشْطَان",
+        "صنبوران": "صُنْبُورَان",
+        "مجفف شعر": "مُجَفِّفُ شَعْر",
+        "مجففا شعر": "مُجَفِّفَا شَعْر",
+        "فرشاتا شعر": "فُرْشَاتَا شَعْر",
+        "فرش شعر": "فُرَشُ شَعْر",
+        "سلتا غسيل": "سَلَّتَا غَسِيل",
+        "رداءا حمام": "رِدَاءَا حَمَّام",
+        "أسرة": "أَسِرَّة",
+        "ظهر سرير": "ظَهْرُ سَرِير",
+        "ظهرا سرير": "ظَهْرَا سَرِير",
+        "ظهور أسرة": "ظُهُورُ أَسِرَّة",
+        "صندوقا مجوهرات": "صُنْدُوقَا مُجَوْهَرَات",
+        "كرسي بلا ظهر": "كُرْسِيٌّ بِلَا ظَهْر",
+        "كرسيان بلا ظهر": "كُرْسِيَّانِ بِلَا ظَهْر",
+        "كراسي بلا ظهر": "كَرَاسِيُّ بِلَا ظَهْر",
+        "ربطتا عنق": "رَبْطَتَا عُنُق",
+        "محافظ": "مَحَافِظ",
     },
     "sv": {},
     "es": {},
@@ -112,8 +138,10 @@ def record(text, voice, out):
     """`text` said by `voice`, trimmed, as an MP3 at `out`."""
     with tempfile.TemporaryDirectory() as tmp:
         raw = Path(tmp) / "raw.mp3"
-        # Edge now and then sends no sound at all; it comes on a later try
-        for attempt in range(5):
+        # Edge now and then sends no sound at all, sometimes several times
+        # running; it comes on a later try, the waits doubling to half a
+        # minute, a minute and a half in all
+        for attempt in range(8):
             said = subprocess.run(
                 [sys.executable, "-m", "edge_tts", "-v", voice, "-t", f"{text}.",
                  "--write-media", str(raw)],
@@ -121,7 +149,7 @@ def record(text, voice, out):
             )
             if said.returncode == 0 and raw.exists() and raw.stat().st_size > 2000:
                 break
-            time.sleep(1 + attempt)
+            time.sleep(min(2**attempt, 30))
         else:
             sys.exit(f"{voice} gave no sound for '{text}'")
         subprocess.run(
@@ -153,15 +181,26 @@ def main():
     for path in paths:
         scene = json.loads(path.read_text())
         sid = scene["id"]
-        if not scene.get("voiced", True) and not args.scenes:
-            # a scene added before its recordings: recorded only when named,
-            # so a run for another scene's sake does not half record it
-            print(f"  {sid}: \"voiced\": false, skipped; name it to record it")
+        listed = lang in scene.get("voiced", [lang])
+        if not listed and not args.scenes:
+            # a scene not recorded in this language yet: recorded only when
+            # named, so a run for another scene's sake does not half record it
+            print(f"  {sid}: not voiced in {lang}, skipped; name it to record it")
             continue
         out = ROOT / "public" / "scenes" / sid / "voice" / lang
         log_path = ROOT / "art" / sid / f"voice.{lang}.json"
         log = json.loads(log_path.read_text()) if log_path.exists() else {"voice": voice, "said": {}}
         again = args.all or log["voice"] != voice
+        # logged as each is made, so a run Edge cuts short keeps what it
+        # made and the next goes on from there; at the end the log is the
+        # scene's names, and a name it no longer has goes
+        kept = {} if again else dict(log["said"])
+
+        def keep(key, name):
+            kept[key] = name
+            log_path.parent.mkdir(parents=True, exist_ok=True)
+            log_path.write_text(json.dumps({"voice": voice, "said": kept},
+                                           ensure_ascii=False, indent="\t") + "\n")
 
         said = {}
         for tid, thing in sorted(scene["things"].items()):
@@ -184,6 +223,7 @@ def main():
                 else:
                     record(text, voice, clip)
                     made[text] = clip
+                keep(key, name)
 
         # a thing taken out, or renamed, leaves no recording behind
         for stale in sorted(out.glob("*.mp3")) if out.exists() else []:
@@ -195,6 +235,8 @@ def main():
             log_path.parent.mkdir(parents=True, exist_ok=True)
             log = {"voice": voice, "said": said}
             log_path.write_text(json.dumps(log, ensure_ascii=False, indent="\t") + "\n")
+            if not listed:
+                print(f"  {sid}: once they are heard, add \"{lang}\" to its \"voiced\"")
 
     print(f"{lang}, {voice}: {count} recording{'s' * (count != 1)} "
           f"{'to make' if args.dry else 'made'}")

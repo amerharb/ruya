@@ -1,7 +1,6 @@
 {
 	"id": "bedroom",
 	"name": { "en": "bedroom", "ar": "غرفة نوم", "de": "das Schlafzimmer", "sv": "ett sovrum", "es": "el dormitorio", "uk": "спальня", "he": "חדר שינה", "ja": "寝室" },
-	"voiced": false,
 	"things": {
 		"bed": {
 			"name": { "en": "bed", "ar": "سرير", "de": "das Bett", "sv": "en säng", "es": "la cama", "uk": "ліжко", "he": "מיטה", "ja": "ベッド" },

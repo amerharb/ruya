@@ -2,6 +2,36 @@
 
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.7.0] 2026-12-13
+
+### Added
+- **`tools/paint.py`** — a scene's realistic picture painted from its
+  prompt, and its Ghibli one by painting the realistic again, with
+  OpenAI's image API rather than by hand in ChatGPT. Each comes back as a
+  draft to be looked at, and only the one chosen is kept; drafts are never
+  committed. The key is read from `OPENAI_API_KEY` or the macOS keychain.
+- **The bathroom and the bedroom said aloud** — their 47 things in all
+  eight languages, each in the forms its language has, 752 recordings by
+  the voices the other scenes have; so they no longer say `"voiced"`. The
+  Arabic words Hamed misread bare, 20 of them, are said from their
+  harakat.
+
+### Changed
+- **`voiced` lists languages** — a scene before its recordings lists the
+  languages it has them in, `"voiced": ["es"]`, rather than saying
+  `false` until every one is made, so it speaks in those already
+  recorded. The kids' room and the classroom say `[]`. `cargo test` fails
+  on recordings in a language left out, and on a list naming every
+  language, which goes instead.
+- **`tools/voice.py` rides out Edge's silences** — it tries a word eight
+  times, the waits doubling to half a minute, and logs each recording as
+  it is made, so a run cut short goes on from there when run again.
+- **The realistic pictures in beta** — ruya.info shows each scene as the
+  drawing and the Ghibli painting only, and opens in the Ghibli one;
+  `?s=realistic` is ignored there, as an unknown style is. `trunk serve`
+  still shows the realistic pictures, and a release build made with
+  `RUYA_SHOW_BETA=true` does too. A style is marked so in `Style::beta`.
+
 ## [0.6.0] 2026-11-28
 
 ### Added
