@@ -735,7 +735,7 @@ trace it into polygons with a script.
   them.
 - `trunk build --release` — the site in `dist/`: `index.html`, the
   WebAssembly, its loader, the stylesheet and `scenes/`. The release
-  WebAssembly is about 620 KB, 224 KB compressed, the scene files
+  WebAssembly is about 622 KB, 225 KB compressed, the scene files
   included, those in beta too.
 - `cargo test`, `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`
   — run on the host, no browser needed. CI runs them and a release build.

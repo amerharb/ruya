@@ -2,7 +2,7 @@
 
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
-## [0.7.0] (unreleased)
+## [0.7.0] 2026-12-13
 
 ### Added
 - **`tools/paint.py`** — a scene's realistic picture painted from its
