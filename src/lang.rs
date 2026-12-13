@@ -156,7 +156,7 @@ impl Lang {
             Lang::Uk => Some("uk-UA-PolinaNeural"),
             Lang::He => Some("he-IL-HilaNeural"),
             Lang::Ja => Some("ja-JP-KeitaNeural"),
-            Lang::Pt => Some("pt-PT-RaquelNeural"),
+            Lang::Pt => Some("pt-PT-DuarteNeural"),
         }
     }
 

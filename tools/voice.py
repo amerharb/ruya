@@ -60,7 +60,7 @@ VOICES = {
     "uk": "uk-UA-PolinaNeural",
     "he": "he-IL-HilaNeural",
     "ja": "ja-JP-KeitaNeural",
-    "pt": "pt-PT-RaquelNeural",
+    "pt": "pt-PT-DuarteNeural",
 }
 
 # what to say instead, where a voice reads the written name wrong: by the

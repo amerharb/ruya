@@ -193,8 +193,9 @@ it, theirs. Each says a name as the label writes it, its article and all:
   as Arabic's are.
 - **Japanese:** Keita, `ja-JP-KeitaNeural`, the name in its one form, as
   written in kanji and kana; sawt has no Japanese voice to share.
-- **Portuguese:** Raquel, `pt-PT-RaquelNeural`, a voice from Portugal, as
-  the names are Portugal's (o frigorífico, os frigoríficos).
+- **Portuguese:** Duarte, `pt-PT-DuarteNeural`, a voice from Portugal, as
+  the names are Portugal's (o frigorífico, os frigoríficos); Raquel, the
+  other, gave no sound when they were recorded.
 
 A recording is `public/scenes/<scene>/voice/<lang>/<thing>.<number>.mp3`
 — `fridge.one.mp3`, `fridge.two.mp3` in Arabic, `fridge.many.mp3` —
