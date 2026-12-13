@@ -138,7 +138,7 @@ impl Lang {
             Lang::Uk => Some("Озвучити назви"),
             Lang::He => Some("הקראת השמות"),
             Lang::Ja => Some("名前を読み上げる"),
-            Lang::Pt => None,
+            Lang::Pt => Some("Ler os nomes em voz alta"),
         }
     }
 
@@ -156,7 +156,7 @@ impl Lang {
             Lang::Uk => Some("uk-UA-PolinaNeural"),
             Lang::He => Some("he-IL-HilaNeural"),
             Lang::Ja => Some("ja-JP-KeitaNeural"),
-            Lang::Pt => None,
+            Lang::Pt => Some("pt-PT-RaquelNeural"),
         }
     }
 
