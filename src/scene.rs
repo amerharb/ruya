@@ -333,6 +333,7 @@ impl Scene {
             Lang::Uk => "Місце",
             Lang::He => "מקום",
             Lang::Ja => "場所",
+            Lang::Pt => "Lugar",
         }
     }
 }
@@ -515,7 +516,7 @@ mod tests {
         let spanish = voiced("[\"es\"]").unwrap();
         let none = voiced("[]").unwrap();
         for lang in Lang::ALL {
-            assert!(all.voiced_in(lang));
+            assert_eq!(all.voiced_in(lang), lang.voice().is_some());
             assert_eq!(spanish.voiced_in(lang), lang == Lang::Es);
             assert!(!none.voiced_in(lang));
         }
@@ -615,8 +616,9 @@ mod tests {
                 // hiragana and katakana, the long-vowel mark ー among them,
                 // and kanji
                 Lang::Ja => (0x3040..=0x30FF).contains(&u) || is_kanji(c),
-                // Latin, with the accents Spanish, German and Swedish use
-                Lang::En | Lang::De | Lang::Sv | Lang::Es => {
+                // Latin, with the accents Spanish, German, Swedish and
+                // Portuguese use
+                Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Pt => {
                     c.is_ascii_alphabetic() || (0x00C0..=0x017F).contains(&u)
                 }
             }

@@ -17,11 +17,12 @@ pub enum Lang {
     Uk,
     He,
     Ja,
+    Pt,
 }
 
 impl Lang {
     /// In the order the picker lists them.
-    pub const ALL: [Lang; 8] = [
+    pub const ALL: [Lang; 9] = [
         Lang::En,
         Lang::Ar,
         Lang::De,
@@ -30,6 +31,7 @@ impl Lang {
         Lang::Uk,
         Lang::He,
         Lang::Ja,
+        Lang::Pt,
     ];
 
     /// The ISO 639-1 code: the `?l=` value and `<html lang>`.
@@ -43,6 +45,7 @@ impl Lang {
             Lang::Uk => "uk",
             Lang::He => "he",
             Lang::Ja => "ja",
+            Lang::Pt => "pt",
         }
     }
 
@@ -58,6 +61,7 @@ impl Lang {
             Lang::Uk => "Українська",
             Lang::He => "עברית",
             Lang::Ja => "日本語",
+            Lang::Pt => "Português",
         }
     }
 
@@ -73,6 +77,7 @@ impl Lang {
             Lang::Uk => "Мова",
             Lang::He => "שפה",
             Lang::Ja => "言語",
+            Lang::Pt => "Idioma",
         }
     }
 
@@ -91,7 +96,7 @@ impl Lang {
     pub fn numbers(self) -> &'static [Number] {
         match self {
             Lang::Ar => &[Number::Singular, Number::Dual, Number::Plural],
-            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => {
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He | Lang::Pt => {
                 &[Number::Singular, Number::Plural]
             }
             Lang::Ja => &[Number::Singular],
@@ -103,7 +108,7 @@ impl Lang {
         match self {
             Lang::Ar => "، ",
             Lang::Ja => "、",
-            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => ", ",
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He | Lang::Pt => ", ",
         }
     }
 
@@ -115,7 +120,7 @@ impl Lang {
         match self {
             Lang::Ja => Some("ふりがな"),
             Lang::Ar => Some("الحركات"),
-            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He | Lang::Pt => None,
         }
     }
 
@@ -133,6 +138,7 @@ impl Lang {
             Lang::Uk => Some("Озвучити назви"),
             Lang::He => Some("הקראת השמות"),
             Lang::Ja => Some("名前を読み上げる"),
+            Lang::Pt => None,
         }
     }
 
@@ -150,6 +156,7 @@ impl Lang {
             Lang::Uk => Some("uk-UA-PolinaNeural"),
             Lang::He => Some("he-IL-HilaNeural"),
             Lang::Ja => Some("ja-JP-KeitaNeural"),
+            Lang::Pt => None,
         }
     }
 
@@ -172,6 +179,7 @@ impl Lang {
             "uk" => Some(Lang::Uk),
             "he" | "iw" => Some(Lang::He),
             "ja" => Some(Lang::Ja),
+            "pt" => Some(Lang::Pt),
             _ => None,
         }
     }
@@ -190,6 +198,7 @@ pub struct Names {
     pub uk: String,
     pub he: String,
     pub ja: String,
+    pub pt: String,
 }
 
 impl Names {
@@ -203,6 +212,7 @@ impl Names {
             Lang::Uk => &self.uk,
             Lang::He => &self.he,
             Lang::Ja => &self.ja,
+            Lang::Pt => &self.pt,
         }
     }
 }
@@ -242,6 +252,7 @@ impl Number {
             (Number::Singular, Lang::Uk) => "однина",
             (Number::Singular, Lang::He) => "יחיד",
             (Number::Singular, Lang::Ja) => "単数",
+            (Number::Singular, Lang::Pt) => "singular",
             (Number::Dual, Lang::En) => "dual",
             (Number::Dual, Lang::Ar) => "مثنى",
             (Number::Dual, Lang::De) => "Zweizahl",
@@ -250,6 +261,7 @@ impl Number {
             (Number::Dual, Lang::Uk) => "двоїна",
             (Number::Dual, Lang::He) => "זוגי",
             (Number::Dual, Lang::Ja) => "双数",
+            (Number::Dual, Lang::Pt) => "dual",
             (Number::Plural, Lang::En) => "plural",
             (Number::Plural, Lang::Ar) => "جمع",
             (Number::Plural, Lang::De) => "Mehrzahl",
@@ -258,6 +270,7 @@ impl Number {
             (Number::Plural, Lang::Uk) => "множина",
             (Number::Plural, Lang::He) => "רבים",
             (Number::Plural, Lang::Ja) => "複数",
+            (Number::Plural, Lang::Pt) => "plural",
         }
     }
 }
@@ -350,6 +363,7 @@ impl Forms {
             Lang::Uk => "Однина і множина",
             Lang::He => "יחיד ורבים",
             Lang::Ja => "単数",
+            Lang::Pt => "Singular e plural",
         }
     }
 }
@@ -366,6 +380,7 @@ pub struct Plurals {
     pub es: String,
     pub uk: String,
     pub he: String,
+    pub pt: String,
 }
 
 impl Plurals {
@@ -378,6 +393,7 @@ impl Plurals {
             Lang::Es => Some(&self.es),
             Lang::Uk => Some(&self.uk),
             Lang::He => Some(&self.he),
+            Lang::Pt => Some(&self.pt),
             Lang::Ja => None,
         }
     }
@@ -395,7 +411,14 @@ impl Duals {
     pub fn get(&self, lang: Lang) -> Option<&str> {
         match lang {
             Lang::Ar => Some(&self.ar),
-            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He | Lang::Ja => None,
+            Lang::En
+            | Lang::De
+            | Lang::Sv
+            | Lang::Es
+            | Lang::Uk
+            | Lang::He
+            | Lang::Ja
+            | Lang::Pt => None,
         }
     }
 }
@@ -419,7 +442,7 @@ impl Readings {
         match lang {
             Lang::Ja => self.ja.as_deref(),
             Lang::Ar => Some(&self.ar),
-            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He => None,
+            Lang::En | Lang::De | Lang::Sv | Lang::Es | Lang::Uk | Lang::He | Lang::Pt => None,
         }
     }
 }
@@ -446,6 +469,8 @@ mod tests {
         assert_eq!(Lang::from_tag(" de "), Some(Lang::De));
         assert_eq!(Lang::from_tag("iw"), Some(Lang::He));
         assert_eq!(Lang::from_tag("ja-JP"), Some(Lang::Ja));
+        assert_eq!(Lang::from_tag("pt-PT"), Some(Lang::Pt));
+        assert_eq!(Lang::from_tag("pt-BR"), Some(Lang::Pt));
         assert_eq!(Lang::from_tag("zz"), None);
         assert_eq!(Lang::from_tag(""), None);
     }

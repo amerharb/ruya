@@ -4,6 +4,14 @@
 
 ## [0.8.0] (unreleased)
 
+### Added
+- **Portuguese** — the ninth language, Português in the picker, as
+  Portugal speaks it: every scene and thing named with its article, as
+  Spanish has (o frigorífico, os frigoríficos), Portugal's word where
+  Brazil's differs (autocarro, telemóvel, frigorífico), the Brazilian one
+  given in the thing's note. The bus is bound for Estação Central. Not
+  said yet: Portuguese has no speaker button till its names are recorded.
+
 ## [0.7.0] 2026-12-13
 
 ### Added

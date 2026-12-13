@@ -91,8 +91,8 @@ has it, else in its first.
 ## Languages
 
 English, العربية (Arabic), Deutsch (German), Svenska (Swedish), Español
-(Spanish), Українська (Ukrainian), עברית (Hebrew) and 日本語 (Japanese). The
-picker lists each in its own script. Arabic and Hebrew names read right to
+(Spanish), Українська (Ukrainian), עברית (Hebrew), 日本語 (Japanese) and
+Português (Portuguese). The picker lists each in its own script. Arabic and Hebrew names read right to
 left; the layout itself stays put.
 
 Ruya opens in the language of the address (below), else the first of the
@@ -101,8 +101,8 @@ browser's languages it has, else English.
 ### How the names are written
 
 - **Gender shows**: German with its article (der Kühlschrank, die Pfanne,
-  das Glas), Spanish with its article (la nevera, el plato), Swedish with
-  en or ett (en stol, ett bord). English, Arabic, Hebrew, Ukrainian and
+  das Glas), Spanish and Portuguese with theirs (la nevera, el plato; o
+  frigorífico, a frigideira), Swedish with en or ett (en stol, ett bord). English, Arabic, Hebrew, Ukrainian and
   Japanese have the bare noun.
 - **Lowercase**, except German nouns.
 - **Arabic** is Modern Standard Arabic as printed, without vowel marks.
@@ -116,10 +116,14 @@ browser's languages it has, else English.
   林檎 is rare), katakana for words from abroad (テレビ, フォーク). The
   readings, for furigana, go over a whole run of kanji at a time (れいぞうこ
   over 冷蔵庫), as compounds are usually given.
-- **Spanish** is Spain's (nevera, grifo). **English** is American (faucet,
-  stove, cabinet).
-- **Plurals** keep the same rules: German and Spanish with their article
-  (die Kühlschränke, las neveras), the others bare — Swedish too, as en and
+- **Spanish** is Spain's (nevera, grifo), and **Portuguese** Portugal's
+  (frigorífico, autocarro, telemóvel), spelt as the 1990 agreement has
+  it; a word Brazil says otherwise has the Brazilian one in its note
+  (geladeira, ônibus, celular). **English** is American (faucet, stove,
+  cabinet).
+- **Plurals** keep the same rules: German, Spanish and Portuguese with
+  their article (die Kühlschränke, las neveras, os frigoríficos), the
+  others bare — Swedish too, as en and
   ett have no plural (stolar, bord). A word with no singular, or the same
   word for one and many, repeats it (uk двері, he אופניים, sv fönster).
 - **Arabic's dual**, for two, ends in ان (ثلاجتان), losing its ن before the
