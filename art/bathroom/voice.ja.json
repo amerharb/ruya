@@ -1,0 +1,28 @@
+{
+	"voice": "ja-JP-KeitaNeural",
+	"said": {
+		"bath-mat.one": "バスマット",
+		"bathtub.one": "浴槽",
+		"bidet-sprayer.one": "ビデシャワー",
+		"comb.one": "くし",
+		"faucet.one": "蛇口",
+		"hair-dryer.one": "ドライヤー",
+		"hairbrush.one": "ヘアブラシ",
+		"laundry-basket.one": "洗濯かご",
+		"mirror.one": "鏡",
+		"rubber-duck.one": "アヒルのおもちゃ",
+		"scale.one": "体重計",
+		"shampoo.one": "シャンプー",
+		"shower.one": "シャワー",
+		"shower-curtain.one": "シャワーカーテン",
+		"sink.one": "洗面台",
+		"soap.one": "せっけん",
+		"sponge.one": "スポンジ",
+		"tile.one": "タイル",
+		"toilet.one": "トイレ",
+		"toilet-paper.one": "トイレットペーパー",
+		"toothbrush.one": "歯ブラシ",
+		"toothpaste.one": "歯磨き粉",
+		"towel.one": "タオル"
+	}
+}

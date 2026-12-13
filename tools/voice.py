@@ -24,8 +24,10 @@ fails on recordings in a language the list leaves out.
 
 What each recording says is logged in `art/<scene>/voice.<lang>.json`, by
 the name it was made for, so `cargo test` catches a name changed since its
-recording; running this again redoes just that one. A new voice redoes
-them all, and goes in `Lang::voice` (src/lang.rs) too.
+recording; running this again redoes just that one. It is logged as it is
+made, so a run Edge cuts short, by giving no sound, goes on from there
+when run again. A new voice redoes them all, and goes in `Lang::voice`
+(src/lang.rs) too.
 
 A browser keeps each recording it has said, by its address, its voice and
 its name (src/cache.rs), and never asks for it again. A recording made
@@ -136,8 +138,10 @@ def record(text, voice, out):
     """`text` said by `voice`, trimmed, as an MP3 at `out`."""
     with tempfile.TemporaryDirectory() as tmp:
         raw = Path(tmp) / "raw.mp3"
-        # Edge now and then sends no sound at all; it comes on a later try
-        for attempt in range(5):
+        # Edge now and then sends no sound at all, sometimes several times
+        # running; it comes on a later try, the waits doubling to half a
+        # minute, a minute and a half in all
+        for attempt in range(8):
             said = subprocess.run(
                 [sys.executable, "-m", "edge_tts", "-v", voice, "-t", f"{text}.",
                  "--write-media", str(raw)],
@@ -145,7 +149,7 @@ def record(text, voice, out):
             )
             if said.returncode == 0 and raw.exists() and raw.stat().st_size > 2000:
                 break
-            time.sleep(1 + attempt)
+            time.sleep(min(2**attempt, 30))
         else:
             sys.exit(f"{voice} gave no sound for '{text}'")
         subprocess.run(
@@ -187,6 +191,16 @@ def main():
         log_path = ROOT / "art" / sid / f"voice.{lang}.json"
         log = json.loads(log_path.read_text()) if log_path.exists() else {"voice": voice, "said": {}}
         again = args.all or log["voice"] != voice
+        # logged as each is made, so a run Edge cuts short keeps what it
+        # made and the next goes on from there; at the end the log is the
+        # scene's names, and a name it no longer has goes
+        kept = {} if again else dict(log["said"])
+
+        def keep(key, name):
+            kept[key] = name
+            log_path.parent.mkdir(parents=True, exist_ok=True)
+            log_path.write_text(json.dumps({"voice": voice, "said": kept},
+                                           ensure_ascii=False, indent="\t") + "\n")
 
         said = {}
         for tid, thing in sorted(scene["things"].items()):
@@ -209,6 +223,7 @@ def main():
                 else:
                     record(text, voice, clip)
                     made[text] = clip
+                keep(key, name)
 
         # a thing taken out, or renamed, leaves no recording behind
         for stale in sorted(out.glob("*.mp3")) if out.exists() else []:
